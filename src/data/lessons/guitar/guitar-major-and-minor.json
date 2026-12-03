@@ -1,0 +1,87 @@
+{
+  "id": "guitar-major-and-minor",
+  "instrument": "guitar",
+  "level": "theory",
+  "title": "Major and minor",
+  "minutes": 9,
+  "summary": "Why E sounds bright and Em sounds wistful: one note, a half step apart.",
+  "teaches": [
+    "E",
+    "Em"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Major and minor",
+      "goal": "Hear and explain the difference between major and minor chords.",
+      "checklist": [
+        {
+          "label": "One note",
+          "minutes": 3
+        },
+        {
+          "label": "Ear check",
+          "minutes": 2
+        },
+        {
+          "label": "See it",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "why",
+      "title": "One note",
+      "chords": [
+        "E",
+        "Em"
+      ],
+      "body": "E major is **E, G♯, B**. E minor is **E, G, B**. The only difference is the middle note, the **3rd**: G♯ makes it major, G makes it minor.",
+      "heading": "The 3rd decides",
+      "after": "On the guitar that's your index finger on the G string: on for E, off for Em."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Major or minor?",
+      "options": [
+        {
+          "label": "Major, bright",
+          "chord": "A"
+        },
+        {
+          "label": "Minor, darker",
+          "chord": "Am"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "title": "See it",
+      "from": "A",
+      "to": "Am",
+      "body": "A to Am moves one note, the 3rd, down a fret on the B string."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "What turns E major into E minor?",
+      "options": [
+        "Raising the root",
+        "Lowering the 3rd by a half step",
+        "Adding a 7th"
+      ],
+      "answer": 1,
+      "explain": "Lower the 3rd and major becomes minor."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

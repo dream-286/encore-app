@@ -1,0 +1,119 @@
+{
+  "id": "piano-what-is-a-chord",
+  "instrument": "piano",
+  "level": "learning-chords",
+  "title": "What is a chord?",
+  "minutes": 7,
+  "summary": "Three notes, skipping a key each time. How chords are built, and why C E G sounds like C.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "What is a chord?",
+      "goal": "Build a three-note chord from any white key.",
+      "checklist": [
+        {
+          "label": "Skip a key",
+          "minutes": 2
+        },
+        {
+          "label": "Hear it",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        },
+        {
+          "label": "Try it",
+          "minutes": 1
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "Skip a key",
+      "heading": "Play one, skip one",
+      "body": [
+        "A **chord** is three or more notes played together. The simplest way to build one: start on a key, **skip one white key, play the next, skip one, play the next**.",
+        "From C that gives **C, E and G**: the C major chord. Fingers 1, 3 and 5 of C position."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C4",
+            "label": "1",
+            "finger": 1,
+            "root": true
+          },
+          {
+            "key": "E4",
+            "label": "3",
+            "finger": 3
+          },
+          {
+            "key": "G4",
+            "label": "5",
+            "finger": 5
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Hear it",
+      "heading": "Together and apart",
+      "body": [
+        "Played together it's a chord. Played one after another it's a **broken chord**, or arpeggio. Both are the same harmony."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "C E G together",
+            "notes": [
+              "C4",
+              "E4",
+              "G4"
+            ],
+            "together": true
+          },
+          {
+            "label": "C E G one at a time",
+            "notes": [
+              "C4",
+              "E4",
+              "G4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Using skip-a-key, which notes make a chord starting on D?",
+      "options": [
+        "D E F",
+        "D F A",
+        "D G B"
+      ],
+      "answer": 1,
+      "explain": "D, skip E, F, skip G, A. That's D minor."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it",
+      "heading": "Chords on every white key",
+      "tasks": [
+        "Play skip-a-key chords on C, D, E, F, G and A with fingers 1 3 5.",
+        "Listen to each one: which sound bright and which sound softer?"
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

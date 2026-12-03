@@ -1,0 +1,75 @@
+{
+  "id": "guitar-the-folk-strum",
+  "instrument": "guitar",
+  "level": "rhythm",
+  "title": "The folk strum",
+  "minutes": 10,
+  "summary": "Down, down-up, up-down-up: the pattern behind countless campfire songs, built from your pendulum.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "The folk strum",
+      "goal": "Play the folk strum over G, C and D.",
+      "checklist": [
+        {
+          "label": "The pattern",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "The pattern",
+      "heading": "Miss the strings on purpose",
+      "body": [
+        "Keep the pendulum going, but **miss the strings** on beat 3 on the way down. What's left is **D – D U – U D U**.",
+        "Say it while you play: **down, down-up, up-down-up**. The gap on beat 3 is what gives it its swing."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-DU-UDU"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In the folk strum, where does your hand miss the strings?",
+      "options": [
+        "On beat 1",
+        "On the way down on beat 3",
+        "On every &"
+      ],
+      "answer": 1,
+      "explain": "Beat 3's down strum is the gap. Your hand still moves down there, it just doesn't touch the strings."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ],
+      "rounds": 2,
+      "bpm": 72,
+      "heading": "G, C, D, G",
+      "body": "One bar of the folk strum on each chord.",
+      "beatsPerChord": 4,
+      "pattern": "D-DU-UDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

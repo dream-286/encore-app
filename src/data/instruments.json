@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ukulele",
+    "name": "Ukulele",
+    "family": "fretted",
+    "available": true,
+    "description": "4 strings · G-C-E-A",
+    "blurb": "Gentle start, small hands welcome",
+    "tuning": { "name": "Standard G-C-E-A", "strings": ["G4", "C4", "E4", "A4"] },
+    "goals": ["Play songs I love", "Understand music theory", "Strumming and rhythm", "Fingerpicking", "Play by ear", "Sing while I play"],
+    "tools": ["tuner", "metronome"]
+  },
+  {
+    "id": "guitar",
+    "name": "Guitar",
+    "family": "fretted",
+    "available": true,
+    "description": "6 strings · E-A-D-G-B-E",
+    "blurb": "Chords, strumming and fingerstyle",
+    "tuning": { "name": "Standard E-A-D-G-B-E", "strings": ["E2", "A2", "D3", "G3", "B3", "E4"] },
+    "goals": ["Play songs I love", "Understand music theory", "Strumming and rhythm", "Fingerpicking", "Play by ear", "Sing while I play"],
+    "tools": ["tuner", "metronome"]
+  },
+  {
+    "id": "piano",
+    "name": "Piano",
+    "family": "keyboard",
+    "available": true,
+    "description": "Acoustic or digital, 61+ keys ideal",
+    "blurb": "Both hands, melody and chords",
+    "goals": ["Play songs I love", "Understand music theory", "Both hands together", "Read melodies", "Play by ear", "Sing while I play"],
+    "tools": ["metronome"]
+  },
+  { "id": "drums", "name": "Drums", "family": "percussion", "available": false, "description": "Kit or practice pad" }
+]

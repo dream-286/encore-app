@@ -1,0 +1,168 @@
+{
+  "id": "understanding-frets",
+  "instrument": "ukulele",
+  "level": "getting-to-know",
+  "title": "Understanding frets",
+  "minutes": 8,
+  "summary": "How frets change the note, where exactly to press, and how far one fret moves the pitch.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Understanding frets",
+      "goal": "Press a string at any fret and get a clear note.",
+      "checklist": [
+        {
+          "label": "One fret, one step",
+          "minutes": 2
+        },
+        {
+          "label": "Where to press",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        },
+        {
+          "label": "Play up the neck",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "One fret, one step",
+      "heading": "Every fret raises the note by a half step",
+      "body": [
+        "Frets are counted from the nut: the **1st fret** is the one nearest the headstock.",
+        "Each fret raises the note by one **half step** (also called a semitone), the smallest step in Western music. Twelve frets up, the note comes back round an octave higher.",
+        "Here's the C string: open it plays C, and the marked frets play the notes D, E, F, G, A, B and C again at the 12th fret. Tap any of them to hear it."
+      ],
+      "figure": {
+        "kind": "fretboard",
+        "frets": 12,
+        "marks": [
+          {
+            "string": 1,
+            "fret": 0,
+            "label": "C",
+            "root": true
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "label": "D"
+          },
+          {
+            "string": 1,
+            "fret": 4,
+            "label": "E"
+          },
+          {
+            "string": 1,
+            "fret": 5,
+            "label": "F"
+          },
+          {
+            "string": 1,
+            "fret": 7,
+            "label": "G"
+          },
+          {
+            "string": 1,
+            "fret": 9,
+            "label": "A"
+          },
+          {
+            "string": 1,
+            "fret": 11,
+            "label": "B"
+          },
+          {
+            "string": 1,
+            "fret": 12,
+            "label": "C",
+            "root": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Where to press",
+      "heading": "Just behind the fret, with your fingertip",
+      "body": [
+        "Press with the **tip** of your finger, close to the fret but not on top of it. Right behind the fret takes the least pressure and gives the clearest note.",
+        "Press just hard enough for a clear sound. Pressing harder doesn't help and tires your hand."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "A string, frets 0 to 3",
+            "notes": [
+              "A4",
+              "B♭4",
+              "B4",
+              "C5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Where should your fingertip go to play a note at the 3rd fret?",
+      "options": [
+        "Right on top of the 3rd fret wire",
+        "Just behind the 3rd fret, on the nut side",
+        "Halfway between the 2nd and 3rd frets"
+      ],
+      "answer": 1,
+      "explain": "Just behind the fret wire needs the least pressure and stops the string buzzing."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Did the notes go up or down?",
+      "options": [
+        {
+          "label": "Going up",
+          "notes": [
+            "A4",
+            "B4",
+            "C5"
+          ],
+          "melodic": true
+        },
+        {
+          "label": "Going down",
+          "notes": [
+            "C5",
+            "B4",
+            "A4"
+          ],
+          "melodic": true
+        }
+      ],
+      "hint": "Moving toward the body, the notes go up. Moving toward the headstock, they go down."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Walk up the A string",
+      "tasks": [
+        "Pluck the open **A** string.",
+        "Press the A string at the **1st**, **2nd** and **3rd** frets in turn, plucking each one.",
+        "Use one finger per fret: index for the 1st, middle for the 2nd, ring for the 3rd.",
+        "If a note buzzes, move your fingertip a little closer to the fret."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

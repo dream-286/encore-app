@@ -1,0 +1,66 @@
+{
+  "id": "piano-playing-along",
+  "instrument": "piano",
+  "level": "songs",
+  "title": "Playing along with a song",
+  "minutes": 9,
+  "summary": "Keep going through mistakes, follow the chord chart, and play a whole song from the Songs room.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Playing along with a song",
+      "goal": "Play a full song from start to finish without stopping.",
+      "checklist": [
+        {
+          "label": "Keep going",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play a song",
+          "minutes": 6
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "Keep going",
+      "heading": "The band doesn't stop",
+      "body": [
+        "When you play along, the music keeps moving. If a chord doesn't land, **keep the left hand going** and catch the next chord with the right.",
+        "Look one chord ahead: while you play this bar, glance at the next."
+      ]
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "You miss a chord change in the middle of a song. What's the best thing to do?",
+      "options": [
+        "Stop and start again",
+        "Keep the rhythm and catch the next chord",
+        "Slow down until your fingers are ready"
+      ],
+      "answer": 1,
+      "explain": "Keeping the rhythm matters more than every chord being perfect."
+    },
+    {
+      "kind": "practice",
+      "title": "Play a song",
+      "heading": "Your first full song",
+      "tasks": [
+        "Open **Songs** and pick one that uses chords you know.",
+        "Practise its hardest change with the switching drill.",
+        "Play along at the slow tempo, all the way through, left hand on the roots.",
+        "When it feels steady, try the full tempo and mark the song learned."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

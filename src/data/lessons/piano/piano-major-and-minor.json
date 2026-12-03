@@ -1,0 +1,87 @@
+{
+  "id": "piano-major-and-minor",
+  "instrument": "piano",
+  "level": "theory",
+  "title": "Major and minor",
+  "minutes": 9,
+  "summary": "Why D sounds bright and Dm sounds wistful: one key, a half step apart.",
+  "teaches": [
+    "D",
+    "Dm"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Major and minor",
+      "goal": "Hear and explain the difference between major and minor chords.",
+      "checklist": [
+        {
+          "label": "One note",
+          "minutes": 3
+        },
+        {
+          "label": "Ear check",
+          "minutes": 2
+        },
+        {
+          "label": "See it",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "why",
+      "title": "One note",
+      "chords": [
+        "D",
+        "Dm"
+      ],
+      "body": "D major is **D, F♯, A**. D minor is **D, F, A**. The only difference is the middle note, the **3rd**: F♯ makes it major, F makes it minor.",
+      "heading": "The 3rd decides",
+      "after": "On the keys, your middle finger slides from the black F♯ down to the white F."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Major or minor?",
+      "options": [
+        {
+          "label": "Major, bright",
+          "chord": "E"
+        },
+        {
+          "label": "Minor, darker",
+          "chord": "Em"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "title": "See it",
+      "from": "D",
+      "to": "Dm",
+      "body": "D to Dm: thumb and little finger stay on D and A. Only your middle finger moves, down a half step."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "What turns a major chord into a minor one?",
+      "options": [
+        "Raising the root",
+        "Lowering the 3rd by a half step",
+        "Adding a 7th"
+      ],
+      "answer": 1,
+      "explain": "Lower the 3rd and major becomes minor."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "piano-first-notes-c-position",
+  "instrument": "piano",
+  "level": "getting-to-know",
+  "title": "First notes: C position",
+  "minutes": 9,
+  "summary": "Five fingers, five notes, and your first tune: Ode to Joy, without moving your hand.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "First notes: C position",
+      "goal": "Play C D E F G evenly and your first melody.",
+      "checklist": [
+        {
+          "label": "C position",
+          "minutes": 2
+        },
+        {
+          "label": "Even notes",
+          "minutes": 2
+        },
+        {
+          "label": "A tune",
+          "minutes": 3
+        },
+        {
+          "label": "Play it",
+          "minutes": 2
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "C position",
+      "heading": "One finger per key",
+      "body": [
+        "Right thumb on middle C, then fingers 2 to 5 on **D, E, F and G**. This is **C position**: every note of your first tunes is under a finger, so your hand doesn't need to move."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C4",
+            "label": "1",
+            "finger": 1
+          },
+          {
+            "key": "D4",
+            "label": "2",
+            "finger": 2
+          },
+          {
+            "key": "E4",
+            "label": "3",
+            "finger": 3
+          },
+          {
+            "key": "F4",
+            "label": "4",
+            "finger": 4
+          },
+          {
+            "key": "G4",
+            "label": "5",
+            "finger": 5
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Even notes",
+      "heading": "Like a steady walk",
+      "body": [
+        "Play C D E F G and back, one note per beat. Aim for every note the **same loudness** and the **same length**.",
+        "Lift each finger as the next one goes down, so the notes join without overlapping."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "C D E F G and back",
+            "notes": [
+              "C4",
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "F4",
+              "E4",
+              "D4",
+              "C4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "A tune",
+      "heading": "Ode to Joy",
+      "body": [
+        "Beethoven's melody, all in C position. Fingers: **3 3 4 5, 5 4 3 2, 1 1 2 3, 3 2 2**.",
+        "Listen first, then play along slowly."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "Ode to Joy, first line",
+            "notes": [
+              "E4",
+              "E4",
+              "F4",
+              "G4",
+              "G4",
+              "F4",
+              "E4",
+              "D4",
+              "C4",
+              "C4",
+              "D4",
+              "E4",
+              "E4",
+              "D4",
+              "D4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "practice",
+      "title": "Play it",
+      "heading": "Ode to Joy, slowly",
+      "tasks": [
+        "Play the first line slowly, saying the finger numbers.",
+        "Play it again, saying the note names.",
+        "Play it three times through without stopping."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

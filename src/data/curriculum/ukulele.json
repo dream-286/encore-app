@@ -1,0 +1,189 @@
+{
+  "instrument": "ukulele",
+  "levels": [
+    {
+      "id": "getting-to-know",
+      "name": "Getting to know your ukulele",
+      "milestone": "First strum",
+      "lessons": [
+        {
+          "id": "parts-of-the-ukulele",
+          "title": "Parts of the ukulele"
+        },
+        {
+          "id": "the-four-strings",
+          "title": "The four strings"
+        },
+        {
+          "id": "standard-tuning-g-c-e-a",
+          "title": "Standard tuning: G-C-E-A"
+        },
+        {
+          "id": "how-to-hold-it",
+          "title": "How to hold it"
+        },
+        {
+          "id": "understanding-frets",
+          "title": "Understanding frets"
+        },
+        {
+          "id": "first-picking-and-strumming",
+          "title": "First picking and strumming"
+        }
+      ],
+      "badge": "level-first-strum"
+    },
+    {
+      "id": "learning-chords",
+      "name": "Learning chords",
+      "milestone": "Chord collector",
+      "lessons": [
+        {
+          "id": "what-is-a-chord",
+          "title": "What is a chord?"
+        },
+        {
+          "id": "major-and-minor",
+          "title": "Major and minor"
+        },
+        {
+          "id": "reading-chord-diagrams",
+          "title": "Reading chord diagrams"
+        },
+        {
+          "id": "fingers-without-buzzing",
+          "title": "Fingers without buzzing"
+        },
+        {
+          "id": "first-chords-c-and-am",
+          "title": "First chords: C and Am"
+        },
+        {
+          "id": "adding-f-g-g7-and-dm",
+          "title": "Adding F, G, G7 and Dm"
+        },
+        {
+          "id": "smooth-changes-c-am",
+          "title": "Smooth changes: C to A minor"
+        }
+      ],
+      "badge": "level-chord-collector"
+    },
+    {
+      "id": "rhythm",
+      "name": "Rhythm and strumming",
+      "goal": "Strumming and rhythm",
+      "milestone": "On the beat",
+      "lessons": [
+        {
+          "id": "beats-and-tempo",
+          "title": "Beats and tempo"
+        },
+        {
+          "id": "down-and-up-strokes",
+          "title": "Down and up strokes"
+        },
+        {
+          "id": "counting-1-2-3-4",
+          "title": "Counting 1 & 2 & 3 & 4 &"
+        },
+        {
+          "id": "your-first-patterns",
+          "title": "Your first patterns"
+        },
+        {
+          "id": "playing-with-a-metronome",
+          "title": "Playing with a metronome"
+        }
+      ],
+      "badge": "level-on-the-beat"
+    },
+    {
+      "id": "songs",
+      "name": "Playing songs",
+      "goal": "Play songs I love",
+      "milestone": "First song",
+      "lessons": [
+        {
+          "id": "choosing-a-first-song",
+          "title": "Choosing a first song"
+        },
+        {
+          "id": "progressions-in-songs",
+          "title": "Progressions in songs"
+        },
+        {
+          "id": "playing-along-with-a-track",
+          "title": "Playing along with a track"
+        },
+        {
+          "id": "tightening-your-timing",
+          "title": "Tightening your timing"
+        }
+      ],
+      "badge": "level-first-song"
+    },
+    {
+      "id": "theory",
+      "name": "Music theory",
+      "goal": "Understand music theory",
+      "milestone": "Theory explorer",
+      "lessons": [
+        {
+          "id": "notes-on-the-fretboard",
+          "title": "Notes on the fretboard"
+        },
+        {
+          "id": "scales",
+          "title": "Scales"
+        },
+        {
+          "id": "intervals",
+          "title": "Intervals"
+        },
+        {
+          "id": "keys",
+          "title": "Keys"
+        },
+        {
+          "id": "why-chords-belong-together",
+          "title": "Why chords belong together"
+        }
+      ],
+      "badge": "level-theory-explorer"
+    },
+    {
+      "id": "beyond",
+      "name": "Beyond the basics",
+      "goal": "Fingerpicking",
+      "milestone": "Headliner",
+      "lessons": [
+        {
+          "id": "fingerpicking",
+          "title": "Fingerpicking"
+        },
+        {
+          "id": "melodies",
+          "title": "Melodies"
+        },
+        {
+          "id": "barre-chords",
+          "title": "Barre chords"
+        },
+        {
+          "id": "playing-by-ear",
+          "title": "Playing by ear"
+        },
+        {
+          "id": "improvising",
+          "title": "Improvising"
+        },
+        {
+          "id": "your-own-arrangements",
+          "title": "Your own arrangements"
+        }
+      ],
+      "badge": "level-headliner"
+    }
+  ]
+}

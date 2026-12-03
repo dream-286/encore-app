@@ -1,0 +1,98 @@
+{
+  "id": "major-and-minor",
+  "instrument": "ukulele",
+  "level": "learning-chords",
+  "title": "Major and minor",
+  "minutes": 8,
+  "summary": "Why some chords sound bright and others sound tender, shown with the one-finger difference between A and A minor.",
+  "teaches": [
+    "A"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Major and minor",
+      "goal": "Hear the difference between major and minor, and know which note causes it.",
+      "checklist": [
+        {
+          "label": "Bright and tender",
+          "minutes": 2
+        },
+        {
+          "label": "Two shapes",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 3
+        },
+        {
+          "label": "Wrap up",
+          "minutes": 1
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Bright and tender",
+      "heading": "It's all in the middle note",
+      "body": [
+        "Major chords tend to sound bright and settled. Minor chords sound softer, a little sad or tender.",
+        "The difference is the **third**, the middle note. In a **major** chord the third is 4 half steps above the root. In a **minor** chord it's 3 half steps above, one half step lower.",
+        "A major is **A, C♯, E**. A minor is **A, C, E**. Only one note changes."
+      ]
+    },
+    {
+      "kind": "learn",
+      "title": "Two shapes",
+      "from": "A",
+      "to": "Am",
+      "heading": "A to A minor: lift one finger",
+      "body": "The index finger in A plays C♯. Lift it and the open C string rings instead, turning A major into A minor."
+    },
+    {
+      "kind": "why",
+      "title": "Why it works",
+      "body": "A major and A minor share the root A and the fifth E. Only the third changes, C♯ in A and C in Am.",
+      "chords": [
+        "A",
+        "Am"
+      ],
+      "heading": "One note apart",
+      "after": "Every major chord has a minor partner made the same way: lower the third by one half step."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Listen, then choose the chord you heard",
+      "options": [
+        {
+          "label": "A major, the brighter one",
+          "chord": "A"
+        },
+        {
+          "label": "A minor, the softer one",
+          "chord": "Am"
+        }
+      ],
+      "hint": "Major tends to sound bright; minor sounds softer."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "What's the only difference between A major and A minor?",
+      "options": [
+        "The root moves up",
+        "The third moves down a half step, from C♯ to C",
+        "The fifth is left out"
+      ],
+      "answer": 1,
+      "explain": "Lowering the third by one half step turns a major chord into a minor one."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

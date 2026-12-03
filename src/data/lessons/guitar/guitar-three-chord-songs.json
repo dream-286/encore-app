@@ -1,0 +1,76 @@
+{
+  "id": "guitar-three-chord-songs",
+  "instrument": "guitar",
+  "level": "songs",
+  "title": "Three-chord songs",
+  "minutes": 10,
+  "summary": "G, C and D7: with these you can play a huge number of folk, country and early rock songs.",
+  "teaches": [
+    "D7"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Three-chord songs",
+      "goal": "Play I, IV and V in the key of G.",
+      "checklist": [
+        {
+          "label": "Learn D7",
+          "minutes": 3
+        },
+        {
+          "label": "I, IV and V",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn D7",
+      "chord": "D7",
+      "body": "Like D, upside down: **middle** on G 2nd fret, **index** on B 1st fret, **ring** on high E 2nd fret. It leans strongly back to G."
+    },
+    {
+      "kind": "read",
+      "title": "I, IV and V",
+      "heading": "The three chords of a key",
+      "body": [
+        "In the key of G, the chords built on the 1st, 4th and 5th notes of the scale are **G**, **C** and **D** (or D7). Musicians call them **I, IV and V**.",
+        "Thousands of songs use just these three. Learn the changes between them and you can follow most campfire singalongs."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "G",
+          "C",
+          "D7"
+        ]
+      }
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "G",
+        "C",
+        "D7",
+        "G"
+      ],
+      "rounds": 2,
+      "bpm": 72,
+      "heading": "I – IV – V7 – I in G",
+      "body": "Folk strum, one bar each.",
+      "beatsPerChord": 4,
+      "pattern": "D-DU-UDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

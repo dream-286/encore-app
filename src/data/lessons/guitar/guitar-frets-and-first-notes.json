@@ -1,0 +1,134 @@
+{
+  "id": "guitar-frets-and-first-notes",
+  "instrument": "guitar",
+  "level": "getting-to-know",
+  "title": "Frets and first notes",
+  "minutes": 8,
+  "summary": "Press behind the fret, hear the note change, and play your first notes on the B and high E strings.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Frets and first notes",
+      "goal": "Play clean single notes on the top two strings.",
+      "checklist": [
+        {
+          "label": "Pressing a fret",
+          "minutes": 2
+        },
+        {
+          "label": "First notes",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play them",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "Pressing a fret",
+      "heading": "Just behind the fret, not on it",
+      "body": [
+        "Press with your fingertip **just behind** the metal fret wire, on the side nearer the headstock. Right there you need the least pressure and get the cleanest sound.",
+        "Too far back and the note buzzes; right on top of the fret and it goes dull. Press only as hard as you need for a clear note."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "First notes",
+      "heading": "C, D, E, F, G",
+      "body": [
+        "On the **B string**: the 1st fret is **C** and the 3rd fret is **D**. On the **high E string**: open is **E**, the 1st fret is **F** and the 3rd fret is **G**.",
+        "Use your **index finger** for 1st-fret notes and your **ring finger** for 3rd-fret notes. Tap the dots to hear each one."
+      ],
+      "figure": {
+        "kind": "fretboard",
+        "marks": [
+          {
+            "string": 4,
+            "fret": 1,
+            "label": "C"
+          },
+          {
+            "string": 4,
+            "fret": 3,
+            "label": "D"
+          },
+          {
+            "string": 5,
+            "fret": 0,
+            "label": "E"
+          },
+          {
+            "string": 5,
+            "fret": 1,
+            "label": "F"
+          },
+          {
+            "string": 5,
+            "fret": 3,
+            "label": "G"
+          }
+        ],
+        "frets": 5
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Where exactly should your fingertip press?",
+      "options": [
+        "Right on top of the fret wire",
+        "Just behind the fret wire",
+        "In the middle between two frets"
+      ],
+      "answer": 1,
+      "explain": "Just behind the fret gives a clean note with the least effort."
+    },
+    {
+      "kind": "practice",
+      "title": "Play them",
+      "heading": "C D E F G, up and back",
+      "tasks": [
+        "Play C, D, E, F, G slowly, one note per beat, saying each name out loud.",
+        "Play them back down: G, F, E, D, C.",
+        "If a note buzzes, move your fingertip closer to the fret and press a little firmer."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "C D E F G, up",
+            "notes": [
+              "C4",
+              "D4",
+              "E4",
+              "F4",
+              "G4"
+            ]
+          },
+          {
+            "label": "And back down",
+            "notes": [
+              "G4",
+              "F4",
+              "E4",
+              "D4",
+              "C4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "guitar-your-first-barre-chord",
+  "instrument": "guitar",
+  "level": "beyond",
+  "title": "Your first barre chord: F",
+  "minutes": 12,
+  "summary": "Start with the easy Fmaj7, then lay your index finger flat for the full F barre chord.",
+  "teaches": [
+    "Fmaj7",
+    "F"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Your first barre chord: F",
+      "goal": "Play Fmaj7 now and work towards a clean F barre.",
+      "checklist": [
+        {
+          "label": "Easy F first",
+          "minutes": 3
+        },
+        {
+          "label": "The barre",
+          "minutes": 3
+        },
+        {
+          "label": "Get there",
+          "minutes": 3
+        },
+        {
+          "label": "Practise",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "shape",
+      "title": "Easy F first",
+      "chord": "Fmaj7",
+      "body": "Fmaj7 is a friendly stand-in for F: three fingers on the D, G and B strings, with the high E ringing open. Use it in songs while you build up the barre."
+    },
+    {
+      "kind": "shape",
+      "title": "The barre",
+      "chord": "F",
+      "body": "Lay your **index flat** across all six strings at the 1st fret, then add the E shape with your other fingers one fret higher. Roll the index slightly onto its bony side."
+    },
+    {
+      "kind": "learn",
+      "title": "Get there",
+      "from": "Fmaj7",
+      "to": "F",
+      "body": "Your index flattens into a barre, your middle stays on the G string 2nd fret, and your ring and little fingers take the A and D strings at the 3rd fret."
+    },
+    {
+      "kind": "practice",
+      "title": "Practise",
+      "heading": "A minute a day",
+      "tasks": [
+        "Play the barre alone: index flat at the 1st fret, pluck each string one at a time, and adjust until most ring.",
+        "Add the other fingers and pluck each string again.",
+        "Strum F four times, rest, repeat. It'll buzz at first; that's normal.",
+        "Keep using Fmaj7 in songs until F comes easily. Most guitarists take a few weeks."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

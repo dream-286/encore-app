@@ -1,0 +1,135 @@
+{
+  "id": "piano-the-major-scale",
+  "instrument": "piano",
+  "level": "theory",
+  "title": "The major scale and the thumb tuck",
+  "minutes": 10,
+  "summary": "C D E F G A B C with fingers 1 2 3, thumb under, 1 2 3 4 5: the move that lets your hand travel.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "The major scale and the thumb tuck",
+      "goal": "Play the C major scale with the right hand, smoothly.",
+      "checklist": [
+        {
+          "label": "The pattern",
+          "minutes": 3
+        },
+        {
+          "label": "The thumb tuck",
+          "minutes": 3
+        },
+        {
+          "label": "Play it",
+          "minutes": 4
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "The pattern",
+      "heading": "Whole, whole, half, whole, whole, whole, half",
+      "body": [
+        "A major scale climbs eight notes in this pattern of steps: **W W H W W W H**. Starting on C, that uses only white keys: **C D E F G A B C**."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C4",
+            "label": "1",
+            "finger": 1,
+            "root": true
+          },
+          {
+            "key": "D4",
+            "label": "2",
+            "finger": 2
+          },
+          {
+            "key": "E4",
+            "label": "3",
+            "finger": 3
+          },
+          {
+            "key": "F4",
+            "label": "1",
+            "finger": 1
+          },
+          {
+            "key": "G4",
+            "label": "2",
+            "finger": 2
+          },
+          {
+            "key": "A4",
+            "label": "3",
+            "finger": 3
+          },
+          {
+            "key": "B4",
+            "label": "4",
+            "finger": 4
+          },
+          {
+            "key": "C5",
+            "label": "5",
+            "finger": 5,
+            "root": true
+          }
+        ],
+        "from": "C4",
+        "to": "E5"
+      }
+    },
+    {
+      "kind": "read",
+      "title": "The thumb tuck",
+      "heading": "Fingers 1 2 3, thumb under",
+      "body": [
+        "Play C D E with fingers **1 2 3**. Then pass your **thumb under** your hand to play F, and carry on with **1 2 3 4 5** for F G A B C.",
+        "Coming back down, finger 3 crosses **over** the thumb from F to E. Keep your wrist level and let the thumb move early."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "C major scale, up and down",
+            "notes": [
+              "C4",
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "B4",
+              "C5",
+              "B4",
+              "A4",
+              "G4",
+              "F4",
+              "E4",
+              "D4",
+              "C4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "practice",
+      "title": "Play it",
+      "heading": "Slow and smooth",
+      "tasks": [
+        "Play C D E with 1 2 3, then tuck the thumb to F. Repeat just that move ten times.",
+        "Play the whole scale up and down, one note per beat at 60 BPM.",
+        "Speed it up to 80 BPM when every note is even."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

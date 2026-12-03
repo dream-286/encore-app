@@ -1,0 +1,89 @@
+{
+  "id": "guitar-the-six-strings",
+  "instrument": "guitar",
+  "level": "getting-to-know",
+  "title": "The six strings",
+  "minutes": 7,
+  "summary": "E, A, D, G, B, E: each string by name and by sound, from the thickest to the thinnest.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "The six strings",
+      "goal": "Know each string by name, by number and by sound.",
+      "checklist": [
+        {
+          "label": "Meet the strings",
+          "minutes": 3
+        },
+        {
+          "label": "Numbers",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "Meet the strings",
+      "heading": "E, A, D, G, B, E",
+      "body": [
+        "Hold the guitar as if to play. The thickest string, nearest your chin, is the **low E**. Moving towards the floor come **A**, **D**, **G**, **B** and finally the thin **high E**.",
+        "A phrase to remember the order: **Eddie Ate Dynamite, Good Bye Eddie**.",
+        "Both E strings play the note E, two octaves apart. Chord diagrams show the strings left to right as E A D G B e, with the small e for the high one."
+      ],
+      "figure": {
+        "kind": "strings"
+      },
+      "tip": "Tap each string above to hear its note, from the low E up."
+    },
+    {
+      "kind": "read",
+      "title": "Numbers",
+      "heading": "Strings are numbered from the floor up",
+      "body": [
+        "Guitarists also number the strings: the **high E is the 1st string** and the **low E is the 6th**. So the B is the 2nd string and the G the 3rd.",
+        "Lessons here use the letter names, but you'll meet the numbers in songbooks and videos."
+      ]
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which string is the 1st string?",
+      "options": [
+        "The thick low E, nearest your chin",
+        "The thin high E, nearest the floor",
+        "The G string in the middle"
+      ],
+      "answer": 1,
+      "explain": "Strings are numbered from the thinnest up: high E is 1st, low E is 6th."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Which string did you hear?",
+      "options": [
+        {
+          "label": "Low E, the thickest",
+          "notes": [
+            "E2"
+          ]
+        },
+        {
+          "label": "High E, the thinnest",
+          "notes": [
+            "E4"
+          ]
+        }
+      ],
+      "hint": "Same letter, but two octaves apart."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

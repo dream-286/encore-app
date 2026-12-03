@@ -1,0 +1,115 @@
+{
+  "id": "what-is-a-chord",
+  "instrument": "ukulele",
+  "level": "learning-chords",
+  "title": "What is a chord?",
+  "minutes": 7,
+  "summary": "Three notes played together, and why a four-string ukulele doubles one of them.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "What is a chord?",
+      "goal": "Know what a chord is made of and hear the notes inside one.",
+      "checklist": [
+        {
+          "label": "Notes stacked up",
+          "minutes": 2
+        },
+        {
+          "label": "On four strings",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        },
+        {
+          "label": "Listen",
+          "minutes": 1
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Notes stacked up",
+      "heading": "A chord is notes that sound good together",
+      "body": [
+        "A **chord** is three or more notes played at the same time. The most common kind, a **triad**, has three different notes.",
+        "Those notes have names by job: the **root** (which gives the chord its name), the **third** and the **fifth**. A C major chord is **C** (root), **E** (third) and **G** (fifth).",
+        "Hear the three notes of C one after another, then all together."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "C, E, G one by one",
+            "notes": [
+              "C4",
+              "E4",
+              "G4"
+            ]
+          },
+          {
+            "label": "C, E, G together",
+            "notes": [
+              "C4",
+              "E4",
+              "G4"
+            ],
+            "together": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "On four strings",
+      "heading": "Four strings, three notes: one doubles up",
+      "body": [
+        "A ukulele has four strings but a triad has three notes, so one note is played twice, often in a different octave.",
+        "In the C chord you'll learn soon, the strings play **G, C, E and C**: the root C appears twice. That's normal, and it makes the chord sound full."
+      ],
+      "figure": {
+        "kind": "notes",
+        "sets": [
+          {
+            "label": "C major",
+            "notes": [
+              "C",
+              "E",
+              "G"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "How many different notes are in a triad?",
+      "options": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 1,
+      "explain": "A triad has three different notes: the root, the third and the fifth."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In a C major chord (C, E, G), which note is the root?",
+      "options": [
+        "C",
+        "E",
+        "G"
+      ],
+      "answer": 0,
+      "explain": "The root gives the chord its name, so in C major the root is C."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

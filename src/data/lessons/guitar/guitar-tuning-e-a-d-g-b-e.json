@@ -1,0 +1,84 @@
+{
+  "id": "guitar-tuning-e-a-d-g-b-e",
+  "instrument": "guitar",
+  "level": "getting-to-know",
+  "title": "Standard tuning: E-A-D-G-B-E",
+  "minutes": 8,
+  "summary": "Tune all six strings with the Studio tuner, and learn why it's worth doing every time you play.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Standard tuning: E-A-D-G-B-E",
+      "goal": "Get every string in tune, quickly and without snapping one.",
+      "checklist": [
+        {
+          "label": "Why tune",
+          "minutes": 1
+        },
+        {
+          "label": "How to tune",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Tune up",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "Why tune",
+      "heading": "Every time you pick it up",
+      "body": [
+        "Strings drift out of tune with temperature, humidity and playing. Even perfect fingers sound wrong on an out-of-tune guitar, so tuning is the first minute of every session.",
+        "Standard tuning, from low to high, is **E2 A2 D3 G3 B3 E4**."
+      ],
+      "figure": {
+        "kind": "strings"
+      }
+    },
+    {
+      "kind": "read",
+      "title": "How to tune",
+      "heading": "Tune up to the note",
+      "body": [
+        "Open the **Tuner** in the Studio and allow the microphone. Pluck one open string and let it ring.",
+        "If the needle is left of centre, the string is **flat**: tighten the peg a little. If it's right of centre, it's **sharp**: loosen it past the note, then come back **up** to it. Tuning upwards keeps strings steadier.",
+        "Turn slowly. A quarter turn is a big change on a guitar."
+      ],
+      "tip": "Go round all six strings twice. Tuning one string pulls a little on the others."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "The tuner says your G string is a little flat. What do you do?",
+      "options": [
+        "Loosen the peg",
+        "Tighten the peg slowly",
+        "Press the string at the 1st fret"
+      ],
+      "answer": 1,
+      "explain": "Flat means too low, so tighten to raise the pitch, slowly, while the string rings."
+    },
+    {
+      "kind": "practice",
+      "title": "Tune up",
+      "heading": "Tune all six strings",
+      "tasks": [
+        "Open the Tuner in the Studio (Today has a shortcut).",
+        "Tune the low E, then A, D, G, B and high E.",
+        "Go round a second time and tick each string the tuner marks as in tune.",
+        "Strum all six open strings together. It should sound like a calm, open chord (Em11, if you're curious)."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

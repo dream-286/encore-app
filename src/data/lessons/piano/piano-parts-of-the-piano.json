@@ -1,0 +1,104 @@
+{
+  "id": "piano-parts-of-the-piano",
+  "instrument": "piano",
+  "level": "getting-to-know",
+  "title": "Parts of the piano",
+  "minutes": 6,
+  "summary": "Keys, pedals and the pattern of black keys that helps you find your way on any keyboard.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Parts of the piano",
+      "goal": "Know the parts of a piano or keyboard and what they do.",
+      "checklist": [
+        {
+          "label": "The parts",
+          "minutes": 2
+        },
+        {
+          "label": "The pattern",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Explore",
+          "minutes": 1
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "The parts",
+      "heading": "Keys, pedals and the music stand",
+      "body": [
+        "Every piano has rows of **white keys** with **black keys** raised between them. Press a key and a hammer strikes a string (or, on a digital piano, a sample plays).",
+        "Underneath are the **pedals**. The right one, the **sustain pedal**, lets notes ring on after you lift your fingers. A keyboard may have one pedal plugged in, or none; that's fine for now."
+      ],
+      "figure": {
+        "kind": "parts"
+      },
+      "tip": "Full pianos have 88 keys. 61 is plenty for every lesson here."
+    },
+    {
+      "kind": "read",
+      "title": "The pattern",
+      "heading": "Twos and threes",
+      "body": [
+        "Look at the black keys: they come in groups of **two**, then **three**, then two, then three, all the way along.",
+        "That pattern is your map. Every white key has a fixed place next to it, so once you can see the twos and threes, you can find any note."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C♯4",
+            "root": true
+          },
+          {
+            "key": "D♯4",
+            "root": true
+          },
+          {
+            "key": "F♯4"
+          },
+          {
+            "key": "G♯4"
+          },
+          {
+            "key": "A♯4"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "How are the black keys grouped?",
+      "options": [
+        "In pairs only",
+        "In groups of two and three",
+        "Evenly, one between every white key"
+      ],
+      "answer": 1,
+      "explain": "Twos and threes, repeating. There's no black key between E and F or between B and C."
+    },
+    {
+      "kind": "practice",
+      "title": "Explore",
+      "heading": "Find your way around",
+      "tasks": [
+        "Play every group of two black keys from the bottom of the keyboard to the top.",
+        "Now every group of three.",
+        "Play a low key and a high key. Low is on the left, high on the right."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "choosing-a-first-song",
+  "instrument": "ukulele",
+  "level": "songs",
+  "title": "Choosing a first song",
+  "minutes": 7,
+  "summary": "What makes a song easy to start with, and how to read a chord chart.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Choosing a first song",
+      "goal": "Pick a song that fits what you can play now, and read its chord chart.",
+      "checklist": [
+        {
+          "label": "What to look for",
+          "minutes": 2
+        },
+        {
+          "label": "Reading a chord chart",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Choose yours",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "What to look for",
+      "heading": "Few chords, slow, and one you like",
+      "body": [
+        "A good first song uses **two or three chords you already know**, has a **slow to medium tempo**, and stays on each chord for at least a bar.",
+        "Most importantly, pick something you want to hear. You'll play it dozens of times.",
+        "The Songs room filters by the chords you've learned, so everything it shows you is within reach."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Reading a chord chart",
+      "heading": "One chord per bar",
+      "body": [
+        "A chord chart lists the chords in order, usually one per bar. You strum your pattern through the bar, then change.",
+        "**Oh! Susanna** uses just C, F and G7. The verse goes: **C, C, C, G7, C, C, G7, C**. Each name is one bar of four beats."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "C",
+          "F",
+          "G7"
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "A chart shows 'C | C | G7 | C'. How long do you play G7?",
+      "options": [
+        "One beat",
+        "One bar",
+        "Until the end of the song"
+      ],
+      "answer": 1,
+      "explain": "Each name in the chart is one bar, so you play G7 for one bar and then go back to C."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Find your first song",
+      "tasks": [
+        "Open the **Songs** room and turn on **Chords I know**.",
+        "Listen to a couple of songs with the play-along.",
+        "Pick one and mark which change looks hardest. That's what you'll practise first."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

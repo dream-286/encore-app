@@ -1,0 +1,414 @@
+{
+  "instrument": "ukulele",
+  "tuning": [
+    "G4",
+    "C4",
+    "E4",
+    "A4"
+  ],
+  "chords": [
+    {
+      "name": "C",
+      "type": "Major",
+      "difficulty": 1,
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "fingers": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "notes": [
+        "C",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "name": "Am",
+      "type": "Minor",
+      "difficulty": 1,
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "fingers": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "notes": [
+        "A",
+        "C",
+        "E"
+      ]
+    },
+    {
+      "name": "Am7",
+      "type": "Minor 7th",
+      "difficulty": 1,
+      "frets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fingers": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "notes": [
+        "A",
+        "C",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "name": "C7",
+      "type": "7th",
+      "difficulty": 1,
+      "frets": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "fingers": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "notes": [
+        "C",
+        "E",
+        "G",
+        "B♭"
+      ]
+    },
+    {
+      "name": "A7",
+      "type": "7th",
+      "difficulty": 1,
+      "frets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "fingers": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "notes": [
+        "A",
+        "C♯",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "name": "Cmaj7",
+      "type": "Major 7th",
+      "difficulty": 1,
+      "frets": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "fingers": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "notes": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ]
+    },
+    {
+      "name": "F",
+      "type": "Major",
+      "difficulty": 2,
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "fingers": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "notes": [
+        "F",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "name": "G",
+      "type": "Major",
+      "difficulty": 2,
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "fingers": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "notes": [
+        "G",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "name": "G7",
+      "type": "7th",
+      "difficulty": 2,
+      "frets": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "fingers": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "notes": [
+        "G",
+        "B",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "name": "Dm",
+      "type": "Minor",
+      "difficulty": 2,
+      "frets": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "fingers": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "notes": [
+        "D",
+        "F",
+        "A"
+      ]
+    },
+    {
+      "name": "Em",
+      "type": "Minor",
+      "difficulty": 2,
+      "frets": [
+        0,
+        4,
+        3,
+        2
+      ],
+      "fingers": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "notes": [
+        "E",
+        "G",
+        "B"
+      ]
+    },
+    {
+      "name": "A",
+      "type": "Major",
+      "difficulty": 2,
+      "frets": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "fingers": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "notes": [
+        "A",
+        "C♯",
+        "E"
+      ]
+    },
+    {
+      "name": "D",
+      "type": "Major",
+      "difficulty": 2,
+      "frets": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "fingers": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "notes": [
+        "D",
+        "F♯",
+        "A"
+      ]
+    },
+    {
+      "name": "Gm",
+      "type": "Minor",
+      "difficulty": 2,
+      "frets": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "fingers": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "notes": [
+        "G",
+        "B♭",
+        "D"
+      ]
+    },
+    {
+      "name": "E7",
+      "type": "7th",
+      "difficulty": 2,
+      "frets": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "fingers": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "notes": [
+        "E",
+        "G♯",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "name": "D7",
+      "type": "7th",
+      "difficulty": 3,
+      "frets": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "fingers": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "notes": [
+        "D",
+        "F♯",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "name": "B♭",
+      "type": "Major",
+      "difficulty": 3,
+      "frets": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "fingers": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "notes": [
+        "B♭",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "name": "Bm",
+      "type": "Minor",
+      "difficulty": 3,
+      "frets": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "fingers": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "notes": [
+        "B",
+        "D",
+        "F♯"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "guitar-holding-and-the-pick",
+  "instrument": "guitar",
+  "level": "getting-to-know",
+  "title": "Holding the guitar and the pick",
+  "minutes": 7,
+  "summary": "A relaxed way to sit with the guitar, where your thumb goes, and how to hold a pick.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Holding the guitar and the pick",
+      "goal": "Sit comfortably with the guitar and hold a pick so it doesn't slip.",
+      "checklist": [
+        {
+          "label": "Sitting",
+          "minutes": 2
+        },
+        {
+          "label": "The fretting hand",
+          "minutes": 2
+        },
+        {
+          "label": "The pick",
+          "minutes": 2
+        },
+        {
+          "label": "Try it",
+          "minutes": 1
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "Sitting",
+      "heading": "Let the guitar rest on you",
+      "body": [
+        "Sit forward on a chair without arms. Rest the guitar's waist on your right thigh (left thigh if you play left-handed), with the neck pointing slightly upward.",
+        "Your strumming forearm rests on the top edge of the body and keeps the guitar in place. Your fretting hand shouldn't be holding it up."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "The fretting hand",
+      "heading": "Thumb behind the neck",
+      "body": [
+        "Rest your **thumb behind the neck**, roughly behind your middle finger. Arch your fingers so the **fingertips** come down on the strings, like a cat's paw.",
+        "Keep your wrist fairly straight and your shoulder down. Tension makes chords harder, not cleaner."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "The pick",
+      "heading": "Thumb and the side of the index finger",
+      "body": [
+        "Curl your index finger, lay the pick on the side of its top joint, and press it there with the pad of your **thumb**. Only a few millimetres of tip should show.",
+        "Strum from the **wrist**, letting the pick brush through the strings. No pick? Your thumb or the nail side of your index finger works too."
+      ],
+      "tip": "A thin or medium pick (0.5–0.7 mm) is easiest for strumming chords."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "How much of the pick should stick out past your fingers?",
+      "options": [
+        "Most of it, so you can reach all the strings",
+        "Just the tip, a few millimetres",
+        "None, it should be hidden"
+      ],
+      "answer": 1,
+      "explain": "A short tip gives you control. Too much and the pick flaps; too little and you'll miss strings."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it",
+      "heading": "Check your hold",
+      "tasks": [
+        "Sit with the guitar and take your fretting hand off the neck. Does the guitar stay put?",
+        "Hold the pick and strum slowly down across all six open strings, ten times.",
+        "Shake out both hands, then do ten more."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

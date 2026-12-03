@@ -1,0 +1,75 @@
+{
+  "id": "tightening-your-timing",
+  "instrument": "ukulele",
+  "level": "songs",
+  "title": "Tightening your timing",
+  "minutes": 9,
+  "summary": "Find the change that slows you down and drill it until it's automatic.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Tightening your timing",
+      "goal": "Make your hardest change land on time.",
+      "checklist": [
+        {
+          "label": "Find the slow spot",
+          "minutes": 2
+        },
+        {
+          "label": "A smooth change",
+          "minutes": 2
+        },
+        {
+          "label": "Drill it",
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Find the slow spot",
+      "heading": "One change usually causes the trouble",
+      "body": [
+        "If a song keeps slowing down, there's usually **one change** that's harder than the rest. Find it, and practise just that change.",
+        "Two tricks help. First, **lift early**: on the last 'and' of the bar, let your fingers leave the old chord. The open strings ring for a moment, which sounds fine.",
+        "Second, **one-minute changes**: change back and forth between two chords for one minute and count the changes. Try to beat your score tomorrow."
+      ]
+    },
+    {
+      "kind": "learn",
+      "title": "Learn the move",
+      "from": "G7",
+      "to": "C",
+      "heading": "G7 to C: slide one finger",
+      "body": "The ring finger slides along the A string from the 2nd fret to the 3rd. The other two lift off."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "G7",
+        "C"
+      ],
+      "rounds": 8,
+      "bpm": 70,
+      "heading": "G7 to C every two beats",
+      "body": "Two beats of each chord. Keep the ring finger touching the string as it slides.",
+      "beatsPerChord": 2,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "One-minute changes",
+      "tasks": [
+        "Pick your hardest change from a song you're learning.",
+        "Set a timer for one minute and change back and forth as many times as you can, cleanly.",
+        "Write your score in your **Journal** so you can beat it next time."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

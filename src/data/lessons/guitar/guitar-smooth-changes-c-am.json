@@ -1,0 +1,86 @@
+{
+  "id": "guitar-smooth-changes-c-am",
+  "instrument": "guitar",
+  "level": "learning-chords",
+  "title": "Smooth changes: C to A minor",
+  "minutes": 12,
+  "summary": "On guitar, two fingers never leave the strings. Move only your ring finger, and the change becomes one small step.",
+  "teaches": [
+    "C",
+    "Am"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Smooth changes: C to A minor",
+      "goal": "Change between C and Am without a gap.",
+      "checklist": [
+        {
+          "label": "Learn the move",
+          "minutes": 3
+        },
+        {
+          "label": "Why it works",
+          "minutes": 3
+        },
+        {
+          "label": "Try it",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 4
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "learn",
+      "title": "Learn the move",
+      "from": "C",
+      "to": "Am",
+      "body": "Keep your **index** on the B string and **middle** on the D string. Move only your **ring finger**, from the A string 3rd fret to the G string 2nd fret."
+    },
+    {
+      "kind": "why",
+      "title": "Why it works",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "body": "C major is **C, E and G**. A minor is **A, C and E**. They share two notes, C and E, which is why two fingers can stay exactly where they are.",
+      "heading": "Two shared notes",
+      "after": "Chords that share notes sound good next to each other. You'll see this again in songs: the smoothest changes are the ones that keep fingers still."
+    },
+    {
+      "kind": "choice",
+      "title": "Try it",
+      "question": "Going from C to Am, which finger moves?",
+      "options": [
+        "Index",
+        "Middle",
+        "Ring"
+      ],
+      "answer": 2,
+      "explain": "Only the ring finger moves. Index and middle stay put, playing the C and E that both chords share."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "rounds": 4,
+      "bpm": 66,
+      "heading": "Four beats of each",
+      "body": "Down strums on every beat. Keep the index and middle pressed the whole time and let the ring finger do the travelling.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

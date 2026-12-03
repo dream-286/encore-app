@@ -1,0 +1,79 @@
+{
+  "id": "piano-sitting-and-hand-shape",
+  "instrument": "piano",
+  "level": "getting-to-know",
+  "title": "Sitting and hand shape",
+  "minutes": 6,
+  "summary": "Where to sit, how high, and a relaxed rounded hand that can play for an hour without strain.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Sitting and hand shape",
+      "goal": "Sit and shape your hands so playing feels easy.",
+      "checklist": [
+        {
+          "label": "Sitting",
+          "minutes": 2
+        },
+        {
+          "label": "Hand shape",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Try it",
+          "minutes": 1
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "Sitting",
+      "heading": "Middle C in front of your tummy",
+      "body": [
+        "Sit facing middle C, on the front half of the bench, about a forearm's length back from the keys.",
+        "Your **forearms should be level** with the keys, or slope slightly down to them. Raise or lower your seat (a cushion works) until they do."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Hand shape",
+      "heading": "As if holding a ball",
+      "body": [
+        "Let your hands hang by your sides, then lift them to the keys without changing their shape. That gentle curve is the one you want, as if holding a small ball.",
+        "Play on your **fingertips**, with your thumb on its side corner. Keep your wrists loose and level, not dropped below the keys."
+      ],
+      "tip": "If your shoulders creep up, stop, drop them and shake out your hands."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "How should your fingers meet the keys?",
+      "options": [
+        "Flat, with the whole finger",
+        "Curved, on the fingertips",
+        "Straight and stiff"
+      ],
+      "answer": 1,
+      "explain": "Curved fingers on their tips are strong and quick, and don't tire."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it",
+      "heading": "Check your setup",
+      "tasks": [
+        "Adjust your seat so your forearms are level with the keys.",
+        "Rest your right hand on C D E F G with a rounded shape.",
+        "Press each key slowly and let it rise, keeping the others relaxed."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

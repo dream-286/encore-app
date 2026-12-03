@@ -1,0 +1,70 @@
+{
+  "id": "guitar-reading-chord-diagrams",
+  "instrument": "guitar",
+  "level": "learning-chords",
+  "title": "Reading chord diagrams",
+  "minutes": 6,
+  "summary": "Strings, frets, finger numbers, open circles and the little x: everything a chord diagram tells you.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Reading chord diagrams",
+      "goal": "Read any chord diagram and turn it into a shape on the guitar.",
+      "checklist": [
+        {
+          "label": "The grid",
+          "minutes": 2
+        },
+        {
+          "label": "Symbols",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "The grid",
+      "heading": "A picture of the neck, standing up",
+      "body": [
+        "A chord diagram is the neck seen from the front, standing on end. The six **vertical lines** are the strings, low E on the left and high e on the right. The **horizontal lines** are frets, with the thick bar at the top as the nut.",
+        "A coloured **dot** shows where to press, and its **number** says which finger: 1 index, 2 middle, 3 ring, 4 little. Each finger keeps the same colour all through the app."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "Em"
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Symbols",
+      "heading": "o rings, x stays silent",
+      "body": [
+        "An **o** above a string means play it open. An **x** means don't play it: miss it with your strum, or touch it lightly so it's muted.",
+        "Em, above, uses two fingers on the A and D strings, and all six strings ring."
+      ]
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "On a guitar chord diagram, what does an x above a string mean?",
+      "options": [
+        "Press it at the 1st fret",
+        "Don't play that string",
+        "Play it twice"
+      ],
+      "answer": 1,
+      "explain": "An x is a muted string. Most C and D shapes skip the low E, for example."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "smooth-changes-c-am",
+  "instrument": "ukulele",
+  "level": "learning-chords",
+  "title": "Smooth changes: C to A minor",
+  "minutes": 12,
+  "summary": "Lift one finger, place another, and let the open strings carry the sound across. Then play it eight times with the metronome.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Smooth changes: C to A minor",
+      "goal": "By the end you'll change between C and Am in time, without stopping, and know why the two chords sound so close.",
+      "checklist": [
+        {
+          "label": "Learn the move",
+          "minutes": 2
+        },
+        {
+          "label": "Why it works",
+          "minutes": 2
+        },
+        {
+          "label": "Two quick checks",
+          "minutes": 3
+        },
+        {
+          "label": "Play it eight times",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "learn",
+      "title": "Learn the move",
+      "from": "C",
+      "to": "Am",
+      "heading": "Two shapes, one small swap"
+    },
+    {
+      "kind": "why",
+      "title": "Why it works",
+      "body": "C major is built from **C, E and G**. A minor is built from **A, C and E**. Because C and E are in both, the change sounds gentle rather than like a jump.",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "heading": "They share two of their three notes",
+      "after": "A minor is the **relative minor** of C major: they use the same set of notes, with no sharps or flats. That's why so many songs move between them. You'll meet keys properly in Level 5."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "When you change from C to Am, which finger lands on the G string?",
+      "options": [
+        "Index finger",
+        "Middle finger",
+        "Ring finger"
+      ],
+      "answer": 1,
+      "explain": "Your middle finger lands on the G string, 2nd fret, as the ring finger lifts off the A string."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Listen, then choose the chord you heard",
+      "options": [
+        {
+          "label": "C major, the brighter one",
+          "chord": "C"
+        },
+        {
+          "label": "A minor, the softer one",
+          "chord": "Am"
+        }
+      ],
+      "hint": "Major tends to sound bright; minor sounds softer, a little tender."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "rounds": 8,
+      "bpm": 60,
+      "heading": "Eight rounds of C and Am",
+      "body": "Strum down once on every beat: four beats of C, then four of Am. Lift your ring finger as your middle finger lands.",
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

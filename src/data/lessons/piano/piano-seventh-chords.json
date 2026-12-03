@@ -1,0 +1,86 @@
+{
+  "id": "piano-seventh-chords",
+  "instrument": "piano",
+  "level": "beyond",
+  "title": "7th chords",
+  "minutes": 10,
+  "summary": "Add one more note and a chord starts to lean: why G7 pulls so strongly home to C.",
+  "teaches": [
+    "G7",
+    "Dm"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "7th chords",
+      "goal": "Play G7 and hear how it resolves to C.",
+      "checklist": [
+        {
+          "label": "Learn G7",
+          "minutes": 3
+        },
+        {
+          "label": "The pull",
+          "minutes": 2
+        },
+        {
+          "label": "Ear check",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 3
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn G7",
+      "chord": "G7",
+      "body": "G plus one note: **B, D, F and G** with fingers 1, 2, 4 and 5. The F is the 7th."
+    },
+    {
+      "kind": "learn",
+      "title": "The pull",
+      "from": "G7",
+      "to": "C",
+      "body": "G7 to C is the strongest move in music. Your thumb steps up from B to C, the F falls a half step to E (your middle finger takes it), and the little finger stays on G."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Which did you hear?",
+      "options": [
+        {
+          "label": "G, settled",
+          "chord": "G"
+        },
+        {
+          "label": "G7, leaning",
+          "chord": "G7"
+        }
+      ]
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am",
+        "Dm",
+        "G7"
+      ],
+      "rounds": 2,
+      "bpm": 66,
+      "heading": "C, Am, Dm, G7",
+      "body": "A classic turnaround. Feel how G7 wants to fall back to C.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

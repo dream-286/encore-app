@@ -1,0 +1,132 @@
+{
+  "id": "improvising",
+  "instrument": "ukulele",
+  "level": "beyond",
+  "title": "Improvising",
+  "minutes": 10,
+  "summary": "Make up your own lines over a backing, using the A minor pentatonic scale.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Improvising",
+      "goal": "Play your own short phrases over Am and Dm using five safe notes.",
+      "checklist": [
+        {
+          "label": "Five safe notes",
+          "minutes": 3
+        },
+        {
+          "label": "Making phrases",
+          "minutes": 2
+        },
+        {
+          "label": "Play over a backing",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Five safe notes",
+      "heading": "The A minor pentatonic scale",
+      "body": [
+        "The **minor pentatonic** scale has five notes. In A minor they're **A, C, D, E and G**.",
+        "Over chords like **Am, Dm and E7**, almost any of these notes will sound good, so you can focus on rhythm and feel instead of 'wrong' notes.",
+        "Here they are in the first five frets. The pink notes are A, the home note."
+      ],
+      "figure": {
+        "kind": "fretboard",
+        "frets": 5,
+        "marks": [
+          {
+            "string": 0,
+            "fret": 0,
+            "label": "G"
+          },
+          {
+            "string": 0,
+            "fret": 2,
+            "label": "A",
+            "root": true
+          },
+          {
+            "string": 1,
+            "fret": 0,
+            "label": "C"
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "label": "D"
+          },
+          {
+            "string": 1,
+            "fret": 4,
+            "label": "E"
+          },
+          {
+            "string": 2,
+            "fret": 0,
+            "label": "E"
+          },
+          {
+            "string": 2,
+            "fret": 3,
+            "label": "G"
+          },
+          {
+            "string": 2,
+            "fret": 5,
+            "label": "A",
+            "root": true
+          },
+          {
+            "string": 3,
+            "fret": 0,
+            "label": "A",
+            "root": true
+          },
+          {
+            "string": 3,
+            "fret": 3,
+            "label": "C"
+          },
+          {
+            "string": 3,
+            "fret": 5,
+            "label": "D"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Making phrases",
+      "heading": "Say something short, then leave space",
+      "body": [
+        "Play **three or four notes**, then stop and listen. Silence is part of the phrase.",
+        "**Start and end on A** at first; it sounds resolved. Repeat an idea you like, then change one note of it.",
+        "Rhythm matters more than notes. A single note played with a good rhythm sounds like music."
+      ]
+    },
+    {
+      "kind": "drill",
+      "title": "Play over a backing",
+      "chords": [
+        "Am",
+        "Dm"
+      ],
+      "rounds": 4,
+      "bpm": 80,
+      "heading": "Improvise over Am and Dm",
+      "body": "Leave **Strum with me** on: the app plays the chords while you pick notes from the scale. Two bars of each chord.",
+      "beatsPerChord": 8,
+      "pattern": "D-D-D-DU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

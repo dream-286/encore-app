@@ -1,0 +1,84 @@
+{
+  "id": "first-picking-and-strumming",
+  "instrument": "ukulele",
+  "level": "getting-to-know",
+  "title": "First picking and strumming",
+  "minutes": 8,
+  "summary": "Pluck single strings, then strum all four. Open strings already make a chord, so you'll be playing music by the end.",
+  "teaches": [
+    "Am7"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "First picking and strumming",
+      "goal": "Pick single strings with your thumb and strum steadily on the beat.",
+      "checklist": [
+        {
+          "label": "Picking",
+          "minutes": 2
+        },
+        {
+          "label": "Strumming",
+          "minutes": 2
+        },
+        {
+          "label": "Your first chord",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Picking",
+      "heading": "One string at a time",
+      "body": [
+        "Pluck a single string with the pad of your **thumb**, pushing it gently toward the floor. Let it ring.",
+        "Try each string in turn, keeping your thumb relaxed. The aim is an even volume across all four."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Strumming",
+      "heading": "Down with the nail, up with the pad",
+      "body": [
+        "Curl your fingers lightly and strum **down** across all four strings with the back of your **index fingernail**. Then come back **up** with the fleshy pad.",
+        "Keep the motion small and loose, mostly from the wrist. Most of the sound comes from the down strums at first; up strums can be lighter.",
+        "For now, just strum **down** on every beat: four steady strums, again and again."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-D-D-D-"
+      }
+    },
+    {
+      "kind": "shape",
+      "title": "Your first chord",
+      "chord": "Am7",
+      "heading": "Your first chord needs no fingers",
+      "body": "Strum all four open strings and you're playing a real chord: A minor 7, written **Am7**. It's soft and a little dreamy."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "Am7"
+      ],
+      "rounds": 4,
+      "bpm": 70,
+      "heading": "Four strums a bar, four bars",
+      "body": "Strum down once on every beat with the click. Listen for the accent on beat 1. Keep going even if a strum isn't perfect.",
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete",
+      "message": "You've played your first chord in time. That's the heart of everything that comes next."
+    }
+  ]
+}

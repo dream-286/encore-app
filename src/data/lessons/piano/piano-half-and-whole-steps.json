@@ -1,0 +1,120 @@
+{
+  "id": "piano-half-and-whole-steps",
+  "instrument": "piano",
+  "level": "theory",
+  "title": "Half steps and whole steps",
+  "minutes": 8,
+  "summary": "The smallest steps in music, and why the piano makes them easy to see.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Half steps and whole steps",
+      "goal": "Find half steps and whole steps anywhere on the keys.",
+      "checklist": [
+        {
+          "label": "Half steps",
+          "minutes": 2
+        },
+        {
+          "label": "Whole steps",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        },
+        {
+          "label": "Find them",
+          "minutes": 2
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "Half steps",
+      "heading": "Next-door keys",
+      "body": [
+        "A **half step** is from one key to the very next one, black or white. C to C♯ is a half step.",
+        "Two pairs of white keys have no black key between them: **E–F** and **B–C**. Those are half steps too."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "E4",
+            "label": "E"
+          },
+          {
+            "key": "F4",
+            "label": "F"
+          },
+          {
+            "key": "B4",
+            "label": "B"
+          },
+          {
+            "key": "C5",
+            "label": "C"
+          }
+        ],
+        "from": "C4",
+        "to": "E5"
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Whole steps",
+      "heading": "Skip one key",
+      "body": [
+        "A **whole step** is two half steps: skip exactly one key. C to D is a whole step (it skips C♯); E to F♯ is a whole step (it skips F).",
+        "Every scale and chord is built from these two sizes of step."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "Half step, C to C♯",
+            "notes": [
+              "C4",
+              "C#4"
+            ]
+          },
+          {
+            "label": "Whole step, C to D",
+            "notes": [
+              "C4",
+              "D4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which of these is a half step?",
+      "options": [
+        "C to D",
+        "E to F",
+        "F to G"
+      ],
+      "answer": 1,
+      "explain": "There's no black key between E and F, so they're next door: a half step."
+    },
+    {
+      "kind": "practice",
+      "title": "Find them",
+      "heading": "Steps from any key",
+      "tasks": [
+        "From middle C, play a half step up, then a whole step up from there.",
+        "Find both white-key half steps, E–F and B–C, in every octave.",
+        "Play a whole step up from E. (It's F♯, a black key.)"
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

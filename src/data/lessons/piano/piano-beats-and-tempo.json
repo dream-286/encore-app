@@ -1,0 +1,73 @@
+{
+  "id": "piano-beats-and-tempo",
+  "instrument": "piano",
+  "level": "rhythm",
+  "title": "Keeping time",
+  "minutes": 8,
+  "summary": "The beat, the tempo, and playing exactly with the metronome rather than near it.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Keeping time",
+      "goal": "Play chords exactly on the beat with the metronome.",
+      "checklist": [
+        {
+          "label": "The beat",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "The beat",
+      "heading": "Count out loud",
+      "body": [
+        "The **beat** is the steady pulse you tap your foot to. **Tempo** is how fast it goes, in beats per minute (BPM). Most songs count beats in fours: **1 2 3 4**.",
+        "Count out loud while you play. It feels silly, and it's the fastest way to steady timing."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-D-D-D-"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "At 60 BPM, how often does the beat come?",
+      "options": [
+        "Twice a second",
+        "Once a second",
+        "Once every two seconds"
+      ],
+      "answer": 1,
+      "explain": "60 beats per minute is one a second."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "F"
+      ],
+      "rounds": 4,
+      "bpm": 70,
+      "heading": "On every beat",
+      "body": "Right hand chord on every beat, left hand root held. Land with the click, not after it.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

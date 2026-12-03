@@ -1,0 +1,100 @@
+{
+  "id": "progressions-in-songs",
+  "instrument": "ukulele",
+  "level": "songs",
+  "title": "Progressions in songs",
+  "minutes": 9,
+  "summary": "The chord patterns that come up again and again, and why so many songs share them.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Progressions in songs",
+      "goal": "Recognise the most common chord progressions and play one.",
+      "checklist": [
+        {
+          "label": "Three chords",
+          "minutes": 2
+        },
+        {
+          "label": "Four chords",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 4
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Three chords",
+      "heading": "I, IV and V",
+      "body": [
+        "A **progression** is the order a song's chords come in. Songs in the same key tend to use the same few chords.",
+        "In the key of C the three most important chords are **C, F and G** (often **G7**). Musicians call them **I, IV and V**, after their place in the C major scale.",
+        "With just these three you can play a huge number of folk, country, blues and rock songs."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "C",
+          "F",
+          "G7"
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Four chords",
+      "heading": "I, V, vi, IV",
+      "body": [
+        "Add **A minor** and you get the most famous loop in pop music: **C, G, Am, F**.",
+        "Musicians write it **I–V–vi–IV**; the small numerals mean minor chords. Once it's in your hands you'll hear it in songs everywhere."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In the key of C, which chord is the V?",
+      "options": [
+        "F",
+        "G",
+        "Am"
+      ],
+      "answer": 1,
+      "explain": "Counting up the C major scale, C D E F G, the fifth note is G, so G (or G7) is the V chord."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "rounds": 2,
+      "bpm": 72,
+      "heading": "Play the four-chord loop",
+      "body": "One bar each with the folk strum. G to Am is the change to watch: all three fingers move.",
+      "pattern": "D-DU-UDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

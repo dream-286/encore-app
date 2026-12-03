@@ -1,0 +1,77 @@
+{
+  "id": "guitar-d-a-and-e",
+  "instrument": "guitar",
+  "level": "learning-chords",
+  "title": "D, A and E",
+  "minutes": 12,
+  "summary": "Three bright major chords that sit close together, and the key of A they make with D.",
+  "teaches": [
+    "D",
+    "A",
+    "E"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "D, A and E",
+      "goal": "Learn D, A and E and switch between them.",
+      "checklist": [
+        {
+          "label": "Learn D",
+          "minutes": 3
+        },
+        {
+          "label": "Learn A",
+          "minutes": 3
+        },
+        {
+          "label": "Learn E",
+          "minutes": 3
+        },
+        {
+          "label": "Play them",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn D",
+      "chord": "D",
+      "body": "A small triangle on the top three strings: **index** on G 2nd fret, **ring** on B 3rd fret, **middle** on high E 2nd fret. Strum from the D string down."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn A",
+      "chord": "A",
+      "body": "Three fingers side by side at the 2nd fret, on the D, G and B strings. Tuck them in tight; there's not much room. Skip the low E."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn E",
+      "chord": "E",
+      "body": "Em plus one: **index** on the G string 1st fret. That one finger turns minor into major."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "A",
+        "D",
+        "E",
+        "A"
+      ],
+      "rounds": 2,
+      "bpm": 64,
+      "heading": "A, D, E, A",
+      "body": "The classic three-chord loop in A. Four down strums on each chord.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

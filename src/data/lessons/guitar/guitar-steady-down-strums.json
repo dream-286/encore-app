@@ -1,0 +1,73 @@
+{
+  "id": "guitar-steady-down-strums",
+  "instrument": "guitar",
+  "level": "rhythm",
+  "title": "Steady down strums",
+  "minutes": 8,
+  "summary": "The beat, the tempo, and strumming down exactly on it, with the metronome keeping you honest.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Steady down strums",
+      "goal": "Strum down on every beat in time with the metronome.",
+      "checklist": [
+        {
+          "label": "The beat",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "The beat",
+      "heading": "Strum where you'd tap your foot",
+      "body": [
+        "The **beat** is the steady pulse you tap your foot to. **Tempo** is how fast it goes, in beats per minute (BPM).",
+        "Most songs count beats in groups of four: **1 2 3 4, 1 2 3 4**. Strumming down once on each beat is the foundation for every other pattern."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-D-D-D-"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "At 60 BPM, how often does the beat come?",
+      "options": [
+        "Twice a second",
+        "Once a second",
+        "Once every two seconds"
+      ],
+      "answer": 1,
+      "explain": "60 beats per minute is one a second, like a slow clock."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "G",
+        "Em"
+      ],
+      "rounds": 4,
+      "bpm": 70,
+      "heading": "Down on every beat",
+      "body": "Four down strums on G, four on Em. Let your wrist swing like a door on a hinge.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

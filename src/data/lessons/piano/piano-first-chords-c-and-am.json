@@ -1,0 +1,83 @@
+{
+  "id": "piano-first-chords-c-and-am",
+  "instrument": "piano",
+  "level": "learning-chords",
+  "title": "First chords: C and Am",
+  "minutes": 10,
+  "summary": "C major and A minor share two keys, so your hand barely moves between them.",
+  "teaches": [
+    "C",
+    "Am"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "First chords: C and Am",
+      "goal": "Play C and Am cleanly and hear how they differ.",
+      "checklist": [
+        {
+          "label": "Learn C",
+          "minutes": 2
+        },
+        {
+          "label": "Learn Am",
+          "minutes": 2
+        },
+        {
+          "label": "Ear check",
+          "minutes": 2
+        },
+        {
+          "label": "Play them",
+          "minutes": 4
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn C",
+      "chord": "C",
+      "body": "Fingers **1, 3 and 5** on **C, E and G**. Press all three at once, so they sound as one."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn Am",
+      "chord": "Am",
+      "body": "Keep C and E, and move your **little finger** up one key from G to **A**. This is A minor with C at the bottom."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Listen, then choose the chord you heard",
+      "options": [
+        {
+          "label": "C major, the brighter one",
+          "chord": "C"
+        },
+        {
+          "label": "A minor, the softer one",
+          "chord": "Am"
+        }
+      ]
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "Eight beats of each",
+      "body": "Play the chord on every beat: eight beats of C, then eight of Am. Only your little finger moves.",
+      "beatsPerChord": 8,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

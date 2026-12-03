@@ -1,0 +1,99 @@
+{
+  "id": "parts-of-the-ukulele",
+  "instrument": "ukulele",
+  "level": "getting-to-know",
+  "title": "Parts of the ukulele",
+  "minutes": 6,
+  "summary": "A quick tour of the instrument, so every lesson after this can say 'nut' or 'fret' and you'll know where to look.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Parts of the ukulele",
+      "goal": "Name the main parts of your ukulele and know what each one does.",
+      "checklist": [
+        {
+          "label": "A tour of the instrument",
+          "minutes": 2
+        },
+        {
+          "label": "Sizes and tuning",
+          "minutes": 1
+        },
+        {
+          "label": "Quick checks",
+          "minutes": 1
+        },
+        {
+          "label": "Find them on yours",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "A tour of the instrument",
+      "heading": "Every part has a job",
+      "body": [
+        "The **headstock** holds the **tuning pegs**. Turning a peg tightens or loosens a string, which raises or lowers its pitch.",
+        "The strings run over the **nut**, a small slotted bar where the headstock meets the neck, then along the **neck** to the **bridge** on the body.",
+        "The metal strips across the neck are **frets**. Pressing a string just behind a fret shortens the part that vibrates, so the note goes up.",
+        "The hollow **body** and its **sound hole** make the strings loud enough to hear. You strum over the place where the neck joins the body."
+      ],
+      "figure": {
+        "kind": "parts"
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Sizes and tuning",
+      "heading": "Four sizes, one tuning",
+      "body": [
+        "Ukuleles come in four common sizes: **soprano** (the smallest), **concert**, **tenor** and **baritone**.",
+        "Soprano, concert and tenor ukuleles are all tuned **G-C-E-A**, which is what Encore teaches. Bigger sizes just have a little more room between the frets and a fuller sound.",
+        "A baritone is tuned D-G-B-E, like the top four strings of a guitar. The chord shapes here still work on one, but they'll have different names."
+      ],
+      "tip": "Not sure which size you have? If the tuner in the Studio hears G, C, E and A when you play the open strings, you're set."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which part do you press the strings down against to change the note?",
+      "options": [
+        "The bridge",
+        "The frets",
+        "The sound hole",
+        "The tuning pegs"
+      ],
+      "answer": 1,
+      "explain": "Pressing a string just behind a fret shortens it, and a shorter string plays a higher note."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Where do the strings start on the neck end of the ukulele?",
+      "options": [
+        "At the bridge",
+        "At the sound hole",
+        "At the nut"
+      ],
+      "answer": 2,
+      "explain": "The strings rest in the slots of the nut, then run down the neck. Fret numbers are counted from the nut."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Find each part on your own ukulele",
+      "tasks": [
+        "Touch the **headstock** and turn one **tuning peg** a tiny way, then turn it back.",
+        "Run a finger over the **nut** and count the **frets** up to the body.",
+        "Find the **sound hole** and the **bridge**.",
+        "Rest your strumming hand where the neck meets the body. That's where you'll strum."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

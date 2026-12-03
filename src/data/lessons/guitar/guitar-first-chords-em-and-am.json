@@ -1,0 +1,83 @@
+{
+  "id": "guitar-first-chords-em-and-am",
+  "instrument": "guitar",
+  "level": "learning-chords",
+  "title": "First chords: Em and Am",
+  "minutes": 10,
+  "summary": "Two of the friendliest chords on the guitar, and the same two-finger idea moved over one string.",
+  "teaches": [
+    "Em",
+    "Am"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "First chords: Em and Am",
+      "goal": "Play Em and Am cleanly and switch between them.",
+      "checklist": [
+        {
+          "label": "Learn Em",
+          "minutes": 2
+        },
+        {
+          "label": "Learn Am",
+          "minutes": 3
+        },
+        {
+          "label": "Ear check",
+          "minutes": 1
+        },
+        {
+          "label": "Play them",
+          "minutes": 4
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn Em",
+      "chord": "Em",
+      "body": "Two fingers: **middle** on the A string and **ring** on the D string, both at the 2nd fret. Strum all six strings."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn Am",
+      "chord": "Am",
+      "body": "Same shape idea, one string over, plus your **index** on the B string, 1st fret. Skip the low E."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Listen, then choose the chord you heard",
+      "options": [
+        {
+          "label": "E minor, lower and darker",
+          "chord": "Em"
+        },
+        {
+          "label": "A minor, a little brighter",
+          "chord": "Am"
+        }
+      ]
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "Em",
+        "Am"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "Eight beats of each",
+      "body": "Strum down on every beat: eight of Em, then eight of Am. Move your middle and ring fingers across together, as one block.",
+      "beatsPerChord": 8,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

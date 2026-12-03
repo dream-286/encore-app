@@ -1,0 +1,144 @@
+{
+  "id": "scales",
+  "instrument": "ukulele",
+  "level": "theory",
+  "title": "Scales",
+  "minutes": 9,
+  "summary": "The major scale: its pattern of steps, and how to play C major on your ukulele.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Scales",
+      "goal": "Play the C major scale and know the step pattern behind every major scale.",
+      "checklist": [
+        {
+          "label": "Steps and half steps",
+          "minutes": 3
+        },
+        {
+          "label": "C major on the ukulele",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 3
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Steps and half steps",
+      "heading": "Whole, whole, half, whole, whole, whole, half",
+      "body": [
+        "A **scale** is a set of notes in order, from one note up to the same note an octave higher.",
+        "The **major scale** always follows the same pattern of whole steps (2 frets) and half steps (1 fret): **W W H W W W H**.",
+        "Starting on C, that pattern lands only on the natural notes: **C D E F G A B C**. That's why C major has no sharps or flats."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "C major scale",
+            "notes": [
+              "C4",
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "B4",
+              "C5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "C major on the ukulele",
+      "heading": "Across three strings",
+      "body": [
+        "Start on the open C string and climb: C string 0, 2; E string 0, 1, 3; A string 0, 2, 3.",
+        "Use one finger per fret: index for the 1st, middle for the 2nd, ring for the 3rd. The pink notes are C, the home note."
+      ],
+      "figure": {
+        "kind": "fretboard",
+        "frets": 5,
+        "marks": [
+          {
+            "string": 1,
+            "fret": 0,
+            "label": "C",
+            "root": true
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "label": "D"
+          },
+          {
+            "string": 2,
+            "fret": 0,
+            "label": "E"
+          },
+          {
+            "string": 2,
+            "fret": 1,
+            "label": "F"
+          },
+          {
+            "string": 2,
+            "fret": 3,
+            "label": "G"
+          },
+          {
+            "string": 3,
+            "fret": 0,
+            "label": "A"
+          },
+          {
+            "string": 3,
+            "fret": 2,
+            "label": "B"
+          },
+          {
+            "string": 3,
+            "fret": 3,
+            "label": "C",
+            "root": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Where are the half steps in a major scale?",
+      "options": [
+        "Between notes 3–4 and 7–8",
+        "Between notes 1–2 and 5–6",
+        "There aren't any"
+      ],
+      "answer": 0,
+      "explain": "W W H W W W H: the half steps fall between the 3rd and 4th notes and between the 7th and the octave. In C, that's E–F and B–C."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Play the scale with the metronome",
+      "tasks": [
+        "Set the Studio metronome to **60 BPM**.",
+        "Play the C major scale up, one note per click, then back down.",
+        "Sing or hum along. You'll recognise it as 'do re mi fa so la ti do'."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

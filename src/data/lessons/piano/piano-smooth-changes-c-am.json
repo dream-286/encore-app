@@ -1,0 +1,86 @@
+{
+  "id": "piano-smooth-changes-c-am",
+  "instrument": "piano",
+  "level": "learning-chords",
+  "title": "Smooth changes: C to A minor",
+  "minutes": 10,
+  "summary": "Play C, E and G with fingers 1, 3 and 5. For A minor, keep C and E and move only your little finger.",
+  "teaches": [
+    "C",
+    "Am"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Smooth changes: C to A minor",
+      "goal": "Change between C and Am without a gap.",
+      "checklist": [
+        {
+          "label": "Learn the move",
+          "minutes": 2
+        },
+        {
+          "label": "Why it works",
+          "minutes": 3
+        },
+        {
+          "label": "Try it",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 3
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "learn",
+      "title": "Learn the move",
+      "from": "C",
+      "to": "Am",
+      "body": "Play C, E and G with fingers 1, 3 and 5. For A minor, keep C and E and move only your **little finger** from G up to A. That's A minor in first inversion."
+    },
+    {
+      "kind": "why",
+      "title": "Why it works",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "body": "C major is **C, E and G**. A minor is **A, C and E**. They share two notes, C and E, which is why two fingers can stay exactly where they are.",
+      "heading": "Two shared notes",
+      "after": "Chords that share notes sound good next to each other. Pianists choose these close voicings on purpose so the hand hardly moves."
+    },
+    {
+      "kind": "choice",
+      "title": "Try it",
+      "question": "Going from C to Am, which finger moves?",
+      "options": [
+        "Thumb",
+        "Middle finger",
+        "Little finger"
+      ],
+      "answer": 2,
+      "explain": "Only your little finger moves, from G up to A. Thumb and middle keep playing the shared C and E."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "rounds": 4,
+      "bpm": 66,
+      "heading": "Four beats of each",
+      "body": "Chord on every beat. Keep fingers 1 and 3 resting on C and E the whole time.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

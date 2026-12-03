@@ -1,0 +1,540 @@
+[
+  {
+    "id": "oh-susanna",
+    "title": "Oh! Susanna",
+    "source": "Stephen Foster, 1848. Public domain.",
+    "key": "C",
+    "beatsPerBar": 4,
+    "bpm": 92,
+    "difficulty": 1,
+    "pattern": "D-D-D-D-",
+    "about": "A bouncy two-step that only needs three chords. Most of the verse sits on C, so you have time to get ready for each change.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "C",
+          "C",
+          "C",
+          "G7",
+          "C",
+          "C",
+          "G7",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "bars": [
+          "F",
+          "F",
+          "C",
+          "G7",
+          "C",
+          "C",
+          "G7",
+          "C"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "down-in-the-valley",
+    "title": "Down in the Valley",
+    "source": "Traditional American folk song. Public domain.",
+    "key": "C",
+    "beatsPerBar": 3,
+    "bpm": 96,
+    "difficulty": 1,
+    "pattern": "D-D-D-",
+    "about": "A slow waltz with just two chords, C and G7. A good first song for counting in threes.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "C",
+          "C",
+          "C",
+          "G7",
+          "G7",
+          "G7",
+          "G7",
+          "C"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clementine",
+    "title": "Clementine",
+    "source": "Traditional, published 1884. Public domain.",
+    "key": "C",
+    "beatsPerBar": 3,
+    "bpm": 104,
+    "difficulty": 1,
+    "pattern": "D-D-D-",
+    "about": "Another waltz on C and G7, with the change landing in a different place each line.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "C",
+          "C",
+          "C",
+          "G7",
+          "C",
+          "C",
+          "G7",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "bars": [
+          "C",
+          "C",
+          "C",
+          "G7",
+          "C",
+          "C",
+          "G7",
+          "C"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "when-the-saints",
+    "title": "When the Saints Go Marching In",
+    "source": "Traditional spiritual. Public domain.",
+    "key": "C",
+    "beatsPerBar": 4,
+    "bpm": 100,
+    "difficulty": 2,
+    "pattern": "D-DU-UDU",
+    "about": "Sixteen bars that build up from C to a C7 that pulls you into F. Try it slowly with down strokes before adding the up strokes.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "C",
+          "C",
+          "C",
+          "C",
+          "C",
+          "C",
+          "G7",
+          "G7",
+          "C",
+          "C7",
+          "F",
+          "F",
+          "C",
+          "G7",
+          "C",
+          "C"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amazing-grace",
+    "title": "Amazing Grace",
+    "source": "Words John Newton, 1779; tune New Britain, 1829. Public domain.",
+    "key": "C",
+    "beatsPerBar": 3,
+    "bpm": 80,
+    "difficulty": 2,
+    "pattern": "D-DUDU",
+    "about": "A slow hymn in three. Let each chord ring; the F and the G7 are the moments to prepare for.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "C",
+          "C",
+          "F",
+          "C",
+          "C",
+          "C",
+          "G",
+          "G7",
+          "C",
+          "C7",
+          "F",
+          "C",
+          "C",
+          "G7",
+          "C",
+          "C"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "red-river-valley",
+    "title": "Red River Valley",
+    "source": "Traditional cowboy song, 1870s. Public domain.",
+    "key": "C",
+    "beatsPerBar": 4,
+    "bpm": 96,
+    "difficulty": 2,
+    "pattern": "D-DU-UDU",
+    "about": "Long stretches on one chord leave room to practise a steady strum, then a C7 to F change in the second half.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "C",
+          "C",
+          "C",
+          "G7",
+          "G7",
+          "G7",
+          "G7",
+          "C",
+          "C",
+          "C7",
+          "F",
+          "F",
+          "C",
+          "G7",
+          "C",
+          "C"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "swing-low",
+    "title": "Swing Low, Sweet Chariot",
+    "source": "Traditional spiritual. Public domain.",
+    "key": "C",
+    "beatsPerBar": 4,
+    "bpm": 76,
+    "difficulty": 2,
+    "pattern": "D-DU-UDU",
+    "about": "Slow and roomy. The F chord arrives early, so this is a good place to practise C to F.",
+    "sections": [
+      {
+        "name": "Chorus",
+        "bars": [
+          "C",
+          "C",
+          "F",
+          "C",
+          "C",
+          "C",
+          "G7",
+          "G7",
+          "C",
+          "C",
+          "F",
+          "C",
+          "C",
+          "G7",
+          "C",
+          "C"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "auld-lang-syne",
+    "title": "Auld Lang Syne",
+    "source": "Words Robert Burns, 1788; traditional tune. Public domain.",
+    "key": "C",
+    "beatsPerBar": 4,
+    "bpm": 84,
+    "difficulty": 2,
+    "pattern": "D-DU-UDU",
+    "about": "Four chords, with an Am that gives the third line its warmth.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "C",
+          "G7",
+          "C",
+          "F",
+          "C",
+          "G7",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "bars": [
+          "C",
+          "G7",
+          "C",
+          "F",
+          "C",
+          "Am",
+          "F",
+          "C"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "circle-unbroken",
+    "title": "Will the Circle Be Unbroken",
+    "source": "Ada Habershon and Charles Gabriel, 1907. Public domain.",
+    "key": "G",
+    "beatsPerBar": 4,
+    "bpm": 104,
+    "difficulty": 2,
+    "pattern": "D-DU-UDU",
+    "about": "A key of G song: G, C and D7. The G to C change is the one to drill first.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "G",
+          "G",
+          "C",
+          "G",
+          "G",
+          "G",
+          "D7",
+          "D7",
+          "G",
+          "G",
+          "C",
+          "G",
+          "G",
+          "D7",
+          "G",
+          "G"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jingle-bells",
+    "title": "Jingle Bells",
+    "source": "James Lord Pierpont, 1857. Public domain.",
+    "key": "G",
+    "beatsPerBar": 4,
+    "bpm": 112,
+    "difficulty": 2,
+    "pattern": "D-DU-UDU",
+    "about": "The chorus brings in A7, a one-finger chord that leads to D7.",
+    "sections": [
+      {
+        "name": "Chorus",
+        "bars": [
+          "G",
+          "G",
+          "G",
+          "G",
+          "C",
+          "G",
+          "A7",
+          "D7",
+          "G",
+          "G",
+          "G",
+          "G",
+          "C",
+          "G",
+          "D7",
+          "G"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "greensleeves",
+    "title": "Greensleeves",
+    "source": "Traditional English, 16th century. Public domain.",
+    "key": "Am",
+    "beatsPerBar": 3,
+    "bpm": 88,
+    "difficulty": 3,
+    "pattern": "D-DUDU",
+    "about": "A minor-key tune with Em and E7. Pick the strings one by one if strumming feels too busy.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "Am",
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "F",
+          "E7",
+          "E7",
+          "Am",
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "E7",
+          "Am",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "bars": [
+          "C",
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "F",
+          "E7",
+          "E7",
+          "C",
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "E7",
+          "Am",
+          "Am"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "house-of-the-rising-sun",
+    "title": "House of the Rising Sun",
+    "source": "Traditional American folk song. Public domain.",
+    "key": "Am",
+    "beatsPerBar": 3,
+    "bpm": 84,
+    "difficulty": 3,
+    "pattern": "D-DUDU",
+    "about": "Five chords going round in a slow three. The D to F change is the stretch; practise it on its own first.",
+    "sections": [
+      {
+        "name": "Verse",
+        "bars": [
+          "Am",
+          "C",
+          "D",
+          "F",
+          "Am",
+          "C",
+          "E7",
+          "E7",
+          "Am",
+          "C",
+          "D",
+          "F",
+          "Am",
+          "E7",
+          "Am",
+          "E7"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "four-chord-loop",
+    "title": "Late Train",
+    "source": "Encore original practice tune.",
+    "original": true,
+    "key": "C",
+    "beatsPerBar": 4,
+    "bpm": 88,
+    "difficulty": 2,
+    "pattern": "D-DU-UDU",
+    "about": "The four chords behind hundreds of pop songs, C, G, Am and F, going round and round. Once it flows you'll hear it everywhere.",
+    "sections": [
+      {
+        "name": "Loop",
+        "bars": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Turnaround",
+        "bars": [
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "G"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minor-blues",
+    "title": "Rain on the Window",
+    "source": "Encore original practice tune.",
+    "original": true,
+    "key": "Am",
+    "beatsPerBar": 4,
+    "bpm": 72,
+    "difficulty": 2,
+    "pattern": "D-D-D-DU",
+    "about": "A slow twelve-bar minor blues on Am, Dm and E7. Leave space; it's meant to feel unhurried.",
+    "sections": [
+      {
+        "name": "Twelve bars",
+        "bars": [
+          "Am",
+          "Am",
+          "Am",
+          "Am",
+          "Dm",
+          "Dm",
+          "Am",
+          "Am",
+          "E7",
+          "Dm",
+          "Am",
+          "E7"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "twelve-bar-a",
+    "title": "Porch Light Blues",
+    "source": "Encore original practice tune.",
+    "original": true,
+    "key": "A",
+    "beatsPerBar": 4,
+    "bpm": 96,
+    "difficulty": 3,
+    "pattern": "D-DU-UDU",
+    "about": "A classic twelve-bar blues in A with A7, D7 and E7. D7 is the stretch chord here.",
+    "sections": [
+      {
+        "name": "Twelve bars",
+        "bars": [
+          "A7",
+          "A7",
+          "A7",
+          "A7",
+          "D7",
+          "D7",
+          "A7",
+          "A7",
+          "E7",
+          "D7",
+          "A7",
+          "E7"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "id": "piano-broken-chords",
+  "instrument": "piano",
+  "level": "beyond",
+  "title": "Broken chords",
+  "minutes": 9,
+  "summary": "Spread a chord out, one note at a time, for a flowing accompaniment that fills the room.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Broken chords",
+      "goal": "Play C, Am, F and G as flowing broken chords.",
+      "checklist": [
+        {
+          "label": "The pattern",
+          "minutes": 3
+        },
+        {
+          "label": "Hear it",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "The pattern",
+      "heading": "Bass, then the chord upwards",
+      "body": [
+        "Left hand plays the root. Right hand then plays the chord's notes **one at a time**, bottom to top and back: for C, **C E G E**.",
+        "Keep it even and let the notes ring into each other. If you have a sustain pedal, press it on each new chord and lift it as the next one starts."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Hear it",
+      "heading": "Four chords, flowing",
+      "body": [
+        "Listen to the pattern on C, then on Am."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "Broken C",
+            "notes": [
+              "C3",
+              "C4",
+              "E4",
+              "G4",
+              "E4"
+            ]
+          },
+          {
+            "label": "Broken Am",
+            "notes": [
+              "A2",
+              "C4",
+              "E4",
+              "A4",
+              "E4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "practice",
+      "title": "Play it",
+      "heading": "C, Am, F, G",
+      "tasks": [
+        "Play the broken pattern on C four times, slowly.",
+        "Do the same on Am, F and G.",
+        "String them together without stopping between chords.",
+        "Try it with the four-chord loop in the Studio's progression player."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

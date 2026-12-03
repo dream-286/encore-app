@@ -1,0 +1,90 @@
+{
+  "id": "barre-chords",
+  "instrument": "ukulele",
+  "level": "beyond",
+  "title": "Barre chords",
+  "minutes": 10,
+  "summary": "Lay one finger flat across several strings. It's the key to B♭, D7, Bm and many more.",
+  "teaches": [
+    "B♭",
+    "D7",
+    "Bm"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Barre chords",
+      "goal": "Play B♭, D7 and Bm with a clean barre.",
+      "checklist": [
+        {
+          "label": "How a barre works",
+          "minutes": 2
+        },
+        {
+          "label": "Learn the shapes",
+          "minutes": 5
+        },
+        {
+          "label": "Play it",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "How a barre works",
+      "heading": "One finger, several strings",
+      "body": [
+        "In a **barre**, one finger (usually the index) lies flat across two or more strings at the same fret.",
+        "Roll your index finger slightly onto its **bony side**; it's firmer than the soft middle. Keep it close to the fret and let your thumb press gently from behind the neck.",
+        "Barres take a few weeks to feel easy. Short, regular practice works better than long sessions."
+      ],
+      "tip": "If a string under the barre is muffled, it's often sitting in a crease of your finger. Slide the finger up or down a little."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn B♭",
+      "chord": "B♭",
+      "body": "Index barre across the E and A strings at the 1st fret, middle on C 2, ring on G 3."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn D7",
+      "chord": "D7",
+      "body": "Index barre across G, C and E at the 2nd fret, ring on A 3."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn Bm",
+      "chord": "Bm",
+      "body": "Index barre across C, E and A at the 2nd fret, ring on G 4."
+    },
+    {
+      "kind": "learn",
+      "title": "Learn the move",
+      "from": "F",
+      "to": "B♭",
+      "heading": "F to B♭",
+      "body": "The index finger stays on the 1st fret and flattens out to cover the A string too. The other fingers move up a string."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "F",
+        "B♭"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "F and B♭, two bars each",
+      "body": "Down strums. Get the barre ready during the last beat of F.",
+      "beatsPerChord": 8,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

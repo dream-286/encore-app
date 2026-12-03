@@ -1,0 +1,83 @@
+{
+  "id": "guitar-parts-of-the-guitar",
+  "instrument": "guitar",
+  "level": "getting-to-know",
+  "title": "Parts of the guitar",
+  "minutes": 6,
+  "summary": "Headstock to bridge: the names you'll hear in every lesson, and what each part does.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Parts of the guitar",
+      "goal": "Name the main parts of the guitar and know what each one does.",
+      "checklist": [
+        {
+          "label": "The parts",
+          "minutes": 2
+        },
+        {
+          "label": "What they do",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Find them",
+          "minutes": 1
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "The parts",
+      "heading": "From headstock to bridge",
+      "body": [
+        "At the far end is the **headstock**, with six **tuning pegs**: one for each string. Turning a peg tightens or loosens its string, and that's how you tune.",
+        "The strings run over the **nut**, a small notched strip, then down the **neck**. Metal strips across the neck are the **frets**.",
+        "At the other end they cross the big hollow **body** (on an acoustic, past the **sound hole**) and are anchored at the **bridge**."
+      ],
+      "figure": {
+        "kind": "parts"
+      },
+      "tip": "Electric guitars have the same parts, with pickups instead of a sound hole."
+    },
+    {
+      "kind": "read",
+      "title": "What they do",
+      "heading": "Frets make the notes",
+      "body": [
+        "Pressing a string just behind a fret shortens the part that vibrates, so the note goes up. Each fret is one **half step** higher than the one before.",
+        "The body works like a loudspeaker: it picks up the strings' vibration and makes it big enough to hear. That's why you strum over the body, not the neck."
+      ]
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which part do you turn to tune a string?",
+      "options": [
+        "The bridge",
+        "A tuning peg on the headstock",
+        "A fret"
+      ],
+      "answer": 1,
+      "explain": "Each string winds round its own tuning peg. Turning it changes the string's tension, and so its pitch."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your guitar",
+      "heading": "Find each part",
+      "tasks": [
+        "Point to the headstock and count the tuning pegs: there should be six.",
+        "Find the nut, then count the frets up to the dots on the neck at frets 3, 5, 7 and 12.",
+        "Pluck the thickest string over the sound hole, then over the neck. Hear how much fuller it sounds over the body."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

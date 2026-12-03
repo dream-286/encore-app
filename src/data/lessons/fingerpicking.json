@@ -1,0 +1,110 @@
+{
+  "id": "fingerpicking",
+  "instrument": "ukulele",
+  "level": "beyond",
+  "title": "Fingerpicking",
+  "minutes": 10,
+  "summary": "Pick the strings one at a time with your thumb and fingers for a softer, flowing sound.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Fingerpicking",
+      "goal": "Play a four-note picking pattern over C and Am.",
+      "checklist": [
+        {
+          "label": "One finger per string",
+          "minutes": 3
+        },
+        {
+          "label": "A first pattern",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "One finger per string",
+      "heading": "Thumb, index, middle",
+      "body": [
+        "Give each part of your hand its own strings: the **thumb** plays the **G and C** strings, the **index** plays **E**, and the **middle** finger plays **A**.",
+        "Rest your hand lightly over the strings so each finger is already near its string. Pluck upward with the fingers and downward with the thumb."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "A first pattern",
+      "heading": "Thumb, index, middle, index",
+      "body": [
+        "Hold a **C** chord and pick: **thumb on C, index on E, middle on A, index on E**. Repeat, keeping it even.",
+        "Then hold **Am** and use the same pattern. The fingers don't change; only the chord does."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "Pattern over C",
+            "notes": [
+              "C4",
+              "E4",
+              "C5",
+              "E4",
+              "C4",
+              "E4",
+              "C5",
+              "E4"
+            ]
+          },
+          {
+            "label": "Pattern over Am",
+            "notes": [
+              "C4",
+              "E4",
+              "A4",
+              "E4",
+              "C4",
+              "E4",
+              "A4",
+              "E4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In this basic picking style, which finger plays the A string?",
+      "options": [
+        "Thumb",
+        "Index",
+        "Middle"
+      ],
+      "answer": 2,
+      "explain": "Thumb on G and C, index on E, middle on A."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Pick over C and Am",
+      "tasks": [
+        "Hold **C** and play thumb–index–middle–index four times, slowly.",
+        "Switch to **Am** and keep the same pattern going.",
+        "Set the Studio metronome to **60 BPM** and play one note per click.",
+        "When it's even, try two notes per click."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

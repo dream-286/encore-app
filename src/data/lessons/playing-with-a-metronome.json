@@ -1,0 +1,99 @@
+{
+  "id": "playing-with-a-metronome",
+  "instrument": "ukulele",
+  "level": "rhythm",
+  "title": "Playing with a metronome",
+  "minutes": 8,
+  "summary": "How to practise with a click so your timing gets steadier week by week.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Playing with a metronome",
+      "goal": "Use the metronome to practise slowly, then speed up in small steps.",
+      "checklist": [
+        {
+          "label": "Why a click helps",
+          "minutes": 2
+        },
+        {
+          "label": "A way to speed up",
+          "minutes": 1
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 4
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Why a click helps",
+      "heading": "It tells you the truth",
+      "body": [
+        "Most players speed up on easy bits and slow down at hard changes without noticing. A metronome makes that easy to hear and fix.",
+        "Set it slow enough that every change lands on time. Slow and steady sounds far better than fast and uneven, and it builds the right habits."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "A way to speed up",
+      "heading": "Three clean in a row, then five more",
+      "body": [
+        "Pick a tempo where you can play a passage cleanly. When you can play it **three times in a row** without a slip, raise the tempo by about **5 BPM**.",
+        "If you start tripping up, go back 10 BPM. Over a few days your comfortable tempo creeps up on its own."
+      ],
+      "tip": "The Studio has a metronome with tap tempo, for practising songs away from lessons."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "You can play a progression cleanly three times in a row at 70 BPM. What next?",
+      "options": [
+        "Jump to 120 BPM",
+        "Try it at about 75 BPM",
+        "Stop using the metronome"
+      ],
+      "answer": 1,
+      "explain": "Small steps of about 5 BPM keep it clean while you speed up."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G7"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "Four chords at 60",
+      "body": "Down strums only, one bar per chord. Focus on landing each change on beat 1.",
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "drill",
+      "title": "Speed up",
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G7"
+      ],
+      "rounds": 2,
+      "bpm": 72,
+      "heading": "Four chords at 72",
+      "body": "Same progression a little faster, with the folk strum if you're ready.",
+      "pattern": "D-DU-UDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}
