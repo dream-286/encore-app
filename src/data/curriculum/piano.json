@@ -1,0 +1,149 @@
+{
+  "instrument": "piano",
+  "levels": [
+    {
+      "id": "getting-to-know",
+      "name": "Getting to know the keys",
+      "milestone": "First notes",
+      "lessons": [
+        {
+          "id": "piano-parts-of-the-piano",
+          "title": "Parts of the piano"
+        },
+        {
+          "id": "piano-finding-middle-c",
+          "title": "Finding middle C"
+        },
+        {
+          "id": "piano-sitting-and-hand-shape",
+          "title": "Sitting and hand shape"
+        },
+        {
+          "id": "piano-finger-numbers",
+          "title": "Finger numbers"
+        },
+        {
+          "id": "piano-first-notes-c-position",
+          "title": "First notes: C position"
+        }
+      ],
+      "badge": "level-first-notes"
+    },
+    {
+      "id": "learning-chords",
+      "name": "Learning chords",
+      "milestone": "Chord collector",
+      "lessons": [
+        {
+          "id": "piano-what-is-a-chord",
+          "title": "What is a chord?"
+        },
+        {
+          "id": "piano-first-chords-c-and-am",
+          "title": "First chords: C and Am"
+        },
+        {
+          "id": "piano-f-and-g",
+          "title": "F and G"
+        },
+        {
+          "id": "piano-smooth-changes-c-am",
+          "title": "Smooth changes: C to A minor"
+        },
+        {
+          "id": "piano-the-left-hand",
+          "title": "The left hand: bass notes"
+        }
+      ],
+      "badge": "level-chord-collector"
+    },
+    {
+      "id": "rhythm",
+      "name": "Rhythm and both hands",
+      "goal": "Both hands together",
+      "milestone": "On the beat",
+      "lessons": [
+        {
+          "id": "piano-hands-together",
+          "title": "Hands together, slowly"
+        },
+        {
+          "id": "piano-beats-and-tempo",
+          "title": "Keeping time"
+        },
+        {
+          "id": "piano-chord-rhythms",
+          "title": "Chord rhythms"
+        }
+      ],
+      "badge": "level-on-the-beat"
+    },
+    {
+      "id": "songs",
+      "name": "Playing songs",
+      "goal": "Play songs I love",
+      "milestone": "First song",
+      "lessons": [
+        {
+          "id": "piano-the-four-chord-loop",
+          "title": "The four-chord loop"
+        },
+        {
+          "id": "piano-playing-along",
+          "title": "Playing along with a song"
+        },
+        {
+          "id": "piano-melody-and-bass",
+          "title": "Melody and bass together"
+        }
+      ],
+      "badge": "level-first-song"
+    },
+    {
+      "id": "theory",
+      "name": "Music theory",
+      "goal": "Understand music theory",
+      "milestone": "Theory explorer",
+      "lessons": [
+        {
+          "id": "piano-half-and-whole-steps",
+          "title": "Half steps and whole steps"
+        },
+        {
+          "id": "piano-the-major-scale",
+          "title": "The major scale and the thumb tuck"
+        },
+        {
+          "id": "piano-major-and-minor",
+          "title": "Major and minor"
+        },
+        {
+          "id": "piano-keys-and-chord-families",
+          "title": "Keys and chord families"
+        }
+      ],
+      "badge": "level-theory-explorer"
+    },
+    {
+      "id": "beyond",
+      "name": "Beyond the basics",
+      "goal": "Read melodies",
+      "milestone": "Headliner",
+      "lessons": [
+        {
+          "id": "piano-reading-melody-notes",
+          "title": "Reading melody notes"
+        },
+        {
+          "id": "piano-broken-chords",
+          "title": "Broken chords"
+        },
+        {
+          "id": "piano-seventh-chords",
+          "title": "7th chords"
+        }
+      ],
+      "badge": "level-headliner"
+    }
+  ]
+}

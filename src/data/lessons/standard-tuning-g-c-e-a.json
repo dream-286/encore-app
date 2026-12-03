@@ -1,0 +1,97 @@
+{
+  "id": "standard-tuning-g-c-e-a",
+  "instrument": "ukulele",
+  "level": "getting-to-know",
+  "title": "Standard tuning: G-C-E-A",
+  "minutes": 8,
+  "summary": "Why tuning matters, which way to turn the pegs, and how to tune by ear or with the tuner in the Studio.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Standard tuning",
+      "goal": "Tune your ukulele to G-C-E-A, by ear or with the tuner.",
+      "checklist": [
+        {
+          "label": "What tuning means",
+          "minutes": 2
+        },
+        {
+          "label": "Which way to turn",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        },
+        {
+          "label": "Tune up",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "What tuning means",
+      "heading": "Each string has a target note",
+      "body": [
+        "Strings slowly drift out of tune as the wood and strings react to temperature, humidity and playing. Even a well-made ukulele needs a quick tune most days.",
+        "Tuning means bringing each open string to its target note: **G4, C4, E4 and A4**. When they're right, every chord shape in this app will sound the way it should."
+      ],
+      "figure": {
+        "kind": "strings"
+      },
+      "tip": "New strings stretch a lot for the first week or two, so expect to retune often at first."
+    },
+    {
+      "kind": "read",
+      "title": "Which way to turn",
+      "heading": "Tighter is higher, looser is lower",
+      "body": [
+        "Tightening a string raises its pitch. Loosening it lowers the pitch.",
+        "Turn the peg a little at a time while you pluck the string, and listen. Pegs on many ukuleles turn opposite ways on each side of the headstock, so check which direction tightens each one before turning far.",
+        "Tune **up** to the note: if you go past it, drop a little below and come back up. The string holds its pitch better that way."
+      ]
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Your C string sounds a little lower than the target note. What do you do?",
+      "options": [
+        "Loosen it a little",
+        "Tighten it a little",
+        "Press it at the 1st fret"
+      ],
+      "answer": 1,
+      "explain": "Lower than the target means it's flat. Tightening the string raises the pitch."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "You turned a peg and went past the note. What's the best way back?",
+      "options": [
+        "Keep tightening until it comes round again",
+        "Drop a little below the note, then tune back up to it",
+        "Leave it, it'll settle"
+      ],
+      "answer": 1,
+      "explain": "Tuning up to the note leaves the string under even tension, so it stays in tune longer."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Tune your ukulele now",
+      "tasks": [
+        "Open the **tuner** in the Studio (it uses your microphone) or tap the reference notes there.",
+        "Tune the **A** string first, then **E**, **C** and **G**.",
+        "Go round all four once more. Tuning one string can nudge the others.",
+        "Strum all four open strings together. In tune, they make a soft chord called **Am7**."
+      ],
+      "body": "Allow the microphone if you'd like the tuner to listen. Nothing is recorded."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

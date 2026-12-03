@@ -1,0 +1,100 @@
+{
+  "id": "piano-the-left-hand",
+  "instrument": "piano",
+  "level": "learning-chords",
+  "title": "The left hand: bass notes",
+  "minutes": 10,
+  "summary": "One low note per chord in your left hand turns thin chords into a full, piano-like sound.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "The left hand: bass notes",
+      "goal": "Play the root of each chord low in your left hand.",
+      "checklist": [
+        {
+          "label": "Bass notes",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "Bass notes",
+      "heading": "The root, an octave or two down",
+      "body": [
+        "Every chord has a **root**, the note it's named after: C for C, A for Am, F for F, G for G.",
+        "Play that note with your **left hand**, below middle C. Use finger **5** (little) for C, and let the others find A, F and G nearby. Hold it for the whole bar."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C3",
+            "label": "C",
+            "finger": 5,
+            "root": true
+          },
+          {
+            "key": "F3",
+            "label": "F",
+            "finger": 2
+          },
+          {
+            "key": "G3",
+            "label": "G",
+            "finger": 1
+          },
+          {
+            "key": "A3",
+            "label": "A",
+            "finger": 1
+          }
+        ],
+        "from": "C3",
+        "to": "B3"
+      },
+      "tip": "Tap the keys to hear the bass notes."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Your right hand plays F. Which note does your left hand play?",
+      "options": [
+        "C",
+        "F",
+        "A"
+      ],
+      "answer": 1,
+      "explain": "The left hand plays the root, the note the chord is named after."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "C, Am, F, G with bass",
+      "body": "Left hand holds the root for four beats; right hand plays the chord on beat 1. Then add the right hand on every beat.",
+      "beatsPerChord": 4,
+      "pattern": "D-------"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

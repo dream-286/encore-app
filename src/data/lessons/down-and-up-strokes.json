@@ -1,0 +1,85 @@
+{
+  "id": "down-and-up-strokes",
+  "instrument": "ukulele",
+  "level": "rhythm",
+  "title": "Down and up strokes",
+  "minutes": 8,
+  "summary": "Add up strums between the beats, keeping your hand moving like a pendulum.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Down and up strokes",
+      "goal": "Strum down on the beat and up in between, without losing time.",
+      "checklist": [
+        {
+          "label": "The pendulum",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "The pendulum",
+      "heading": "Your hand never stops",
+      "body": [
+        "Strum **down** on each beat and **up** halfway between beats. Your hand moves down and up all the time, like a pendulum.",
+        "The secret of steady strumming is that the hand keeps moving even when it doesn't hit the strings. Patterns are made by choosing which swings touch the strings.",
+        "Up strums are usually lighter. Catch mainly the higher strings, A and E, with the pad of your finger."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "DUDUDUDU"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "When does the up strum happen?",
+      "options": [
+        "On every beat",
+        "Halfway between the beats",
+        "Only at the end of a bar"
+      ],
+      "answer": 1,
+      "explain": "Down on the beat, up halfway between. That in-between spot is called the 'and'."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C"
+      ],
+      "rounds": 4,
+      "bpm": 60,
+      "heading": "Down-up on C",
+      "body": "Down on each click, up in between. Keep the motion small and even.",
+      "pattern": "DUDUDUDU"
+    },
+    {
+      "kind": "drill",
+      "title": "Add a change",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "rounds": 4,
+      "bpm": 66,
+      "heading": "Down-up while changing chords",
+      "body": "Same strum, now changing between C and Am every bar. Keep the hand moving through the change, even if the first strum of the new chord isn't perfect.",
+      "pattern": "DUDUDUDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

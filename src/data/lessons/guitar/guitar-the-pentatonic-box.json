@@ -1,0 +1,151 @@
+{
+  "id": "guitar-the-pentatonic-box",
+  "instrument": "guitar",
+  "level": "theory",
+  "title": "The minor pentatonic box",
+  "minutes": 10,
+  "summary": "Five notes, one shape at the 5th fret, and the scale behind most guitar solos.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "The minor pentatonic box",
+      "goal": "Play the A minor pentatonic scale in its first position.",
+      "checklist": [
+        {
+          "label": "The shape",
+          "minutes": 3
+        },
+        {
+          "label": "Hear it",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "The shape",
+      "heading": "Two notes on every string",
+      "body": [
+        "A minor pentatonic is **A C D E G**. At the 5th fret it makes a box with two notes per string, played with your **index** (5th fret) and **ring** or **little** finger (7th or 8th).",
+        "The pink notes are A, the root. Start on the low E 5th fret and climb up the shape."
+      ],
+      "figure": {
+        "kind": "fretboard",
+        "marks": [
+          {
+            "string": 0,
+            "fret": 5,
+            "label": "A",
+            "root": true
+          },
+          {
+            "string": 0,
+            "fret": 8,
+            "label": "C"
+          },
+          {
+            "string": 1,
+            "fret": 5,
+            "label": "D"
+          },
+          {
+            "string": 1,
+            "fret": 7,
+            "label": "E"
+          },
+          {
+            "string": 2,
+            "fret": 5,
+            "label": "G"
+          },
+          {
+            "string": 2,
+            "fret": 7,
+            "label": "A",
+            "root": true
+          },
+          {
+            "string": 3,
+            "fret": 5,
+            "label": "C"
+          },
+          {
+            "string": 3,
+            "fret": 7,
+            "label": "D"
+          },
+          {
+            "string": 4,
+            "fret": 5,
+            "label": "E"
+          },
+          {
+            "string": 4,
+            "fret": 8,
+            "label": "G"
+          },
+          {
+            "string": 5,
+            "fret": 5,
+            "label": "A",
+            "root": true
+          },
+          {
+            "string": 5,
+            "fret": 8,
+            "label": "C"
+          }
+        ],
+        "frets": 9
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Hear it",
+      "heading": "Nothing sounds wrong",
+      "body": [
+        "Because pentatonic scales leave out the two notes most likely to clash, almost anything you play from the box sounds good over Am, Dm and Em."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "A minor pentatonic, up",
+            "notes": [
+              "A2",
+              "C3",
+              "D3",
+              "E3",
+              "G3",
+              "A3",
+              "C4",
+              "D4",
+              "E4",
+              "G4",
+              "A4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "practice",
+      "title": "Play it",
+      "heading": "Up, down, then make it yours",
+      "tasks": [
+        "Play the box slowly from low A to high A and back, one note per beat at 60 BPM.",
+        "Play it again with the metronome at 80 BPM.",
+        "Make up a four-note phrase from the box and repeat it, ending on an A."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

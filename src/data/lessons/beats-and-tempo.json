@@ -1,0 +1,106 @@
+{
+  "id": "beats-and-tempo",
+  "instrument": "ukulele",
+  "level": "rhythm",
+  "title": "Beats and tempo",
+  "minutes": 7,
+  "summary": "The steady pulse under every song, how fast it goes, and how beats group into bars.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Beats and tempo",
+      "goal": "Feel the beat, count it, and strum on it at two different speeds.",
+      "checklist": [
+        {
+          "label": "The beat",
+          "minutes": 2
+        },
+        {
+          "label": "Bars and time signatures",
+          "minutes": 1
+        },
+        {
+          "label": "Checks",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "The beat",
+      "heading": "The pulse you tap your foot to",
+      "body": [
+        "The **beat** is the steady pulse under a piece of music, the thing you nod or tap your foot to.",
+        "**Tempo** is how fast the beats go, measured in **beats per minute (BPM)**. 60 BPM is one beat a second; 120 BPM is twice as fast.",
+        "Keeping a steady beat matters more than playing fast. A slow, even strum sounds like music; a fast, wobbly one doesn't."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Bars and time signatures",
+      "heading": "Beats come in groups",
+      "body": [
+        "Beats are grouped into **bars** (also called measures). Most songs have **4 beats** in a bar: count **1, 2, 3, 4, 1, 2, 3, 4**. That's written **4/4**.",
+        "Waltzes and many folk songs have **3 beats** in a bar, written **3/4**: **1, 2, 3, 1, 2, 3**.",
+        "Beat 1 usually feels strongest. The metronome in Encore marks it with a higher click."
+      ]
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "A song is at 120 BPM. Compared with 60 BPM, it has…",
+      "options": [
+        "Half as many beats each minute",
+        "The same number of beats, played louder",
+        "Twice as many beats each minute"
+      ],
+      "answer": 2,
+      "explain": "BPM counts beats per minute, so 120 BPM is twice as many beats as 60, and feels twice as fast."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "How do you count a bar of 3/4?",
+      "options": [
+        "1, 2, 3, 4",
+        "1, 2, 3",
+        "1 and 2 and"
+      ],
+      "answer": 1,
+      "explain": "3/4 has three beats in each bar, so you count 1, 2, 3, 1, 2, 3."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "Am7"
+      ],
+      "rounds": 4,
+      "bpm": 60,
+      "heading": "Strum on every beat at 60",
+      "body": "Open strings only, so all your attention goes on timing. Strum down once with each click.",
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "drill",
+      "title": "Faster",
+      "chords": [
+        "Am7"
+      ],
+      "rounds": 4,
+      "bpm": 90,
+      "heading": "Now at 90",
+      "body": "Same strum, a bit faster. Stay relaxed; let the wrist do the work.",
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

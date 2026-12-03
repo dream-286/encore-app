@@ -1,0 +1,132 @@
+{
+  "id": "intervals",
+  "instrument": "ukulele",
+  "level": "theory",
+  "title": "Intervals",
+  "minutes": 9,
+  "summary": "The distance between two notes, and the intervals that make chords sound the way they do.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Intervals",
+      "goal": "Recognise a major third, a perfect fifth and an octave by ear.",
+      "checklist": [
+        {
+          "label": "Measuring distance",
+          "minutes": 3
+        },
+        {
+          "label": "Hear them",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 4
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Measuring distance",
+      "heading": "Count the half steps",
+      "body": [
+        "An **interval** is the distance between two notes, counted in half steps (frets).",
+        "Some you've already met inside chords: a **major third** is 4 half steps (C to E), a **minor third** is 3 (C to E♭), and a **perfect fifth** is 7 (C to G).",
+        "An **octave** is 12 half steps: the same note name, higher. A major chord is just a root, a major third and a perfect fifth stacked up."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "Minor 3rd: C to E♭",
+            "notes": [
+              "C4",
+              "E♭4"
+            ]
+          },
+          {
+            "label": "Major 3rd: C to E",
+            "notes": [
+              "C4",
+              "E4"
+            ]
+          },
+          {
+            "label": "Perfect 5th: C to G",
+            "notes": [
+              "C4",
+              "G4"
+            ]
+          },
+          {
+            "label": "Octave: C to C",
+            "notes": [
+              "C4",
+              "C5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Which interval did you hear?",
+      "options": [
+        {
+          "label": "Major 3rd",
+          "notes": [
+            "C4",
+            "E4"
+          ],
+          "melodic": true
+        },
+        {
+          "label": "Perfect 5th",
+          "notes": [
+            "C4",
+            "G4"
+          ],
+          "melodic": true
+        },
+        {
+          "label": "Octave",
+          "notes": [
+            "C4",
+            "C5"
+          ],
+          "melodic": true
+        }
+      ],
+      "hint": "The octave sounds like the same note, higher. The fifth is open and strong. The third is closer and sweeter."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "How many half steps are in a perfect fifth?",
+      "options": [
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "A perfect fifth is 7 half steps, for example C up to G."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "What turns a major chord into a minor chord?",
+      "options": [
+        "A minor 3rd instead of a major 3rd",
+        "Leaving out the 5th",
+        "Adding an octave"
+      ],
+      "answer": 0,
+      "explain": "A minor chord has a minor 3rd (3 half steps) above the root instead of a major 3rd (4)."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

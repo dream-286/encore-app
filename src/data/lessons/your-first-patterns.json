@@ -1,0 +1,105 @@
+{
+  "id": "your-first-patterns",
+  "instrument": "ukulele",
+  "level": "rhythm",
+  "title": "Your first patterns",
+  "minutes": 10,
+  "summary": "Two strumming patterns you'll use in song after song, including the classic down, down-up, up-down-up.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Your first patterns",
+      "goal": "Play two common patterns steadily over a chord change.",
+      "checklist": [
+        {
+          "label": "The folk strum",
+          "minutes": 2
+        },
+        {
+          "label": "A waltz strum",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play them",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "The folk strum",
+      "heading": "Down, down-up, up-down-up",
+      "body": [
+        "This is probably the most used pattern on the ukulele: **D - D U - U D U**.",
+        "Count it **1, 2 &, & 4 &**. The gap on beat 3 is what makes it bounce: your hand swings down past the strings without touching them.",
+        "Say it out loud while you play: 'down, down-up, up-down-up'."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-DU-UDU"
+      }
+    },
+    {
+      "kind": "read",
+      "title": "A waltz strum",
+      "heading": "For songs in three",
+      "body": [
+        "For songs in 3/4, try **D - D U D U**: count **1, 2 & 3 &**.",
+        "Make beat 1 a little stronger than the others, so the 'ONE two three' feel comes through."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-DUDU"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In the folk strum D - D U - U D U, which beat is skipped?",
+      "options": [
+        "Beat 1",
+        "Beat 3",
+        "Beat 4"
+      ],
+      "answer": 1,
+      "explain": "The hand swings down on beat 3 without touching the strings, then catches the up strum after it."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "G7"
+      ],
+      "rounds": 4,
+      "bpm": 70,
+      "heading": "Folk strum on C and G7",
+      "body": "One bar of each chord. Start at 70 and slow down if the changes feel rushed.",
+      "pattern": "D-DU-UDU"
+    },
+    {
+      "kind": "drill",
+      "title": "Play in three",
+      "chords": [
+        "C",
+        "F"
+      ],
+      "rounds": 4,
+      "bpm": 80,
+      "heading": "Waltz strum on C and F",
+      "body": "Two bars of each chord in 3/4. Make beat 1 the strongest.",
+      "beatsPerChord": 6,
+      "beatsPerBar": 3,
+      "pattern": "D-DUDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

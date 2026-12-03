@@ -1,0 +1,149 @@
+{
+  "instrument": "guitar",
+  "levels": [
+    {
+      "id": "getting-to-know",
+      "name": "Getting to know your guitar",
+      "milestone": "First strum",
+      "lessons": [
+        {
+          "id": "guitar-parts-of-the-guitar",
+          "title": "Parts of the guitar"
+        },
+        {
+          "id": "guitar-the-six-strings",
+          "title": "The six strings"
+        },
+        {
+          "id": "guitar-tuning-e-a-d-g-b-e",
+          "title": "Standard tuning: E-A-D-G-B-E"
+        },
+        {
+          "id": "guitar-holding-and-the-pick",
+          "title": "Holding the guitar and the pick"
+        },
+        {
+          "id": "guitar-frets-and-first-notes",
+          "title": "Frets and first notes"
+        }
+      ],
+      "badge": "level-first-strum"
+    },
+    {
+      "id": "learning-chords",
+      "name": "Learning chords",
+      "milestone": "Chord collector",
+      "lessons": [
+        {
+          "id": "guitar-reading-chord-diagrams",
+          "title": "Reading chord diagrams"
+        },
+        {
+          "id": "guitar-first-chords-em-and-am",
+          "title": "First chords: Em and Am"
+        },
+        {
+          "id": "guitar-c-and-g",
+          "title": "C and G"
+        },
+        {
+          "id": "guitar-d-a-and-e",
+          "title": "D, A and E"
+        },
+        {
+          "id": "guitar-smooth-changes-c-am",
+          "title": "Smooth changes: C to A minor"
+        }
+      ],
+      "badge": "level-chord-collector"
+    },
+    {
+      "id": "rhythm",
+      "name": "Rhythm and strumming",
+      "goal": "Strumming and rhythm",
+      "milestone": "On the beat",
+      "lessons": [
+        {
+          "id": "guitar-steady-down-strums",
+          "title": "Steady down strums"
+        },
+        {
+          "id": "guitar-down-and-up",
+          "title": "Down and up strumming"
+        },
+        {
+          "id": "guitar-the-folk-strum",
+          "title": "The folk strum"
+        }
+      ],
+      "badge": "level-on-the-beat"
+    },
+    {
+      "id": "songs",
+      "name": "Playing songs",
+      "goal": "Play songs I love",
+      "milestone": "First song",
+      "lessons": [
+        {
+          "id": "guitar-three-chord-songs",
+          "title": "Three-chord songs"
+        },
+        {
+          "id": "guitar-the-four-chord-loop",
+          "title": "The four-chord loop"
+        },
+        {
+          "id": "guitar-playing-along",
+          "title": "Playing along with a song"
+        }
+      ],
+      "badge": "level-first-song"
+    },
+    {
+      "id": "theory",
+      "name": "Music theory",
+      "goal": "Understand music theory",
+      "milestone": "Theory explorer",
+      "lessons": [
+        {
+          "id": "guitar-notes-on-the-low-strings",
+          "title": "Notes on the low strings"
+        },
+        {
+          "id": "guitar-major-and-minor",
+          "title": "Major and minor"
+        },
+        {
+          "id": "guitar-keys-and-chord-families",
+          "title": "Keys and chord families"
+        },
+        {
+          "id": "guitar-the-pentatonic-box",
+          "title": "The minor pentatonic box"
+        }
+      ],
+      "badge": "level-theory-explorer"
+    },
+    {
+      "id": "beyond",
+      "name": "Beyond the basics",
+      "goal": "Fingerpicking",
+      "milestone": "Headliner",
+      "lessons": [
+        {
+          "id": "guitar-fingerpicking",
+          "title": "Fingerpicking"
+        },
+        {
+          "id": "guitar-power-chords",
+          "title": "Power chords"
+        },
+        {
+          "id": "guitar-your-first-barre-chord",
+          "title": "Your first barre chord: F"
+        }
+      ],
+      "badge": "level-headliner"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "guitar-c-and-g",
+  "instrument": "guitar",
+  "level": "learning-chords",
+  "title": "C and G",
+  "minutes": 12,
+  "summary": "The two chords that open hundreds of songs, and a trick for getting your fingers there in time.",
+  "teaches": [
+    "C",
+    "G"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "C and G",
+      "goal": "Play C and G and change between them in time.",
+      "checklist": [
+        {
+          "label": "Learn C",
+          "minutes": 3
+        },
+        {
+          "label": "Learn G",
+          "minutes": 3
+        },
+        {
+          "label": "The change",
+          "minutes": 2
+        },
+        {
+          "label": "Play them",
+          "minutes": 4
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn C",
+      "chord": "C",
+      "body": "Three fingers in a diagonal: **ring** on the A string 3rd fret, **middle** on the D string 2nd fret, **index** on the B string 1st fret. Skip the low E."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn G",
+      "chord": "G",
+      "body": "**Middle** on the low E 3rd fret, **index** on the A string 2nd fret, **ring** on the high E 3rd fret. All six strings ring."
+    },
+    {
+      "kind": "learn",
+      "title": "The change",
+      "from": "C",
+      "to": "G",
+      "body": "Every finger moves for this one, so lead with your **ring finger**: it has the furthest to go. Lift all three together and land them as a group."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "G"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "Four beats of each",
+      "body": "Down strums on every beat. If the change isn't ready, keep strumming the open strings for that beat and land on the next one.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

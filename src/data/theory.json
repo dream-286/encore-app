@@ -1,0 +1,100 @@
+[
+  {
+    "id": "notes",
+    "title": "Notes and the musical alphabet",
+    "summary": "Seven letters, twelve notes, and where they sit on your instrument.",
+    "body": [
+      "Western music uses twelve notes that repeat in every octave. Seven of them have letter names, **A B C D E F G**; the other five sit between them and are called **sharps** (♯) or **flats** (♭).",
+      "Between most letters there's a sharp or flat, except **B–C** and **E–F**, which are only a half step apart. On a fretted instrument a half step is one fret; on a piano it's the very next key, black or white.",
+      "The map below shows the natural notes on your instrument. Pink notes are C. Tap any note to hear it."
+    ],
+    "tool": "notemap",
+    "lessons": {
+      "ukulele": "notes-on-the-fretboard",
+      "guitar": "guitar-notes-on-the-low-strings",
+      "piano": "piano-finding-middle-c"
+    }
+  },
+  {
+    "id": "intervals",
+    "title": "Intervals",
+    "summary": "The distance between two notes, and what each distance sounds like.",
+    "body": [
+      "An **interval** is the distance between two notes, counted in half steps. Intervals are the building blocks of melodies and chords.",
+      "A **major third** (4 half steps) and a **perfect fifth** (7) on top of a root make a major chord. Swap in a **minor third** (3) and the chord turns minor.",
+      "Pick a starting note and an interval to hear it, then try singing the second note before you press play."
+    ],
+    "tool": "intervals",
+    "lessons": {
+      "ukulele": "intervals",
+      "piano": "piano-half-and-whole-steps"
+    }
+  },
+  {
+    "id": "scales",
+    "title": "Scales",
+    "summary": "The step patterns that give music its home and its mood.",
+    "body": [
+      "A **scale** is a set of notes in order. The **major scale** follows the pattern **whole, whole, half, whole, whole, whole, half**, where a whole step is two frets (two keys along on a piano) and a half step is one.",
+      "The **natural minor** scale uses a different pattern and sounds darker. Every major scale has a **relative minor** that shares its notes: C major and A minor, G major and E minor, F major and D minor.",
+      "**Pentatonic** scales leave out two notes, which makes them hard to sound wrong with. They're the usual place to start improvising.",
+      "Every scale is drawn on your instrument in the Reference room under Scales."
+    ],
+    "tool": "scales",
+    "lessons": {
+      "ukulele": "scales",
+      "guitar": "guitar-the-pentatonic-box",
+      "piano": "piano-the-major-scale"
+    }
+  },
+  {
+    "id": "chords",
+    "title": "How chords are built",
+    "summary": "Root, third and fifth, and what a 7th adds.",
+    "body": [
+      "A **triad** stacks three notes: a **root**, a **third** above it and a **fifth** above that. The root names the chord.",
+      "**Major** = root + 4 half steps + 3 more (C E G). **Minor** = root + 3 + 4 (A C E). That one-half-step change in the third is the difference between bright and tender.",
+      "A **7th chord** adds a fourth note. **G7** (G B D F) is the dominant 7th of C, full of pull toward home. **Cmaj7** (C E G B) is soft and dreamy.",
+      "A triad has three notes. A ukulele's four strings usually double one of them, a guitar's six strings double two or three, and on piano each note simply gets its own finger."
+    ],
+    "tool": "chords",
+    "lessons": {
+      "ukulele": "major-and-minor",
+      "guitar": "guitar-major-and-minor",
+      "piano": "piano-major-and-minor"
+    }
+  },
+  {
+    "id": "keys",
+    "title": "Keys and the chords in them",
+    "summary": "Why C, F, G and Am belong together, and how to find a song's key.",
+    "body": [
+      "A song's **key** is its home note and the scale built on it. Building a chord on each note of the scale gives the seven chords of the key, written in numerals: **I ii iii IV V vi vii°**.",
+      "The **I, IV and V** chords carry most folk, blues and rock songs. The **V7** chord pulls strongly back to **I**, which is why songs so often end V7 → I.",
+      "Choose a key below to see its chords. The ones in your chord library are tap-to-hear."
+    ],
+    "tool": "keys",
+    "lessons": {
+      "ukulele": "why-chords-belong-together",
+      "guitar": "guitar-keys-and-chord-families",
+      "piano": "piano-keys-and-chord-families"
+    }
+  },
+  {
+    "id": "rhythm",
+    "title": "Rhythm and time signatures",
+    "summary": "Beats, bars, tempo and counting eighth notes.",
+    "body": [
+      "The **beat** is the steady pulse of music, and **tempo** is how fast it goes in beats per minute (BPM).",
+      "Beats group into **bars**. A **time signature** tells you how many: **4/4** has four beats per bar, **3/4** has three (a waltz), **6/8** has two big beats each split into three.",
+      "Splitting each beat in half gives **eighth notes**, counted **1 & 2 & 3 & 4 &**. Strumming patterns are written on those eight slots: down on the numbers, up on the ands.",
+      "The Studio's strumming visualiser shows patterns in time, and the metronome helps you keep the beat steady."
+    ],
+    "tool": "rhythm",
+    "lessons": {
+      "ukulele": "counting-1-2-3-4",
+      "guitar": "guitar-steady-down-strums",
+      "piano": "piano-beats-and-tempo"
+    }
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "id": "keys",
+  "instrument": "ukulele",
+  "level": "theory",
+  "title": "Keys",
+  "minutes": 9,
+  "summary": "What it means for a song to be 'in C' or 'in G', and the chords that come with each key.",
+  "teaches": [
+    "D",
+    "Em"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Keys",
+      "goal": "Tell which key a song is in and play the main chords of C and G.",
+      "checklist": [
+        {
+          "label": "Home base",
+          "minutes": 2
+        },
+        {
+          "label": "Key of G",
+          "minutes": 3
+        },
+        {
+          "label": "Relative minor",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Home base",
+      "heading": "A key is a home note and its scale",
+      "body": [
+        "A song's **key** is its home note plus the scale built on it. A song in C major uses the notes of the C major scale, and it feels finished when it lands on C.",
+        "Each major key has its own number of sharps or flats: **C** has none, **G** has one sharp (F♯), **F** has one flat (B♭).",
+        "A quick way to guess a song's key: look at its first and last chords. They're usually the home chord."
+      ]
+    },
+    {
+      "kind": "shape",
+      "title": "Key of G",
+      "chord": "D",
+      "body": "The key of G uses **G, C and D**. D is three fingers side by side on the 2nd fret: **index** on G, **middle** on C, **ring** on E."
+    },
+    {
+      "kind": "shape",
+      "title": "Key of G",
+      "chord": "Em",
+      "body": "**Em** is the minor chord of the key of G. Ring on C 4, middle on E 3, index on A 2."
+    },
+    {
+      "kind": "why",
+      "title": "Relative minor",
+      "body": "A minor uses exactly the same notes as C major, just centred on A. That makes A minor the **relative minor** of C.",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "heading": "Every major key has a relative minor"
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which major key has one sharp, F♯?",
+      "options": [
+        "C major",
+        "G major",
+        "F major"
+      ],
+      "answer": 1,
+      "explain": "G major has one sharp, F♯. C has none and F has one flat, B♭."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "A song uses C, F and G7, starts on C and ends on C. What key is it probably in?",
+      "options": [
+        "C major",
+        "F major",
+        "G major"
+      ],
+      "answer": 0,
+      "explain": "Songs usually start and end on the home chord, and C, F and G7 are the I, IV and V of C major."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

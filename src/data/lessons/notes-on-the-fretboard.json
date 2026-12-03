@@ -1,0 +1,196 @@
+{
+  "id": "notes-on-the-fretboard",
+  "instrument": "ukulele",
+  "level": "theory",
+  "title": "Notes on the fretboard",
+  "minutes": 9,
+  "summary": "The musical alphabet, sharps and flats, and how to work out the note at any fret.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Notes on the fretboard",
+      "goal": "Name the note at any fret on the first five frets.",
+      "checklist": [
+        {
+          "label": "The musical alphabet",
+          "minutes": 3
+        },
+        {
+          "label": "Finding notes",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        },
+        {
+          "label": "Find them",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "The musical alphabet",
+      "heading": "Seven letters, twelve notes",
+      "body": [
+        "Notes are named with seven letters: **A B C D E F G**, then back to A.",
+        "Between most neighbouring letters there's an extra note, a **sharp** (♯, one half step up) or **flat** (♭, one half step down). C♯ and D♭ are the same note with two names.",
+        "Two pairs have **no note between them: B–C and E–F**. That gives twelve different notes in all."
+      ],
+      "figure": {
+        "kind": "notes",
+        "sets": [
+          {
+            "label": "the natural notes",
+            "notes": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Finding notes",
+      "heading": "Count up from the open string",
+      "body": [
+        "Every fret is one half step. To find a note, start from the open string's name and count up the alphabet, one fret per half step, remembering B–C and E–F are neighbours.",
+        "Here are the natural notes on all four strings up to the 5th fret. Tap them to hear each one."
+      ],
+      "figure": {
+        "kind": "fretboard",
+        "frets": 5,
+        "marks": [
+          {
+            "string": 0,
+            "fret": 0,
+            "label": "G"
+          },
+          {
+            "string": 0,
+            "fret": 2,
+            "label": "A"
+          },
+          {
+            "string": 0,
+            "fret": 4,
+            "label": "B"
+          },
+          {
+            "string": 0,
+            "fret": 5,
+            "label": "C",
+            "root": true
+          },
+          {
+            "string": 1,
+            "fret": 0,
+            "label": "C",
+            "root": true
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "label": "D"
+          },
+          {
+            "string": 1,
+            "fret": 4,
+            "label": "E"
+          },
+          {
+            "string": 1,
+            "fret": 5,
+            "label": "F"
+          },
+          {
+            "string": 2,
+            "fret": 0,
+            "label": "E"
+          },
+          {
+            "string": 2,
+            "fret": 1,
+            "label": "F"
+          },
+          {
+            "string": 2,
+            "fret": 3,
+            "label": "G"
+          },
+          {
+            "string": 2,
+            "fret": 5,
+            "label": "A"
+          },
+          {
+            "string": 3,
+            "fret": 0,
+            "label": "A"
+          },
+          {
+            "string": 3,
+            "fret": 2,
+            "label": "B"
+          },
+          {
+            "string": 3,
+            "fret": 3,
+            "label": "C",
+            "root": true
+          },
+          {
+            "string": 3,
+            "fret": 5,
+            "label": "D"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "What note is on the C string at the 2nd fret?",
+      "options": [
+        "C♯",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "explain": "C, then C♯ at the 1st fret, then D at the 2nd."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "What note is on the E string at the 1st fret?",
+      "options": [
+        "F",
+        "F♯",
+        "E♯"
+      ],
+      "answer": 0,
+      "explain": "E and F are only a half step apart, so one fret up from E is F."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Find every C",
+      "tasks": [
+        "Play the open **C** string.",
+        "Find the C on the **A string** (3rd fret) and on the **G string** (5th fret).",
+        "Play all three and hear that they're the same note name, at different heights."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

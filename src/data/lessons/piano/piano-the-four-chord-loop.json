@@ -1,0 +1,75 @@
+{
+  "id": "piano-the-four-chord-loop",
+  "instrument": "piano",
+  "level": "songs",
+  "title": "The four-chord loop",
+  "minutes": 10,
+  "summary": "C, G, Am, F: the loop behind a whole generation of pop songs, with both hands.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "The four-chord loop",
+      "goal": "Play C, G, Am and F round and round in time.",
+      "checklist": [
+        {
+          "label": "The loop",
+          "minutes": 2
+        },
+        {
+          "label": "Changes",
+          "minutes": 3
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "The loop",
+      "heading": "I – V – vi – IV",
+      "body": [
+        "In C, chords I, V, vi and IV are **C, G, Am and F**. Hum almost any chart hit over them and it'll fit somewhere.",
+        "You know all four already, and they all sit around middle C."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      }
+    },
+    {
+      "kind": "learn",
+      "title": "Changes",
+      "from": "Am",
+      "to": "F",
+      "body": "Am to F is the move people miss. Thumb stays on C, middle finger steps from E up to F, and the little finger stays on A."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "rounds": 2,
+      "bpm": 72,
+      "heading": "C, G, Am, F",
+      "body": "One bar each with the pop push rhythm.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-DUDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

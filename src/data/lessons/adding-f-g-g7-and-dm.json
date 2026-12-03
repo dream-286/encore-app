@@ -1,0 +1,103 @@
+{
+  "id": "adding-f-g-g7-and-dm",
+  "instrument": "ukulele",
+  "level": "learning-chords",
+  "title": "Adding F, G, G7 and Dm",
+  "minutes": 14,
+  "summary": "Four more chords, and with them most of the songs in the Songs room.",
+  "teaches": [
+    "F",
+    "G",
+    "G7",
+    "Dm"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Adding F, G, G7 and Dm",
+      "goal": "Play F, G, G7 and Dm, and change between the ones that share fingers.",
+      "checklist": [
+        {
+          "label": "Learn F and Dm",
+          "minutes": 4
+        },
+        {
+          "label": "Learn G and G7",
+          "minutes": 4
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play them",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn F",
+      "chord": "F",
+      "body": "Two fingers: **middle** on the G string, 2nd fret, and **index** on the E string, 1st fret."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn Dm",
+      "chord": "Dm",
+      "body": "Start from F and add your **ring finger** on the C string, 2nd fret."
+    },
+    {
+      "kind": "learn",
+      "title": "Learn the move",
+      "from": "F",
+      "to": "Dm",
+      "heading": "F to Dm: add one finger",
+      "body": "Two fingers stay exactly where they are. Only the ring finger lands."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn G",
+      "chord": "G",
+      "body": "Three fingers in a little triangle: **index** on C 2, **middle** on A 2, **ring** on E 3."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn G7",
+      "chord": "G7",
+      "body": "A triangle the other way up: **middle** on C 2, **index** on E 1, **ring** on A 2. It sounds like G with a pull toward C."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Going from F to Dm, what changes?",
+      "options": [
+        "Everything moves",
+        "The ring finger lands on the C string, 2nd fret",
+        "The index finger lifts off"
+      ],
+      "answer": 1,
+      "explain": "F and Dm share two fingers. Adding the ring finger on the C string turns F into Dm."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "F",
+        "G7",
+        "C"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "C, F, G7, C",
+      "body": "Four beats each. This little loop is the backbone of hundreds of songs.",
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

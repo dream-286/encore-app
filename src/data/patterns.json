@@ -1,0 +1,9 @@
+[
+  { "id": "downs", "name": "Steady downs", "pattern": "D-D-D-D-", "beatsPerBar": 4, "about": "One down strum per beat. The place to start, and great for new chord changes." },
+  { "id": "down-up", "name": "Down-up eighths", "pattern": "DUDUDUDU", "beatsPerBar": 4, "about": "Down on every beat, up on every &. Even and driving." },
+  { "id": "folk", "name": "Folk strum", "pattern": "D-DU-UDU", "beatsPerBar": 4, "about": "Down, down-up, up-down-up. The most used pattern on the ukulele and guitar." },
+  { "id": "pop", "name": "Pop push", "pattern": "D-D-DUDU", "beatsPerBar": 4, "about": "Two downs, then a rush of down-ups into the next bar." },
+  { "id": "blues", "name": "Slow shuffle", "pattern": "D-D-D-DU", "beatsPerBar": 4, "about": "Steady downs with a little up strum leading into each new bar." },
+  { "id": "waltz", "name": "Waltz", "pattern": "D-D-D-", "beatsPerBar": 3, "about": "Three downs for songs in 3/4. Lean on beat 1." },
+  { "id": "waltz-lilt", "name": "Waltz lilt", "pattern": "D-DUDU", "beatsPerBar": 3, "about": "Down, down-up, down-up. A flowing pattern for slow songs in three." }
+]

@@ -1,0 +1,79 @@
+{
+  "id": "fingers-without-buzzing",
+  "instrument": "ukulele",
+  "level": "learning-chords",
+  "title": "Fingers without buzzing",
+  "minutes": 7,
+  "summary": "The three usual causes of buzzing and muffled strings, and how to fix each one.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Fingers without buzzing",
+      "goal": "Get every string in a chord to ring clearly.",
+      "checklist": [
+        {
+          "label": "Why strings buzz",
+          "minutes": 2
+        },
+        {
+          "label": "Test one finger",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Fix it",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Why strings buzz",
+      "heading": "Three usual suspects",
+      "body": [
+        "**Too far from the fret.** Slide your fingertip right up behind the fret wire.",
+        "**Not quite enough pressure.** Press a little firmer with your fingertip, not the pad. Short fingernails help.",
+        "**Another finger touching a string.** Arch your fingers so each one comes down from above, like a hammer, and only touches its own string.",
+        "Keep your thumb behind the neck. It gives your fingers the angle they need to arch."
+      ]
+    },
+    {
+      "kind": "shape",
+      "title": "Practise",
+      "chord": "C",
+      "heading": "Test with one finger",
+      "body": "C uses just your ring finger on the A string, 3rd fret. Play each string on its own: all four should ring."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "The A string buzzes when you play C. What's the first thing to check?",
+      "options": [
+        "Strum harder",
+        "Move your ring finger closer to the 3rd fret",
+        "Press the string with the flat of your finger"
+      ],
+      "answer": 1,
+      "explain": "Most buzzing comes from pressing too far from the fret. Right behind it is clearest."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Find the clear spot",
+      "tasks": [
+        "Press the **A string at the 3rd fret** right behind the fret wire and pluck it.",
+        "Slide your finger back toward the 2nd fret a little at a time, plucking as you go. Hear the buzz arrive?",
+        "Now press as lightly as you can while still getting a clear note. That's all the pressure you need.",
+        "Make the **C** chord and pluck each string. If one is muffled, check which finger is touching it."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

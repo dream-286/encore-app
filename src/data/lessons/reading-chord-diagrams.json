@@ -1,0 +1,110 @@
+{
+  "id": "reading-chord-diagrams",
+  "instrument": "ukulele",
+  "level": "learning-chords",
+  "title": "Reading chord diagrams",
+  "minutes": 7,
+  "summary": "Strings, frets, dots and circles: read any chord diagram in the app and turn it into a shape on your ukulele.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Reading chord diagrams",
+      "goal": "Read a chord diagram and place your fingers from it.",
+      "checklist": [
+        {
+          "label": "Strings and frets",
+          "minutes": 2
+        },
+        {
+          "label": "Dots and circles",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        },
+        {
+          "label": "Make a shape",
+          "minutes": 1
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Strings and frets",
+      "heading": "A picture of the neck, standing up",
+      "body": [
+        "A chord diagram shows the neck as if the ukulele were standing up and facing you.",
+        "The four **vertical lines** are the strings, **G, C, E, A** from left to right. The thick bar at the top is the **nut**, and the **horizontal lines** are the frets."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "C",
+          "G7"
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Dots and circles",
+      "heading": "Each finger has a number and a colour",
+      "body": [
+        "A **dot** shows where to press. The number in it is the finger to use: **1** index, **2** middle, **3** ring, **4** little. In Encore each finger always has the same colour.",
+        "An **open circle** above a string means play it open, without pressing. An **×** means don't let that string sound.",
+        "A long bar across several strings is a **barre**: one finger lying flat across them. You'll meet those in Level 6."
+      ]
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In this F diagram, which finger presses the E string?",
+      "options": [
+        "Index finger (1)",
+        "Middle finger (2)",
+        "Ring finger (3)"
+      ],
+      "answer": 0,
+      "explain": "The dot on the E string at the 1st fret shows a 1, the index finger. The middle finger takes the G string at the 2nd fret.",
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "F"
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "What does an open circle above a string mean?",
+      "options": [
+        "Don't play that string",
+        "Play that string without pressing it",
+        "Press it at the 1st fret"
+      ],
+      "answer": 1,
+      "explain": "An open circle means the string rings open. An × would mean leave it silent."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Make a shape from its diagram",
+      "tasks": [
+        "Look at the **G7** diagram earlier in this lesson.",
+        "Place each finger where its dot is, using the finger number shown.",
+        "Pluck each string one at a time to check it rings, then strum."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "G7"
+        ]
+      }
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

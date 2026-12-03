@@ -1,0 +1,75 @@
+{
+  "id": "guitar-the-four-chord-loop",
+  "instrument": "guitar",
+  "level": "songs",
+  "title": "The four-chord loop",
+  "minutes": 10,
+  "summary": "G, D, Em, C: the loop behind a whole generation of pop songs.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "The four-chord loop",
+      "goal": "Play G, D, Em and C round and round in time.",
+      "checklist": [
+        {
+          "label": "The loop",
+          "minutes": 2
+        },
+        {
+          "label": "Changes",
+          "minutes": 3
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "The loop",
+      "heading": "I – V – vi – IV",
+      "body": [
+        "In G, these are chords I, V, vi and IV: **G, D, Em, C**. Hum almost any chart hit over them and it'll fit somewhere.",
+        "You know all four already. The work is in the changes."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      }
+    },
+    {
+      "kind": "learn",
+      "title": "Changes",
+      "from": "Em",
+      "to": "C",
+      "body": "Em to C is the trickiest change here. Your **middle** and **ring** fingers both move up a string, and your **index** lands on the B string."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "rounds": 2,
+      "bpm": 76,
+      "heading": "G, D, Em, C",
+      "body": "One bar each with the pop push.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-DUDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

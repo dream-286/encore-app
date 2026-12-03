@@ -1,0 +1,96 @@
+{
+  "id": "piano-finger-numbers",
+  "instrument": "piano",
+  "level": "getting-to-know",
+  "title": "Finger numbers",
+  "minutes": 6,
+  "summary": "Thumbs are 1, little fingers are 5, on both hands. The numbers every piano lesson and score uses.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Finger numbers",
+      "goal": "Know your finger numbers on both hands.",
+      "checklist": [
+        {
+          "label": "The numbers",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        },
+        {
+          "label": "Try it",
+          "minutes": 2
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "The numbers",
+      "heading": "Thumb is 1",
+      "body": [
+        "On piano, fingers are numbered from the thumb: **1 thumb, 2 index, 3 middle, 4 ring, 5 little**. Both hands use the same numbers.",
+        "Set your right thumb on middle C and let each finger sit on the next white key: 1 on C, 2 on D, 3 on E, 4 on F, 5 on G. Each finger keeps the same colour all through the app."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C4",
+            "label": "1",
+            "finger": 1
+          },
+          {
+            "key": "D4",
+            "label": "2",
+            "finger": 2
+          },
+          {
+            "key": "E4",
+            "label": "3",
+            "finger": 3
+          },
+          {
+            "key": "F4",
+            "label": "4",
+            "finger": 4
+          },
+          {
+            "key": "G4",
+            "label": "5",
+            "finger": 5
+          }
+        ]
+      },
+      "tip": "Tap each key to hear it."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which finger is number 4?",
+      "options": [
+        "Index",
+        "Middle",
+        "Ring"
+      ],
+      "answer": 2,
+      "explain": "1 thumb, 2 index, 3 middle, 4 ring, 5 little."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it",
+      "heading": "Call out the numbers",
+      "tasks": [
+        "Tap fingers 1 to 5 on your leg, saying each number, with each hand.",
+        "On the keys, right hand in C position, play 1 2 3 4 5 and back down 5 4 3 2 1.",
+        "Play 1 3 5 together. That's your first chord, coming soon."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

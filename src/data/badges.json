@@ -1,0 +1,86 @@
+[
+  {
+    "id": "first-note",
+    "name": "First note",
+    "description": "Finished your first lesson",
+    "icon": "note"
+  },
+  {
+    "id": "streak-3",
+    "name": "Warming up",
+    "description": "Practised 3 days in a row",
+    "icon": "flame"
+  },
+  {
+    "id": "streak-7",
+    "name": "Full week",
+    "description": "Practised 7 days in a row",
+    "icon": "flame"
+  },
+  {
+    "id": "streak-30",
+    "name": "Encore!",
+    "description": "Practised 30 days in a row",
+    "icon": "star"
+  },
+  {
+    "id": "minutes-60",
+    "name": "First hour",
+    "description": "Practised for 60 minutes in total",
+    "icon": "clock"
+  },
+  {
+    "id": "lessons-10",
+    "name": "Ten lessons",
+    "description": "Finished 10 lessons",
+    "icon": "path"
+  },
+  {
+    "id": "rest-day-used",
+    "name": "Well rested",
+    "description": "Used a rest day and kept your streak",
+    "icon": "moon"
+  },
+  {
+    "id": "level-first-strum",
+    "name": "First strum",
+    "description": "Finished Level 1, Getting to know your instrument",
+    "icon": "star"
+  },
+  {
+    "id": "level-first-notes",
+    "name": "First notes",
+    "description": "Finished Level 1 on piano, Getting to know the keys",
+    "icon": "star"
+  },
+  {
+    "id": "level-chord-collector",
+    "name": "Chord collector",
+    "description": "Finished Level 2, Learning chords",
+    "icon": "star"
+  },
+  {
+    "id": "level-on-the-beat",
+    "name": "On the beat",
+    "description": "Finished Level 3, Rhythm and strumming",
+    "icon": "star"
+  },
+  {
+    "id": "level-first-song",
+    "name": "First song",
+    "description": "Finished Level 4, Playing songs",
+    "icon": "song"
+  },
+  {
+    "id": "level-theory-explorer",
+    "name": "Theory explorer",
+    "description": "Finished Level 5, Music theory",
+    "icon": "star"
+  },
+  {
+    "id": "level-headliner",
+    "name": "Headliner",
+    "description": "Finished Level 6, Beyond the basics",
+    "icon": "star"
+  }
+]

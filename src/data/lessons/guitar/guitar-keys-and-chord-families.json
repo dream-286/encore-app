@@ -1,0 +1,102 @@
+{
+  "id": "guitar-keys-and-chord-families",
+  "instrument": "guitar",
+  "level": "theory",
+  "title": "Keys and chord families",
+  "minutes": 9,
+  "summary": "Why G, C, D and Em belong together: the key of G and the seven chords built from its scale.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Keys and chord families",
+      "goal": "Know which chords belong to the keys of G and C.",
+      "checklist": [
+        {
+          "label": "A key",
+          "minutes": 3
+        },
+        {
+          "label": "The family",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "A key",
+      "heading": "Seven notes, one home",
+      "body": [
+        "A **key** is a set of seven notes with one feeling like home. The key of **G major** uses G A B C D E F♯.",
+        "Build a chord on each of those notes using only notes from the key, and you get the family: **G, Am, Bm, C, D, Em** and F♯dim."
+      ],
+      "figure": {
+        "kind": "notes",
+        "sets": [
+          {
+            "label": "Key of G",
+            "notes": [
+              "G",
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F♯"
+            ]
+          },
+          {
+            "label": "Key of C",
+            "notes": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "The family",
+      "heading": "The chords you'll meet most",
+      "body": [
+        "In any major key, chords **I, IV and V** are major and **ii, iii and vi** are minor. In G that's **G, C, D** and **Am, Bm, Em**.",
+        "That's why the four-chord loop sounds so natural: G, D, Em and C are all family."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "Em"
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which chord does NOT belong to the key of G?",
+      "options": [
+        "Em",
+        "C",
+        "F"
+      ],
+      "answer": 2,
+      "explain": "The key of G has F♯, not F, so an F major chord sits outside it."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

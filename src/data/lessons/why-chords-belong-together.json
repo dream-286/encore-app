@@ -1,0 +1,119 @@
+{
+  "id": "why-chords-belong-together",
+  "instrument": "ukulele",
+  "level": "theory",
+  "title": "Why chords belong together",
+  "minutes": 10,
+  "summary": "Build the seven chords of a key from its scale, and see why some progressions feel like coming home.",
+  "teaches": [
+    "E7",
+    "A7"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Why chords belong together",
+      "goal": "Build the chords of C major and hear why V7 pulls back to I.",
+      "checklist": [
+        {
+          "label": "Chords from a scale",
+          "minutes": 3
+        },
+        {
+          "label": "Tension and home",
+          "minutes": 3
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Chords from a scale",
+      "heading": "Stack every other note",
+      "body": [
+        "Take the C major scale and build a chord on each note by stacking every other note: C-E-G, D-F-A, E-G-B and so on.",
+        "You get seven chords: **C, Dm, Em, F, G, Am** and B diminished. Written as numerals: **I ii iii IV V vi vii°**. Capitals are major, small letters minor.",
+        "That's why C, F, G and Am sound so good together: they're all made from the same seven notes."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "C",
+          "Dm",
+          "Em",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Tension and home",
+      "heading": "The V7 chord wants to resolve",
+      "body": [
+        "The **V** chord, with its **7th** added, has a strong pull back to the home chord. In C, **G7** pulls to **C**.",
+        "Same in minor keys: in A minor, **E7** pulls to **Am**. Listen for that 'nearly there, now home' feeling at the end of songs.",
+        "**A7** works the same way toward D, and you'll find it in songs like Jingle Bells."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "E7",
+          "Am",
+          "A7"
+        ]
+      }
+    },
+    {
+      "kind": "shape",
+      "title": "New chord",
+      "chord": "E7",
+      "body": "Index on G 1, middle on C 2, ring on A 2. The open E rings in the middle."
+    },
+    {
+      "kind": "shape",
+      "title": "New chord",
+      "chord": "A7",
+      "body": "Just your index on the C string, 1st fret. It's A major with an added G, the open G string."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In the key of C, which chord is the vi?",
+      "options": [
+        "Dm",
+        "Em",
+        "Am"
+      ],
+      "answer": 2,
+      "explain": "Counting up the scale, the 6th note of C major is A, and the chord built on it is A minor."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "Am",
+        "Dm",
+        "E7",
+        "Am"
+      ],
+      "rounds": 2,
+      "bpm": 70,
+      "heading": "Am, Dm, E7, Am",
+      "body": "Hear how E7 leans toward Am, and how landing back on Am feels like home.",
+      "pattern": "D-DU-UDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

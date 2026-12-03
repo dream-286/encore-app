@@ -1,0 +1,136 @@
+{
+  "id": "melodies",
+  "instrument": "ukulele",
+  "level": "beyond",
+  "title": "Melodies",
+  "minutes": 9,
+  "summary": "Play a tune one note at a time, using the notes you found in Level 5.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Melodies",
+      "goal": "Play the opening of Ode to Joy on the C and E strings.",
+      "checklist": [
+        {
+          "label": "Reading the notes",
+          "minutes": 3
+        },
+        {
+          "label": "Hear it",
+          "minutes": 1
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 4
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Reading the notes",
+      "heading": "Ode to Joy, from Beethoven's 9th",
+      "body": [
+        "This tune (public domain) uses just five notes: **C, D, E, F and G**.",
+        "On the ukulele: **C** is the open C string, **D** is the C string at the 2nd fret, **E** is the open E string, **F** is the E string at the 1st fret, and **G** is the E string at the 3rd fret.",
+        "The first line goes: **E E F G | G F E D | C C D E | E D D**."
+      ],
+      "figure": {
+        "kind": "fretboard",
+        "frets": 5,
+        "marks": [
+          {
+            "string": 1,
+            "fret": 0,
+            "label": "C",
+            "root": true
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "label": "D"
+          },
+          {
+            "string": 2,
+            "fret": 0,
+            "label": "E"
+          },
+          {
+            "string": 2,
+            "fret": 1,
+            "label": "F"
+          },
+          {
+            "string": 2,
+            "fret": 3,
+            "label": "G"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Hear it",
+      "heading": "Listen first",
+      "body": [
+        "Play the line and follow along on the fretboard above. Then you try."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "Ode to Joy, first line",
+            "notes": [
+              "E4",
+              "E4",
+              "F4",
+              "G4",
+              "G4",
+              "F4",
+              "E4",
+              "D4",
+              "C4",
+              "C4",
+              "D4",
+              "E4",
+              "E4",
+              "D4",
+              "D4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Where do you play G in this tune?",
+      "options": [
+        "C string, 2nd fret",
+        "E string, 3rd fret",
+        "A string, open"
+      ],
+      "answer": 1,
+      "explain": "E, F at the 1st fret, F♯ at the 2nd, G at the 3rd fret of the E string."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Play Ode to Joy",
+      "tasks": [
+        "Play the first line very slowly, one note at a time.",
+        "Use your index for the 1st fret, middle for the 2nd and ring for the 3rd.",
+        "Play it with the Studio metronome at **60 BPM**, one note per click.",
+        "The second line is the same, ending **D C C** instead of **D D**. Try it."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

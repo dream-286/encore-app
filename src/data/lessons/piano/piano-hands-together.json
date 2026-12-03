@@ -1,0 +1,72 @@
+{
+  "id": "piano-hands-together",
+  "instrument": "piano",
+  "level": "rhythm",
+  "title": "Hands together, slowly",
+  "minutes": 9,
+  "summary": "Left hand holds, right hand plays: the simplest way to get both hands working as a team.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Hands together, slowly",
+      "goal": "Play chords in both hands at the same moment.",
+      "checklist": [
+        {
+          "label": "One at a time",
+          "minutes": 2
+        },
+        {
+          "label": "Together",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "One at a time",
+      "heading": "Learn each hand alone first",
+      "body": [
+        "Before putting hands together, play each hand alone until it's easy. Right hand: the chords. Left hand: the roots.",
+        "Your brain learns the two parts separately, then joins them. Rushing this step is the main reason hands-together feels hard."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Together",
+      "heading": "Land together, then hold",
+      "body": [
+        "Play both hands at **exactly the same moment** on beat 1, then hold them both for four beats. Count out loud.",
+        "When that's steady, keep the left hand holding and play the right hand on every beat."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-D-D-D-"
+      }
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "rounds": 2,
+      "bpm": 56,
+      "heading": "C, G, Am, F, both hands",
+      "body": "Left hand root held for the bar, right hand chord on every beat.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

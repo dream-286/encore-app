@@ -1,0 +1,78 @@
+{
+  "id": "guitar-power-chords",
+  "instrument": "guitar",
+  "level": "beyond",
+  "title": "Power chords",
+  "minutes": 9,
+  "summary": "Two fingers, two notes, and a shape you can slide anywhere: the sound of rock guitar.",
+  "teaches": [
+    "E5",
+    "A5"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Power chords",
+      "goal": "Play E5 and A5 and hear why rock players love them.",
+      "checklist": [
+        {
+          "label": "Learn E5",
+          "minutes": 2
+        },
+        {
+          "label": "Learn A5",
+          "minutes": 2
+        },
+        {
+          "label": "Why it works",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 3
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn E5",
+      "chord": "E5",
+      "body": "**Index** on the A string and **ring** on the D string, both at the 2nd fret. Strum only the **low three** strings."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn A5",
+      "chord": "A5",
+      "body": "The same shape moved over a string: play only the A, D and G strings."
+    },
+    {
+      "kind": "why",
+      "title": "Why it works",
+      "chords": [
+        "E5",
+        "A5"
+      ],
+      "body": "A power chord is just the **root and the 5th**, with no 3rd. Without the 3rd it's neither major nor minor, so it fits under almost anything and stays clear even with distortion.",
+      "heading": "No 3rd, no clash"
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "E5",
+        "A5"
+      ],
+      "rounds": 4,
+      "bpm": 90,
+      "heading": "E5 and A5, driving eighths",
+      "body": "Short down strums on every eighth note. Rest the side of your strumming hand lightly on the strings by the bridge to chug.",
+      "beatsPerChord": 4,
+      "pattern": "DDDDDDDD"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

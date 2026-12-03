@@ -1,0 +1,81 @@
+{
+  "id": "how-to-hold-it",
+  "instrument": "ukulele",
+  "level": "getting-to-know",
+  "title": "How to hold it",
+  "minutes": 6,
+  "summary": "A relaxed way to hold the ukulele, sitting or standing, so your hands are free to play.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "How to hold it",
+      "goal": "Hold the ukulele so it stays put and both hands can move freely.",
+      "checklist": [
+        {
+          "label": "The holding hand",
+          "minutes": 2
+        },
+        {
+          "label": "The strumming arm",
+          "minutes": 1
+        },
+        {
+          "label": "Checks",
+          "minutes": 1
+        },
+        {
+          "label": "Try it",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "The holding hand",
+      "heading": "Let the instrument rest, not hang",
+      "body": [
+        "Rest the body against your chest or stomach, with the neck pointing to your left (or right, if you play left-handed) and angled slightly upward.",
+        "Your strumming forearm gently holds the body in place. Your other hand shouldn't have to carry the weight, so it's free to move along the neck.",
+        "Put your **thumb behind the neck**, roughly opposite your first two fingers. Keep your wrist relaxed and slightly curved, and leave a little space between your palm and the neck."
+      ],
+      "tip": "Sitting down at first is easiest. Rest the body on your right thigh and keep your shoulders loose."
+    },
+    {
+      "kind": "read",
+      "title": "The strumming arm",
+      "heading": "Strum where the neck meets the body",
+      "body": [
+        "Let your strumming forearm rest on the top edge of the body, with your hand over the place where the **neck joins the body**. Strumming there sounds warmer and clearer than strumming over the sound hole.",
+        "The movement comes mostly from your **wrist**, like shaking water off your hand, with the elbow staying fairly still."
+      ]
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Where should the thumb of your fretting hand usually sit?",
+      "options": [
+        "Wrapped over the top of the neck",
+        "Behind the neck, roughly opposite your first two fingers",
+        "On the headstock"
+      ],
+      "answer": 1,
+      "explain": "Behind the neck gives your fingers room to arch over and press the strings cleanly."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Check your hold",
+      "tasks": [
+        "Hold the ukulele and let go with your fretting hand. Does it stay in place? If so, your forearm is doing its job.",
+        "Place your thumb behind the neck and let your fingers hover over the strings.",
+        "Do ten slow strums over the open strings, moving from the wrist, where the neck meets the body.",
+        "Shake out both hands. Tension is the enemy of a good sound."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

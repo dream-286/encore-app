@@ -1,0 +1,76 @@
+{
+  "id": "counting-1-2-3-4",
+  "instrument": "ukulele",
+  "level": "rhythm",
+  "title": "Counting 1 & 2 & 3 & 4 &",
+  "minutes": 8,
+  "summary": "Count every half beat out loud, so any strumming pattern becomes something you can read and say.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Counting 1 & 2 & 3 & 4 &",
+      "goal": "Count eighth notes out loud and strum a pattern from its count.",
+      "checklist": [
+        {
+          "label": "Counting the ands",
+          "minutes": 2
+        },
+        {
+          "label": "Read a pattern",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 4
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Counting the ands",
+      "heading": "Eight counts in a bar",
+      "body": [
+        "Splitting each beat in two gives **eighth notes**. Count them as **1 & 2 & 3 & 4 &**.",
+        "Your strumming hand already matches the count: **down on the numbers, up on the ands**.",
+        "Saying the count out loud while you strum feels odd at first but locks in your timing faster than anything else."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "DUDUDUDU"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Read a pattern",
+      "question": "This pattern has gaps. On which counts do you miss the strings?",
+      "options": [
+        "On the & after 1 and on 3",
+        "On 2 and 4",
+        "On every &"
+      ],
+      "answer": 0,
+      "explain": "Reading the slots: down on 1, miss the &, down on 2, up on &, miss 3, up on &, down on 4, up on &.",
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-DU-UDU"
+      }
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "Am"
+      ],
+      "rounds": 4,
+      "bpm": 66,
+      "heading": "Down, down, down-up-down-up",
+      "body": "Count out loud: **1, 2, 3 & 4 &**. Your hand still swings on every &, it just misses the strings on the first two.",
+      "pattern": "D-D-DUDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

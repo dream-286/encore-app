@@ -1,0 +1,109 @@
+{
+  "id": "piano-finding-middle-c",
+  "instrument": "piano",
+  "level": "getting-to-know",
+  "title": "Finding middle C",
+  "minutes": 6,
+  "summary": "C sits just left of every pair of black keys. The one nearest the middle is your home base.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Finding middle C",
+      "goal": "Find every C, and middle C, without counting keys.",
+      "checklist": [
+        {
+          "label": "Every C",
+          "minutes": 2
+        },
+        {
+          "label": "Middle C",
+          "minutes": 2
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Find them",
+          "minutes": 1
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "Every C",
+      "heading": "Left of the two black keys",
+      "body": [
+        "Find a group of **two black keys**. The white key just to their left is **C**. Every C on the keyboard sits in that same spot.",
+        "The white keys run **C D E F G A B**, then C again, one octave higher."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C3",
+            "root": true
+          },
+          {
+            "key": "C4",
+            "root": true
+          },
+          {
+            "key": "C5",
+            "root": true
+          }
+        ],
+        "from": "C3",
+        "to": "B5"
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Middle C",
+      "heading": "Home base",
+      "body": [
+        "The C nearest the middle of your keyboard, usually right in front of you, is **middle C**. Musicians call it **C4**.",
+        "Your first lessons start here, with your right thumb on middle C."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C4",
+            "label": "C",
+            "root": true
+          }
+        ],
+        "from": "F3",
+        "to": "G4"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Where is C, compared with the black keys?",
+      "options": [
+        "Just right of the group of three",
+        "Just left of the group of two",
+        "Between the two groups"
+      ],
+      "answer": 1,
+      "explain": "Every C sits just left of a pair of black keys."
+    },
+    {
+      "kind": "practice",
+      "title": "Find them",
+      "heading": "C all over",
+      "tasks": [
+        "Play every C from the bottom of the keyboard to the top.",
+        "Find middle C with your eyes closed: feel for the twos and threes near the middle.",
+        "Play middle C and the C above it together. Same note, an octave apart."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

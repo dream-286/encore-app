@@ -1,0 +1,94 @@
+{
+  "id": "playing-by-ear",
+  "instrument": "ukulele",
+  "level": "beyond",
+  "title": "Playing by ear",
+  "minutes": 9,
+  "summary": "Work out a song's chords by listening, starting with the home chord and the I, IV and V.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Playing by ear",
+      "goal": "Hear major versus minor, and tell I, IV and V apart.",
+      "checklist": [
+        {
+          "label": "Find home",
+          "minutes": 2
+        },
+        {
+          "label": "Major or minor",
+          "minutes": 2
+        },
+        {
+          "label": "Which chord",
+          "minutes": 2
+        },
+        {
+          "label": "Try a song",
+          "minutes": 3
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Find home",
+      "heading": "Start with the note that feels like the end",
+      "body": [
+        "Hum the last note of a song you know. That's usually the **home note**, the key.",
+        "Find that note on your ukulele by sliding up the A or C string until it matches your hum.",
+        "Now try the I, IV and V chords of that key. In C, that's C, F and G7; in G, it's G, C and D7. Most simple songs only need those."
+      ]
+    },
+    {
+      "kind": "ear",
+      "title": "Major or minor",
+      "question": "Major or minor?",
+      "options": [
+        {
+          "label": "Major (G)",
+          "chord": "G"
+        },
+        {
+          "label": "Minor (Em)",
+          "chord": "Em"
+        }
+      ],
+      "hint": "Bright and settled, or soft and tender?"
+    },
+    {
+      "kind": "ear",
+      "title": "Which chord",
+      "question": "In the key of C, which chord did you hear?",
+      "options": [
+        {
+          "label": "C, home",
+          "chord": "C"
+        },
+        {
+          "label": "F, the IV",
+          "chord": "F"
+        },
+        {
+          "label": "G7, the V",
+          "chord": "G7"
+        }
+      ],
+      "hint": "C sounds settled, F feels like stepping out, and G7 leans back toward C."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Work out a song you know",
+      "tasks": [
+        "Choose a simple song you can hum, like a folk song or a birthday song.",
+        "Find its home note on the ukulele, then strum the home chord.",
+        "Hum the song while strumming. When the chord starts to clash, try the IV, then the V.",
+        "Write the chords you find in your **Journal**."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "the-four-strings",
+  "instrument": "ukulele",
+  "level": "getting-to-know",
+  "title": "The four strings",
+  "minutes": 7,
+  "summary": "G, C, E and A: which string is which, and why the G string sounds higher than you might expect.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "The four strings",
+      "goal": "Know each string by name and by sound.",
+      "checklist": [
+        {
+          "label": "Meet the strings",
+          "minutes": 2
+        },
+        {
+          "label": "The high G",
+          "minutes": 2
+        },
+        {
+          "label": "Checks",
+          "minutes": 2
+        },
+        {
+          "label": "Play them",
+          "minutes": 1
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Meet the strings",
+      "heading": "G, C, E, A, from top to bottom",
+      "body": [
+        "Hold the ukulele as if to play. The string closest to your chin is **G**, then **C**, then **E**, and the one closest to the floor is **A**.",
+        "A handy way to remember the order is the old phrase **\"My Dog Has Fleas\"**, sung to the sound of the four strings.",
+        "Strings are also numbered from the floor up: A is the 1st string, E the 2nd, C the 3rd and G the 4th. Chord diagrams show them left to right as G, C, E, A."
+      ],
+      "figure": {
+        "kind": "strings"
+      },
+      "tip": "Tap each string above to hear its note."
+    },
+    {
+      "kind": "read",
+      "title": "The high G",
+      "heading": "The G string is the odd one out",
+      "body": [
+        "On most instruments the strings go from low to high. On a ukulele the top string, G, is tuned **higher** than the C next to it. This is called **re-entrant tuning**.",
+        "So the lowest note on your open strings is actually **C**, the 3rd string. The G sits between E and A in pitch, which is what gives the ukulele its bright, close-together sound."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "Strings in order: G C E A",
+            "notes": [
+              "G4",
+              "C4",
+              "E4",
+              "A4"
+            ]
+          },
+          {
+            "label": "Low to high: C E G A",
+            "notes": [
+              "C4",
+              "E4",
+              "G4",
+              "A4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which open string plays the lowest note on a standard ukulele?",
+      "options": [
+        "G, the string nearest your chin",
+        "C, the 3rd string",
+        "A, the string nearest the floor"
+      ],
+      "answer": 1,
+      "explain": "With re-entrant tuning the G is tuned up high, so C is the lowest open string."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Listen, then choose the string you heard",
+      "options": [
+        {
+          "label": "The C string, the lowest",
+          "notes": [
+            "C4"
+          ],
+          "melodic": true
+        },
+        {
+          "label": "The A string, the highest",
+          "notes": [
+            "A4"
+          ],
+          "melodic": true
+        }
+      ],
+      "hint": "C is the lowest open string and A is the highest. Play it more than once if you like."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Play each string on its own",
+      "tasks": [
+        "Pluck each string with your thumb, top to bottom, saying its name: **G, C, E, A**.",
+        "Pluck them from lowest to highest: **C, E, G, A**.",
+        "Hum along with the C string, then the A string, and notice the gap."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

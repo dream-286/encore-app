@@ -1,0 +1,139 @@
+{
+  "id": "piano-melody-and-bass",
+  "instrument": "piano",
+  "level": "songs",
+  "title": "Melody and bass together",
+  "minutes": 10,
+  "summary": "Ode to Joy in your right hand, with a simple C and G bass underneath: your first two-hand piece.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Melody and bass together",
+      "goal": "Play a melody with one hand and a bass with the other.",
+      "checklist": [
+        {
+          "label": "The parts",
+          "minutes": 3
+        },
+        {
+          "label": "Hear it",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "The parts",
+      "heading": "Right hand sings, left hand supports",
+      "body": [
+        "Right hand plays Ode to Joy in C position. Left hand plays just two notes: **C** (finger 5) and **G** (finger 1), one per bar, held.",
+        "Bars 1 to 3 have C in the bass, bar 4 has G. Learn each hand alone first."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "C3",
+            "label": "5",
+            "finger": 5,
+            "root": true
+          },
+          {
+            "key": "G3",
+            "label": "1",
+            "finger": 1
+          },
+          {
+            "key": "C4",
+            "label": "1",
+            "finger": 1
+          },
+          {
+            "key": "D4",
+            "label": "2",
+            "finger": 2
+          },
+          {
+            "key": "E4",
+            "label": "3",
+            "finger": 3
+          },
+          {
+            "key": "F4",
+            "label": "4",
+            "finger": 4
+          },
+          {
+            "key": "G4",
+            "label": "5",
+            "finger": 5
+          }
+        ],
+        "from": "C3",
+        "to": "B4"
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Hear it",
+      "heading": "Melody first",
+      "body": [
+        "Listen to the melody, then the bass line, then picture them together."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "Melody",
+            "notes": [
+              "E4",
+              "E4",
+              "F4",
+              "G4",
+              "G4",
+              "F4",
+              "E4",
+              "D4",
+              "C4",
+              "C4",
+              "D4",
+              "E4",
+              "E4",
+              "D4",
+              "D4"
+            ]
+          },
+          {
+            "label": "Bass: C C C G",
+            "notes": [
+              "C3",
+              "C3",
+              "C3",
+              "G3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "practice",
+      "title": "Play it",
+      "heading": "Hands together, slowly",
+      "tasks": [
+        "Right hand alone, three times.",
+        "Left hand alone: C held for three bars, G for one.",
+        "Together at half speed: left hand lands with the first note of each bar.",
+        "When that's easy, play it through without stopping."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

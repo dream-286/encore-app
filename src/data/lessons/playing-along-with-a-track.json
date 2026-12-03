@@ -1,0 +1,97 @@
+{
+  "id": "playing-along-with-a-track",
+  "instrument": "ukulele",
+  "level": "songs",
+  "title": "Playing along with a track",
+  "minutes": 10,
+  "summary": "Keep going when something slips, so the song carries on.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Playing along",
+      "goal": "Play a whole song through with the click without stopping.",
+      "checklist": [
+        {
+          "label": "Keep going",
+          "minutes": 2
+        },
+        {
+          "label": "Verse",
+          "minutes": 3
+        },
+        {
+          "label": "Chorus",
+          "minutes": 3
+        },
+        {
+          "label": "Wrap up",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "read",
+      "title": "Keep going",
+      "heading": "Never stop for a mistake",
+      "body": [
+        "When you play along with a track or other people, the music doesn't wait. If you miss a chord, **skip it and come in on the next beat 1**.",
+        "Look ahead: on the last beat of a bar, glance at the next chord so your fingers are already on their way.",
+        "Your strumming hand should never stop, even if the other hand is still moving. Strumming open strings for a beat sounds far better than stopping."
+      ]
+    },
+    {
+      "kind": "drill",
+      "title": "Verse",
+      "chords": [
+        "C",
+        "C",
+        "C",
+        "G7",
+        "C",
+        "C",
+        "G7",
+        "C"
+      ],
+      "rounds": 1,
+      "bpm": 80,
+      "heading": "Oh! Susanna, verse",
+      "body": "One bar per chord with down strums. Most of the verse is C, so use the time to get ready for G7.",
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "drill",
+      "title": "Chorus",
+      "chords": [
+        "F",
+        "F",
+        "C",
+        "G7",
+        "C",
+        "C",
+        "G7",
+        "C"
+      ],
+      "rounds": 1,
+      "bpm": 80,
+      "heading": "Oh! Susanna, chorus",
+      "body": "The chorus starts on F. Have your fingers ready before the count-in finishes.",
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Play the whole song",
+      "tasks": [
+        "Open **Oh! Susanna** in the Songs room.",
+        "Play verse and chorus with the play-along at a slow tempo.",
+        "If you miss a change, keep strumming and catch the next bar.",
+        "When it feels steady, mark the song as learned."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "first-chords-c-and-am",
+  "instrument": "ukulele",
+  "level": "learning-chords",
+  "title": "First chords: C and Am",
+  "minutes": 10,
+  "summary": "Two of the most useful chords on the ukulele, each with just one finger.",
+  "teaches": [
+    "C",
+    "Am"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "First chords: C and Am",
+      "goal": "Play C and A minor cleanly and hear how they differ.",
+      "checklist": [
+        {
+          "label": "Learn C",
+          "minutes": 2
+        },
+        {
+          "label": "Learn Am",
+          "minutes": 2
+        },
+        {
+          "label": "Ear check",
+          "minutes": 2
+        },
+        {
+          "label": "Play them",
+          "minutes": 4
+        }
+      ],
+      "note": "Have your ukulele nearby, tuned G-C-E-A."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn C",
+      "chord": "C",
+      "body": "One finger: your **ring finger** on the A string, 3rd fret. The other three strings ring open."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn Am",
+      "chord": "Am",
+      "body": "Also one finger: your **middle finger** on the G string, 2nd fret."
+    },
+    {
+      "kind": "ear",
+      "title": "Ear check",
+      "question": "Listen, then choose the chord you heard",
+      "options": [
+        {
+          "label": "C major, the brighter one",
+          "chord": "C"
+        },
+        {
+          "label": "A minor, the softer one",
+          "chord": "Am"
+        }
+      ]
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "Eight beats of each",
+      "body": "Strum down on every beat: eight beats of C, then eight of Am. There's plenty of time to get ready for each change.",
+      "beatsPerChord": 8,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "piano-reading-melody-notes",
+  "instrument": "piano",
+  "level": "beyond",
+  "title": "Reading melody notes",
+  "minutes": 10,
+  "summary": "The treble staff, from Every Good Boy to FACE, matched to the keys under your right hand.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Reading melody notes",
+      "goal": "Name the notes on the lines and spaces of the treble staff.",
+      "checklist": [
+        {
+          "label": "Lines",
+          "minutes": 3
+        },
+        {
+          "label": "Spaces",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        },
+        {
+          "label": "Practise",
+          "minutes": 2
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "Lines",
+      "heading": "Every Good Boy Deserves Fudge",
+      "body": [
+        "Melodies are written on the **treble staff**: five lines with the treble clef curled round the G line. From the bottom, the lines are **E G B D F**: Every Good Boy Deserves Fudge.",
+        "The bottom line, E, is the E just above middle C. Middle C itself sits on a little extra line below the staff."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "E4"
+          },
+          {
+            "key": "G4"
+          },
+          {
+            "key": "B4"
+          },
+          {
+            "key": "D5"
+          },
+          {
+            "key": "F5"
+          }
+        ],
+        "from": "C4",
+        "to": "G5"
+      }
+    },
+    {
+      "kind": "read",
+      "title": "Spaces",
+      "heading": "FACE",
+      "body": [
+        "The four spaces between the lines spell **F A C E** from the bottom up.",
+        "Lines and spaces alternate, so each step up the staff is one white key up the piano."
+      ],
+      "figure": {
+        "kind": "keyboard",
+        "marks": [
+          {
+            "key": "F4"
+          },
+          {
+            "key": "A4"
+          },
+          {
+            "key": "C5"
+          },
+          {
+            "key": "E5"
+          }
+        ],
+        "from": "C4",
+        "to": "G5"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which note is on the bottom line of the treble staff?",
+      "options": [
+        "C",
+        "E",
+        "G"
+      ],
+      "answer": 1,
+      "explain": "Every Good Boy Deserves Fudge: the bottom line is E, just above middle C."
+    },
+    {
+      "kind": "practice",
+      "title": "Practise",
+      "heading": "Read and find",
+      "tasks": [
+        "Say the line notes, bottom to top, then play each one.",
+        "Say the space notes, then play each one.",
+        "Look at any songbook melody and name its first five notes."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

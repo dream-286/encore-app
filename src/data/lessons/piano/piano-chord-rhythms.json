@@ -1,0 +1,75 @@
+{
+  "id": "piano-chord-rhythms",
+  "instrument": "piano",
+  "level": "rhythm",
+  "title": "Chord rhythms",
+  "minutes": 10,
+  "summary": "Turn a held chord into a groove: full chords on the beat, lighter ones on the &.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Chord rhythms",
+      "goal": "Play a pop chord rhythm over C, G, Am and F.",
+      "checklist": [
+        {
+          "label": "Eighth notes",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "Eighth notes",
+      "heading": "1 & 2 & 3 & 4 &",
+      "body": [
+        "Split each beat in two and count **1 & 2 & 3 & 4 &**. The big dots are **full chords**; the small dots are **lighter** chords on the &.",
+        "This rhythm is **1, 2 &, & 4 &**. It's the same groove guitarists call the folk strum."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "D-DU-UDU"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In this rhythm, what happens on beat 3?",
+      "options": [
+        "A full chord",
+        "Nothing: it's a gap",
+        "Two chords"
+      ],
+      "answer": 1,
+      "explain": "Beat 3 is the gap. Keep counting through it."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "rounds": 2,
+      "bpm": 66,
+      "heading": "C, G, Am, F",
+      "body": "Left hand holds the root; right hand plays the rhythm.",
+      "beatsPerChord": 4,
+      "pattern": "D-DU-UDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

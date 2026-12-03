@@ -1,0 +1,97 @@
+{
+  "id": "your-own-arrangements",
+  "instrument": "ukulele",
+  "level": "beyond",
+  "title": "Your own arrangements",
+  "minutes": 10,
+  "summary": "Take a song and make it yours: a new strum, a picked intro, colour chords and a proper ending.",
+  "teaches": [
+    "Cmaj7",
+    "C7"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Your own arrangements",
+      "goal": "Make three deliberate changes to a song you know.",
+      "checklist": [
+        {
+          "label": "Ways to change a song",
+          "minutes": 3
+        },
+        {
+          "label": "Colour chords",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Arrange one",
+          "minutes": 3
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Ways to change a song",
+      "heading": "Small choices, big difference",
+      "body": [
+        "**Strumming or picking.** Pick the verse and strum the chorus, so the song lifts.",
+        "**Dynamics.** Play the verse quietly and the chorus louder.",
+        "**Intro and ending.** Play the last line as an intro, and end on a single strum of the home chord, letting it ring."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Colour chords",
+      "heading": "Add a 7th for flavour",
+      "body": [
+        "Swapping a chord for a **7th** version adds colour. Try **Cmaj7** for a dreamy C, **Am7** for a softer Am, and **C7** to lead strongly into F."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "Cmaj7",
+          "Am7",
+          "C7"
+        ]
+      }
+    },
+    {
+      "kind": "shape",
+      "title": "Colour chords",
+      "chord": "Cmaj7",
+      "body": "Index on the A string, 2nd fret. One fret lower than C, and much dreamier."
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "You want a chord that leads strongly from C into F. Which one?",
+      "options": [
+        "Cmaj7",
+        "C7",
+        "Am7"
+      ],
+      "answer": 1,
+      "explain": "C7 adds a B♭, which pulls toward F, just like G7 pulls toward C."
+    },
+    {
+      "kind": "practice",
+      "title": "Try it on your ukulele",
+      "heading": "Arrange a song",
+      "tasks": [
+        "Pick a song you know from the Songs room.",
+        "Change the **strum** for one section, or pick it instead.",
+        "Swap in one **colour chord** somewhere it sounds good.",
+        "Add an **intro** and a clear **ending**, then play it through and note it in your Journal."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete",
+      "message": "That's the whole path. From here, every song is a chance to make it your own."
+    }
+  ]
+}

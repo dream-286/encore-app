@@ -1,0 +1,88 @@
+{
+  "id": "piano-f-and-g",
+  "instrument": "piano",
+  "level": "learning-chords",
+  "title": "F and G",
+  "minutes": 12,
+  "summary": "Two more chords close to C position, so you can play I, IV and V without your hand jumping.",
+  "teaches": [
+    "F",
+    "G"
+  ],
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "F and G",
+      "goal": "Play F and G near middle C and change to them from C.",
+      "checklist": [
+        {
+          "label": "Learn F",
+          "minutes": 2
+        },
+        {
+          "label": "C to F",
+          "minutes": 2
+        },
+        {
+          "label": "Learn G",
+          "minutes": 2
+        },
+        {
+          "label": "C to G",
+          "minutes": 2
+        },
+        {
+          "label": "Play them",
+          "minutes": 4
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn F",
+      "chord": "F",
+      "body": "**C, F and A** with fingers 1, 3 and 5. Your thumb stays on middle C."
+    },
+    {
+      "kind": "learn",
+      "title": "C to F",
+      "from": "C",
+      "to": "F",
+      "body": "Thumb stays on C. Middle and little fingers each step **up one key**, E to F and G to A."
+    },
+    {
+      "kind": "shape",
+      "title": "Learn G",
+      "chord": "G",
+      "body": "**B, D and G** with fingers 1, 2 and 5. Your thumb tucks down to the B just below middle C."
+    },
+    {
+      "kind": "learn",
+      "title": "C to G",
+      "from": "C",
+      "to": "G",
+      "body": "Your little finger stays on G. Your thumb slips **down one key** to B, and your index takes D."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "rounds": 2,
+      "bpm": 60,
+      "heading": "C, F, G, C",
+      "body": "Four beats each. The hand stays in one place; only fingers move.",
+      "beatsPerChord": 4,
+      "pattern": "D-D-D-D-"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

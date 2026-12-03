@@ -1,0 +1,90 @@
+{
+  "id": "guitar-fingerpicking",
+  "instrument": "guitar",
+  "level": "beyond",
+  "title": "Fingerpicking",
+  "minutes": 10,
+  "summary": "Thumb on the bass, fingers on the treble: a gentle pattern that makes any chord sound like a song.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Fingerpicking",
+      "goal": "Play a steady thumb-and-fingers pattern over C and Am.",
+      "checklist": [
+        {
+          "label": "Who plays what",
+          "minutes": 3
+        },
+        {
+          "label": "The pattern",
+          "minutes": 2
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "Who plays what",
+      "heading": "p i m a",
+      "body": [
+        "Fingerpicking names each finger: **p** thumb, **i** index, **m** middle, **a** ring. Your **thumb** plays the bass string the chord starts on (the A string for C and Am).",
+        "Your fingers each own a string: **i** on G, **m** on B, **a** on high E. Rest your hand lightly and let each one pluck upward."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "The pattern",
+      "heading": "p i m a m i",
+      "body": [
+        "Thumb, index, middle, ring, middle, index: **p i m a m i**. It rolls through the chord like a wave.",
+        "Hold C and play it slowly. Then do the same on Am."
+      ],
+      "figure": {
+        "kind": "sounds",
+        "sounds": [
+          {
+            "label": "The pattern on C",
+            "notes": [
+              "C3",
+              "G3",
+              "C4",
+              "E4",
+              "C4",
+              "G3"
+            ]
+          },
+          {
+            "label": "The pattern on Am",
+            "notes": [
+              "A2",
+              "A3",
+              "C4",
+              "E4",
+              "C4",
+              "A3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "practice",
+      "title": "Play it",
+      "heading": "Slow and even",
+      "tasks": [
+        "Hold C and play p i m a m i four times, slowly, so every note is the same volume.",
+        "Do the same on Am.",
+        "Alternate: one round of C, one of Am, without stopping between them.",
+        "Try it on G (thumb on the low E) and Em."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

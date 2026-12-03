@@ -1,0 +1,102 @@
+{
+  "id": "piano-keys-and-chord-families",
+  "instrument": "piano",
+  "level": "theory",
+  "title": "Keys and chord families",
+  "minutes": 9,
+  "summary": "Why C, F, G and Am belong together: the key of C and the chords built from its scale.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Keys and chord families",
+      "goal": "Know which chords belong to the keys of C and G.",
+      "checklist": [
+        {
+          "label": "A key",
+          "minutes": 3
+        },
+        {
+          "label": "The family",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 3
+        }
+      ],
+      "note": "Sit at your piano or keyboard. Any size works; find middle C first."
+    },
+    {
+      "kind": "read",
+      "title": "A key",
+      "heading": "Seven notes, one home",
+      "body": [
+        "A **key** is a set of seven notes with one feeling like home. The key of **C major** uses only the white keys. **G major** swaps F for **F♯**.",
+        "Build a skip-a-key chord on each note of the key and you get its family."
+      ],
+      "figure": {
+        "kind": "notes",
+        "sets": [
+          {
+            "label": "Key of C",
+            "notes": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ]
+          },
+          {
+            "label": "Key of G",
+            "notes": [
+              "G",
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F♯"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "The family",
+      "heading": "I, IV, V and their minor friends",
+      "body": [
+        "In any major key, chords **I, IV and V** are major and **ii, iii and vi** are minor. In C that's **C, F, G** and **Dm, Em, Am**.",
+        "That's why the four-chord loop sounds so natural: C, G, Am and F are all family."
+      ],
+      "figure": {
+        "kind": "chords",
+        "chords": [
+          "C",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which chord does NOT belong to the key of C?",
+      "options": [
+        "Dm",
+        "G",
+        "D"
+      ],
+      "answer": 2,
+      "explain": "D major needs F♯, which isn't in the key of C. D minor (with F) is the family member."
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

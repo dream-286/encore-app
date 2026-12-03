@@ -1,0 +1,182 @@
+{
+  "id": "guitar-notes-on-the-low-strings",
+  "instrument": "guitar",
+  "level": "theory",
+  "title": "Notes on the low strings",
+  "minutes": 9,
+  "summary": "Find any note on the low E and A strings, the two strings you'll use to find chords all over the neck.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Notes on the low strings",
+      "goal": "Name the natural notes on the low E and A strings.",
+      "checklist": [
+        {
+          "label": "The musical alphabet",
+          "minutes": 2
+        },
+        {
+          "label": "The low E string",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 2
+        },
+        {
+          "label": "Practise",
+          "minutes": 2
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "The musical alphabet",
+      "heading": "A to G, with half steps",
+      "body": [
+        "There are seven letter names: **A B C D E F G**, then back to A. Between most of them there's a sharp or flat, but **B–C** and **E–F** are only one fret apart.",
+        "Each fret is a half step, so a whole step (like C to D) is two frets."
+      ],
+      "figure": {
+        "kind": "notes",
+        "sets": [
+          {
+            "label": "Natural notes",
+            "notes": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "read",
+      "title": "The low E string",
+      "heading": "E, F, G, A, B, C, D, E",
+      "body": [
+        "On the low E string: **F** at 1, **G** at 3, **A** at 5, **B** at 7, **C** at 8, **D** at 10, and **E** again at 12.",
+        "On the A string: **B** at 2, **C** at 3, **D** at 5, **E** at 7, **F** at 8, **G** at 10, **A** at 12."
+      ],
+      "figure": {
+        "kind": "fretboard",
+        "marks": [
+          {
+            "string": 0,
+            "fret": 0,
+            "label": "E"
+          },
+          {
+            "string": 0,
+            "fret": 1,
+            "label": "F"
+          },
+          {
+            "string": 0,
+            "fret": 3,
+            "label": "G"
+          },
+          {
+            "string": 0,
+            "fret": 5,
+            "label": "A"
+          },
+          {
+            "string": 0,
+            "fret": 7,
+            "label": "B"
+          },
+          {
+            "string": 0,
+            "fret": 8,
+            "label": "C"
+          },
+          {
+            "string": 0,
+            "fret": 10,
+            "label": "D"
+          },
+          {
+            "string": 0,
+            "fret": 12,
+            "label": "E",
+            "root": true
+          },
+          {
+            "string": 1,
+            "fret": 0,
+            "label": "A"
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "label": "B"
+          },
+          {
+            "string": 1,
+            "fret": 3,
+            "label": "C"
+          },
+          {
+            "string": 1,
+            "fret": 5,
+            "label": "D"
+          },
+          {
+            "string": 1,
+            "fret": 7,
+            "label": "E"
+          },
+          {
+            "string": 1,
+            "fret": 8,
+            "label": "F"
+          },
+          {
+            "string": 1,
+            "fret": 10,
+            "label": "G"
+          },
+          {
+            "string": 1,
+            "fret": 12,
+            "label": "A",
+            "root": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "Which note is at the 5th fret of the low E string?",
+      "options": [
+        "G",
+        "A",
+        "C"
+      ],
+      "answer": 1,
+      "explain": "E, F (1), G (3), A (5). That's also the note your open A string plays, which is how you can tune by ear."
+    },
+    {
+      "kind": "practice",
+      "title": "Practise",
+      "heading": "Find them without looking",
+      "tasks": [
+        "Play every C on the low E and A strings (8th and 3rd frets).",
+        "Play the notes of the low E string up to the 12th fret, saying each name.",
+        "Ask someone to call out a letter and find it on both strings."
+      ]
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}

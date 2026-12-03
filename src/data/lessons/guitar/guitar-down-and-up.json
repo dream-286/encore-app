@@ -1,0 +1,73 @@
+{
+  "id": "guitar-down-and-up",
+  "instrument": "guitar",
+  "level": "rhythm",
+  "title": "Down and up strumming",
+  "minutes": 9,
+  "summary": "Add up strums between the beats, keeping your hand moving like a pendulum the whole time.",
+  "steps": [
+    {
+      "kind": "intro",
+      "title": "Down and up strumming",
+      "goal": "Strum steady eighth notes: down on the beat, up on the &.",
+      "checklist": [
+        {
+          "label": "The pendulum",
+          "minutes": 3
+        },
+        {
+          "label": "Check",
+          "minutes": 1
+        },
+        {
+          "label": "Play it",
+          "minutes": 5
+        }
+      ],
+      "note": "Have your guitar nearby, tuned E-A-D-G-B-E."
+    },
+    {
+      "kind": "read",
+      "title": "The pendulum",
+      "heading": "Your hand never stops",
+      "body": [
+        "Count **1 & 2 & 3 & 4 &**. Strum **down on the numbers** and **up on the &s**. Your hand keeps swinging down and up, whether it touches the strings or not.",
+        "Up strums are lighter: just catch the thinner three or four strings on the way back up."
+      ],
+      "figure": {
+        "kind": "pattern",
+        "pattern": "DUDUDUDU"
+      }
+    },
+    {
+      "kind": "choice",
+      "title": "Quick check",
+      "question": "In 1 & 2 & 3 & 4 &, when do up strums land?",
+      "options": [
+        "On the numbers",
+        "On the &s",
+        "Only on beat 4"
+      ],
+      "answer": 1,
+      "explain": "Downs on the beat, ups on the & in between."
+    },
+    {
+      "kind": "drill",
+      "title": "Play it",
+      "chords": [
+        "C",
+        "Am"
+      ],
+      "rounds": 4,
+      "bpm": 66,
+      "heading": "Down-up eighths",
+      "body": "Steady down-ups through C and Am. Keep it even, like a ticking clock.",
+      "beatsPerChord": 4,
+      "pattern": "DUDUDUDU"
+    },
+    {
+      "kind": "complete",
+      "title": "Lesson complete"
+    }
+  ]
+}
