@@ -1,7 +1,7 @@
 import { router, useLocalSearchParams } from 'expo-router'
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, useWindowDimensions, View } from 'react-native'
-import Animated, { FadeIn, FadeInDown } from 'react-native-reanimated'
+import Animated, { Easing, FadeInDown, FadeInLeft, FadeInRight, useAnimatedStyle, useSharedValue, withTiming, ZoomIn } from 'react-native-reanimated'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { Icon } from '@/components/Icon'
 import { InstrumentArt } from '@/components/InstrumentArt'
@@ -25,6 +25,23 @@ const LEVELS: Array<{ id: StartingLevel; title: string; detail: string }> = [
 
 const MINUTES: DailyMinutes[] = [5, 10, 15, 20]
 
+/** One segment of the step bar; fills from the left as you reach it. */
+function Segment({ on }: { on: boolean }) {
+  const p = useSharedValue(on ? 1 : 0)
+  useEffect(() => {
+    p.value = withTiming(on ? 1 : 0, { duration: 340, easing: Easing.out(Easing.cubic) })
+  }, [on, p])
+  const fill = useAnimatedStyle(() => ({ width: `${p.value * 100}%` }))
+  return (
+    <View style={{ flex: 1, height: 3, borderRadius: 2, backgroundColor: color.line, overflow: 'hidden' }}>
+      <Animated.View style={[{ height: 3, borderRadius: 2, backgroundColor: color.spot }, fill]} />
+    </View>
+  )
+}
+
+/** Staggered rise for the pieces of a step, so each screen arrives in order. */
+const rise = (i: number) => FadeInDown.delay(90 + i * 70).duration(380).easing(Easing.out(Easing.cubic))
+
 function firstWeek(level: StartingLevel, minutes: DailyMinutes) {
   const what = level === 'new' ? '4 lessons, from the very first notes' : level === 'some' ? '3 chord lessons and your first chord changes' : '2 rhythm lessons and a song'
   return `${what}, about ${minutes} minutes a day`
@@ -41,6 +58,7 @@ export default function Welcome() {
   const { width } = useWindowDimensions()
   const editing = profile.onboarded
   const [step, setStep] = useState(() => Math.min(STEPS - 1, Math.max(0, Number(params.step) || 0)))
+  const [dir, setDir] = useState<1 | -1>(1)
   const account = useAccount()
   const [name, setName] = useState(() => profile.name || account.firstName || '')
   const [picked, setPicked] = useState<InstrumentId>(profile.instrument)
@@ -52,6 +70,7 @@ export default function Welcome() {
   const offerAccount = !editing && accountsEnabled && account.status !== 'signed-in'
 
   const go = (next: number) => {
+    setDir(next > step ? 1 : -1)
     setStep(next)
     scroll.current?.scrollTo({ y: 0, animated: false })
   }
@@ -72,17 +91,21 @@ export default function Welcome() {
   if (step === 0) {
     body = (
       <>
-        <Row gap={18} style={{ marginTop: 8 }}>
-          <Pip size={78} />
-          <View style={{ flex: 1 }}>
-            <T v="h1">Learn an instrument, properly</T>
-          </View>
-        </Row>
-        <T v="lead" style={{ marginTop: 14 }}>
-          Short lessons, real practice on your own instrument, and the music theory behind it. I'm Pip, and I'll check in now and then.
-        </T>
+        <Animated.View entering={editing ? undefined : ZoomIn.springify().damping(11).stiffness(140)} style={{ marginTop: 8, alignSelf: 'flex-start' }}>
+          <Pip size={72} />
+        </Animated.View>
+        <Animated.View entering={rise(0)}>
+          <T v="h1" style={{ marginTop: 14, fontSize: 48, lineHeight: 50 }}>
+            Learn an instrument, properly
+          </T>
+        </Animated.View>
+        <Animated.View entering={rise(1)}>
+          <T v="lead" style={{ marginTop: 14 }}>
+            Short lessons, real practice on your own instrument, and the music theory behind it. I'm Pip, and I'll check in now and then.
+          </T>
+        </Animated.View>
         {offerAccount && (
-          <Animated.View entering={FadeInDown.delay(250)}>
+          <Animated.View entering={rise(2)}>
             <Card style={{ marginTop: 26 }}>
               <T v="h3">Save your progress</T>
               <T v="muted" style={{ marginTop: 6 }}>
@@ -103,22 +126,26 @@ export default function Welcome() {
             </T>
           </Row>
         )}
-        <T v="label" style={{ marginTop: 26 }}>
-          What should Pip call you?
-        </T>
-        <TextInput
-          value={name}
-          onChangeText={setName}
-          autoComplete="given-name"
-          placeholder="Your first name"
-          placeholderTextColor={color.ink2}
-          maxLength={40}
-          returnKeyType="done"
-          style={{ marginTop: 8, minHeight: 52, borderRadius: 12, borderWidth: 1, borderColor: color.line, backgroundColor: color.raised, paddingHorizontal: 16, fontSize: 17, color: color.ink, fontFamily: font.regular }}
-        />
+        <Animated.View entering={rise(3)}>
+          <T v="label" style={{ marginTop: 26 }}>
+            What should Pip call you?
+          </T>
+          <TextInput
+            value={name}
+            onChangeText={setName}
+            autoComplete="given-name"
+            placeholder="Your first name"
+            placeholderTextColor={color.ink2}
+            maxLength={40}
+            returnKeyType="done"
+            style={{ marginTop: 8, minHeight: 52, borderRadius: 12, borderWidth: 1, borderColor: color.line, backgroundColor: color.raised, paddingHorizontal: 16, fontSize: 17, color: color.ink, fontFamily: font.regular }}
+          />
+        </Animated.View>
         <Row gap={24} style={{ marginTop: 36, paddingTop: 22, borderTopWidth: 1, borderTopColor: color.line, opacity: 0.75 }}>
-          {instruments.map((i) => (
-            <InstrumentArt key={i.id} id={i.id} size={46} stroke={color.ink2} />
+          {instruments.map((i, k) => (
+            <Animated.View key={i.id} entering={ZoomIn.delay(420 + k * 90).springify().damping(12)}>
+              <InstrumentArt id={i.id} size={46} stroke={color.ink2} />
+            </Animated.View>
           ))}
         </Row>
         <T v="small" style={{ marginTop: 8 }}>
@@ -144,7 +171,7 @@ export default function Welcome() {
                   accessibilityState={{ checked: on, disabled: !i.available }}
                   disabled={!i.available}
                   onPress={() => setPicked(i.id)}
-                  style={{ width: cardW, minHeight: 190, borderRadius: 18, padding: 16, gap: 6, borderWidth: on ? 1.5 : 1, borderStyle: i.available ? 'solid' : 'dashed', borderColor: on ? color.spot : color.line, backgroundColor: i.available ? color.raised : 'transparent' }}
+                  style={({ pressed }) => ({ transform: [{ scale: pressed ? 0.97 : 1 }], width: cardW, minHeight: 190, borderRadius: 18, padding: 16, gap: 6, borderWidth: on ? 1.5 : 1, borderStyle: i.available ? 'solid' : 'dashed', borderColor: on ? color.spot : color.line, backgroundColor: on ? 'rgba(255,61,127,0.06)' : i.available ? color.raised : 'transparent' })}
                 >
                   <View style={{ flex: 1 }}>
                     <InstrumentArt id={i.id} size={58} stroke={i.available ? color.ink : color.ink2} />
@@ -242,15 +269,17 @@ export default function Welcome() {
             <Keyboard from="F3" to="G4" names="white" marks={[{ key: 'C4', root: true }]} width={Math.min(width - space.gutter * 2, 420)} />
           </View>
         )}
-        <Card style={{ marginTop: 26, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
-          <Pip mood="cheer" size={56} />
-          <View style={{ flex: 1 }}>
-            <T v="label">Your first week</T>
-            <T v="h3" style={{ marginTop: 4 }}>
-              {firstWeek(level, minutes)}
-            </T>
-          </View>
-        </Card>
+        <Animated.View entering={rise(3)}>
+          <Card style={{ marginTop: 26, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+            <Pip mood="cheer" size={56} />
+            <View style={{ flex: 1 }}>
+              <T v="label">Your first week</T>
+              <T v="h3" style={{ marginTop: 4 }}>
+                {firstWeek(level, minutes)}
+              </T>
+            </View>
+          </Card>
+        </Animated.View>
       </>
     )
   }
@@ -280,12 +309,12 @@ export default function Welcome() {
         </Row>
         <Row gap={6} style={{ marginTop: 16 }}>
           {Array.from({ length: STEPS }, (_, i) => (
-            <View key={i} style={{ flex: 1, height: 3, borderRadius: 2, backgroundColor: i <= step ? color.spot : color.line }} />
+            <Segment key={i} on={i <= step} />
           ))}
         </Row>
       </View>
       <ScrollView ref={scroll} style={{ flex: 1 }} contentContainerStyle={{ padding: space.gutter, paddingTop: 26, paddingBottom: 30 }} keyboardShouldPersistTaps="handled">
-        <Animated.View key={step} entering={FadeIn.duration(250)}>
+        <Animated.View key={step} entering={(dir > 0 ? FadeInRight : FadeInLeft).duration(280).easing(Easing.out(Easing.cubic))}>
           {body}
         </Animated.View>
       </ScrollView>
@@ -294,7 +323,7 @@ export default function Welcome() {
         {step < STEPS - 1 ? (
           <Row>
             {editing && <Button kind="quiet" label="Save" onPress={finish} />}
-            <Button label={step === 0 ? (offerAccount ? 'Continue' : "Let's go") : 'Continue'} onPress={() => go(step + 1)} />
+            <Button label={step === 0 && !offerAccount ? 'Get started' : 'Continue'} onPress={() => go(step + 1)} />
           </Row>
         ) : (
           <Button kind="glow" label={editing ? 'Save my plan' : 'Start my first lesson'} onPress={finish} />
