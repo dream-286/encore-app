@@ -4,6 +4,7 @@ import { chordSets, getChord, type InstrumentId } from '@/data'
 import { playChord } from '@/lib/audio'
 import { color } from '@/theme'
 import { ChordDiagram } from './ChordDiagram'
+import { noteHaptic } from '@/lib/haptics'
 
 /** A chord diagram with its name. Tap the card (or its button) to hear it. */
 export function ChordCard({ instrument, name, size = 'md', hear = true, active = false, onPress }: { instrument: InstrumentId; name: string; size?: 'sm' | 'md' | 'lg'; hear?: boolean; active?: boolean; onPress?: () => void }) {
@@ -15,6 +16,7 @@ export function ChordCard({ instrument, name, size = 'md', hear = true, active =
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`Hear ${chord.name}`}
+      onPressIn={noteHaptic}
       onPress={onPress ?? play}
       style={({ pressed }) => [{ alignItems: 'center', gap: 8, padding: 10, borderRadius: 16, borderWidth: 1, borderColor: active ? color.amber : 'transparent', backgroundColor: active ? color.amberTint : 'transparent' }, pressed && { opacity: 0.8 }]}
     >
@@ -24,7 +26,7 @@ export function ChordCard({ instrument, name, size = 'md', hear = true, active =
       </T>
       {hear && (
         <View>
-          <Button small kind="outline" icon="ear" label={`Hear ${chord.name}`} onPress={play} />
+          <Button small kind="outline" icon="ear" label={`Hear ${chord.name}`} note onPress={play} />
         </View>
       )}
     </Pressable>

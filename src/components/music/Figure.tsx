@@ -9,6 +9,7 @@ import { InstrumentParts } from './InstrumentParts'
 import { Keyboard } from './Keyboard'
 import { NoteStrip } from './NoteStrip'
 import { PatternStrip } from './PatternStrip'
+import { noteHaptic } from '@/lib/haptics'
 
 /** A row of big tap-to-hear buttons, one per open string. */
 export function StringButtons({ instrument }: { instrument: InstrumentId }) {
@@ -22,6 +23,7 @@ export function StringButtons({ instrument }: { instrument: InstrumentId }) {
           key={s}
           accessibilityRole="button"
           accessibilityLabel={`Play the ${names[i]} string, ${s}`}
+          onPressIn={noteHaptic}
           onPress={() => void playNote(s, i)}
           style={({ pressed }) => ({ flex: 1, minHeight: 64, borderRadius: 12, borderWidth: 1, borderColor: color.line, backgroundColor: pressed ? 'rgba(255,255,255,0.08)' : color.raised, alignItems: 'center', justifyContent: 'center' })}
         >
@@ -83,7 +85,7 @@ export function FigureView({ figure, instrument }: { figure: Figure; instrument:
       return (
         <View style={{ marginTop: 20, flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
           {figure.sounds.map((s) => (
-            <Button key={s.label} small kind="outline" icon="play" label={s.label} onPress={() => void playNotes(s.notes, { melodic: !s.together })} />
+            <Button key={s.label} small kind="outline" icon="play" label={s.label} note onPress={() => void playNotes(s.notes, { melodic: !s.together })} />
           ))}
         </View>
       )

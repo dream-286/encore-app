@@ -4,6 +4,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type Tex
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { color, font, radius, space } from '@/theme'
 import { Icon, type IconName } from './Icon'
+import { noteHaptic } from '@/lib/haptics'
 
 type Variant = 'h1' | 'h2' | 'h3' | 'label' | 'body' | 'lead' | 'muted' | 'small' | 'num' | 'display'
 
@@ -66,9 +67,12 @@ export function Button({
   disabled,
   style,
   small,
+  note,
 }: {
   label: string
   onPress: () => void
+  /** Plays a sound: buzz on touch-down so the press is felt before the audio. */
+  note?: boolean
   kind?: ButtonKind
   icon?: IconName
   disabled?: boolean
@@ -82,8 +86,9 @@ export function Button({
       accessibilityRole="button"
       accessibilityState={{ disabled }}
       disabled={disabled}
+      onPressIn={note ? noteHaptic : undefined}
       onPress={() => {
-        if (filled) void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {})
+        if (filled && !note) void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {})
         onPress()
       }}
       style={({ pressed }) => [

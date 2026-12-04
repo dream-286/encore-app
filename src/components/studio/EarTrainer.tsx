@@ -103,6 +103,7 @@ export function EarTrainer({ instrument }: { instrument: InstrumentId }) {
         ))}
       </Row>
       <Button
+        note
         kind="outline"
         icon="play"
         label={played ? 'Play it again' : 'Play the sound'}

@@ -2,6 +2,7 @@ import Svg, { Circle, G, Rect, Text as SvgText } from 'react-native-svg'
 import { playNote } from '@/lib/audio'
 import { midi, pitchClassName } from '@/lib/music/notes'
 import { color, fingerColor, font } from '@/theme'
+import { noteHaptic } from '@/lib/haptics'
 
 export interface KeyMark {
   /** Scientific pitch, for example C4 (middle C) or F♯4. */
@@ -71,7 +72,7 @@ export function Keyboard({
         const k = byMidi.get(m)
         const x = whiteX(m)
         return (
-          <G key={m} onPress={press(m)}>
+          <G key={m} onPressIn={interactive ? noteHaptic : undefined} onPress={press(m)}>
             <Rect x={x} y={0} width={W} height={H} rx={1.6} fill={fill(k, false)} stroke={color.stage} strokeWidth={0.9} />
             {m === 60 && !k && <Circle cx={x + W / 2} cy={H - 6} r={1.6} fill={color.pipInk} fillOpacity={0.5} />}
             {k && dots && k.finger ? dot(x + W / 2, H - 9, k) : null}
@@ -92,7 +93,7 @@ export function Keyboard({
         const k = byMidi.get(m)
         const x = blackX(m)
         return (
-          <G key={m} onPress={press(m)}>
+          <G key={m} onPressIn={interactive ? noteHaptic : undefined} onPress={press(m)}>
             <Rect x={x} y={0} width={BW} height={BH} rx={1.2} fill={fill(k, true)} stroke={color.stage} strokeWidth={0.9} />
             {k && dots && k.finger ? dot(x + BW / 2, BH - 8, k) : null}
             {k && !dots && (k.label || names === 'white') ? (

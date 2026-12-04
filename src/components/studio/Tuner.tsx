@@ -10,6 +10,7 @@ import { centsOff, detectPitch, playNote } from '@/lib/audio'
 import { midi, midiToFrequency, pitchClassName } from '@/lib/music/notes'
 import { recordActivity } from '@/lib/progress'
 import { color, font } from '@/theme'
+import { noteHaptic } from '@/lib/haptics'
 
 type Reading = { hz: number; string: number; cents: number }
 
@@ -179,6 +180,7 @@ export function Tuner({ instrument }: { instrument: InstrumentId }) {
               key={s}
               accessibilityRole="button"
               accessibilityLabel={`Play ${names[i]} string, ${s}${tuned.has(i) ? ', in tune' : ''}`}
+              onPressIn={noteHaptic}
               onPress={() => void playNote(s, i)}
               style={({ pressed }) => ({ flex: 1, minHeight: 68, borderRadius: 12, borderWidth: 1, alignItems: 'center', justifyContent: 'center', borderColor: reading?.string === i ? color.spot : tuned.has(i) ? color.amber : color.line, backgroundColor: pressed ? 'rgba(255,255,255,0.08)' : color.raised })}
             >

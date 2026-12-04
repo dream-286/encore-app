@@ -97,8 +97,8 @@ export function ShapeStep({ step, instrument }: { step: Step<'shape'>; instrumen
         <ChordFingers chord={chord} instrument={instrument} />
       </View>
       <Row style={{ marginTop: 18, flexWrap: 'wrap' }}>
-        <Button icon="ear" label="Hear it" onPress={() => void playChord(chord, set.tuning)} />
-        <Button kind="outline" label={keyboard ? 'One key at a time' : 'Pluck each string'} onPress={() => void playChord(chord, set.tuning, { arpeggio: true })} />
+        <Button note icon="ear" label="Hear it" onPress={() => void playChord(chord, set.tuning)} />
+        <Button note kind="outline" label={keyboard ? 'One key at a time' : 'Pluck each string'} onPress={() => void playChord(chord, set.tuning, { arpeggio: true })} />
       </Row>
       <T v="label" style={{ marginTop: 22, marginBottom: 8 }}>
         {keyboard ? 'Check each key sounds evenly' : 'Check each string rings clearly'}
@@ -134,7 +134,7 @@ export function LearnStep({ step, instrument }: { step: Step<'learn'>; instrumen
             <T v="display" style={{ fontSize: 32, lineHeight: 36 }}>
               {c.name}
             </T>
-            <Button small kind="outline" icon="ear" label={`Hear ${c.name}`} onPress={() => void playChord(c, set.tuning)} />
+            <Button small note kind="outline" icon="ear" label={`Hear ${c.name}`} onPress={() => void playChord(c, set.tuning)} />
           </View>
         ))}
       </Row>
@@ -235,7 +235,7 @@ export function EarStep({
       <Heading label={step.title} title={step.question} />
       {step.hint && <Rich v="muted" text={step.hint} style={{ marginTop: 10 }} />}
       <Row style={{ marginTop: 18 }}>
-        <Button kind="outline" icon="play" label={mystery === null ? 'Play the sound' : 'Play it again'} onPress={onPlay} />
+        <Button note kind="outline" icon="play" label={mystery === null ? 'Play the sound' : 'Play it again'} onPress={onPlay} />
       </Row>
       <View style={{ marginTop: 18, gap: 10 }}>
         {step.options.map((o, i) => (
@@ -246,7 +246,7 @@ export function EarStep({
         <Row style={{ marginTop: 16, flexWrap: 'wrap' }}>
           <T v="small">Compare:</T>
           {step.options.map((o) => (
-            <Button key={o.label} small kind="quiet" label={o.label} onPress={() => playSound(instrument, o)} />
+            <Button key={o.label} small note kind="quiet" label={o.label} onPress={() => playSound(instrument, o)} />
           ))}
         </Row>
       )}
