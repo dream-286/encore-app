@@ -12,6 +12,7 @@ import { chordSets, getInstrument, isKeyboard, strumPatterns } from '@/data'
 import { playChord } from '@/lib/audio'
 import { usePracticeLog, useProgress } from '@/lib/progress'
 import { color, font, space } from '@/theme'
+import { noteHaptic } from '@/lib/haptics'
 
 const DIFFICULTY = ['All', 'Starter', 'Beginner', 'Stretch'] as const
 type Tab = 'chords' | 'patterns'
@@ -72,8 +73,8 @@ export default function Chords() {
                 {chord.type} · {chord.notes.join(' ')}
               </T>
               <Row style={{ marginTop: 14 }}>
-                <Button small icon="ear" label="Hear it" onPress={() => void playChord(chord, set.tuning)} />
-                <Button small kind="outline" label={keyboard ? 'Key by key' : 'String by string'} onPress={() => void playChord(chord, set.tuning, { arpeggio: true })} />
+                <Button small note icon="ear" label="Hear it" onPress={() => void playChord(chord, set.tuning)} />
+                <Button small note kind="outline" label={keyboard ? 'Key by key' : 'String by string'} onPress={() => void playChord(chord, set.tuning, { arpeggio: true })} />
               </Row>
               <View style={{ alignSelf: 'stretch', marginTop: 18, gap: 16 }}>
                 <ChordFingers chord={chord} instrument={profile.instrument} />
@@ -93,6 +94,7 @@ export default function Chords() {
                 key={c.name}
                 accessibilityRole="button"
                 accessibilityLabel={`${c.name}, ${c.type}`}
+                onPressIn={noteHaptic}
                 onPress={() => {
                   setPicked(c.name)
                   void playChord(c, set.tuning)

@@ -1,6 +1,6 @@
 import { router, type Href } from 'expo-router'
 import { useState } from 'react'
-import { Pressable, View } from 'react-native'
+import { Pressable, Switch, View } from 'react-native'
 import Animated, { ZoomIn } from 'react-native-reanimated'
 import { BackHeader } from '@/components/Header'
 import { Icon, type IconName } from '@/components/Icon'
@@ -9,6 +9,7 @@ import { Card, Row, Screen, T } from '@/components/ui'
 import { badges, curricula, getInstrument, lessons, type Badge } from '@/data'
 import { useAccount } from '@/lib/account/AccountProvider'
 import { useSyncNote } from '@/lib/account/syncNote'
+import { setHapticsEnabled, useHapticsEnabled } from '@/lib/haptics'
 import { addDays, chordsLearned, currentLevelIndex, dayKey, parseDay, REST_DAY_MAX, useProgress, type InstrumentProgress } from '@/lib/progress'
 import { color } from '@/theme'
 
@@ -164,6 +165,7 @@ export default function Profile() {
             <Icon name="chevron" size={16} color={color.ink2} />
           </Pressable>
         ))}
+        <HapticsSetting />
         <Pressable onPress={() => router.push('/journal')} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 54, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
           <Icon name="journal" size={20} color={color.amber} />
           <T style={{ flex: 1 }}>Practice journal</T>
@@ -196,5 +198,22 @@ export default function Profile() {
         )}
       </View>
     </Screen>
+  )
+}
+
+/** Vibration on note taps, kept on this phone. */
+function HapticsSetting() {
+  const on = useHapticsEnabled()
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 54, borderTopWidth: 1, borderTopColor: color.line }}>
+      <T style={{ flex: 1 }}>Vibrate on note taps</T>
+      <Switch
+        accessibilityLabel="Vibrate on note taps"
+        value={on}
+        onValueChange={setHapticsEnabled}
+        trackColor={{ true: color.spot, false: color.line }}
+        thumbColor={color.ink}
+      />
+    </View>
   )
 }

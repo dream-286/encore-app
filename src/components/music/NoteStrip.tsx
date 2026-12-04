@@ -3,6 +3,7 @@ import { playNote } from '@/lib/audio'
 import { pitchClass } from '@/lib/music/notes'
 import { NOTE_NAMES } from '@/lib/music/theory'
 import { color, font } from '@/theme'
+import { noteHaptic } from '@/lib/haptics'
 
 const SET = [
   { bg: color.amberTint, border: color.amber, swatch: color.amber },
@@ -26,8 +27,10 @@ export function NoteStrip({ sets, octave = 4 }: { sets: Array<{ label: string; n
               key={n}
               accessibilityRole="button"
               accessibilityLabel={`${n}${inAll ? ', in both' : first >= 0 ? `, in ${sets[first]!.label}` : ''}`}
+              onPressIn={noteHaptic}
               onPress={() => void playNote(`${n.replace('♯', '#').replace('♭', 'b')}${octave}`)}
-              style={{
+              style={({ pressed }) => ({
+                transform: pressed ? [{ scale: 0.95 }] : [],
                 width: '15.2%',
                 height: 52,
                 borderRadius: 10,
@@ -36,7 +39,7 @@ export function NoteStrip({ sets, octave = 4 }: { sets: Array<{ label: string; n
                 borderWidth: inAll ? 1.5 : 1,
                 borderColor: inAll ? color.ink : style ? style.border : color.line,
                 backgroundColor: inAll ? 'rgba(255,177,61,0.18)' : style ? style.bg : 'rgba(255,255,255,0.02)',
-              }}
+              })}
             >
               <Text style={{ fontFamily: font.semibold, fontSize: 14, color: first >= 0 ? color.ink : color.ink2 }}>{n}</Text>
             </Pressable>

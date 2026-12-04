@@ -6,6 +6,7 @@ import { playString } from '@/lib/audio'
 import { compareChords, describeChord, fingerName, noteOnString, sharedThrough } from '@/lib/music/fingering'
 import { color, font } from '@/theme'
 import { FingerDot } from './FingerDot'
+import { noteHaptic } from '@/lib/haptics'
 
 const capitalise = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 const B = ({ children }: { children: string }) => <Text style={{ fontFamily: font.bold }}>{children}</Text>
@@ -54,12 +55,13 @@ export function ChordVoices({ chord, instrument }: { chord: Chord; instrument: I
           key={i}
           accessibilityRole="button"
           accessibilityLabel={`${it.top}, ${it.bottom}`}
+          onPressIn={noteHaptic}
           onPress={() => {
             void playString(chord, set.tuning, i)
             setRinging(i)
             setTimeout(() => setRinging(null), 350)
           }}
-          style={{ flex: 1, minHeight: 52, borderRadius: 10, borderWidth: 1, borderColor: color.line, alignItems: 'center', justifyContent: 'center', backgroundColor: ringing === i ? color.amberTint : color.raised }}
+          style={({ pressed }) => ({ flex: 1, minHeight: 52, borderRadius: 10, borderWidth: 1, borderColor: pressed ? color.amber : color.line, alignItems: 'center', justifyContent: 'center', backgroundColor: ringing === i || pressed ? color.amberTint : color.raised })}
         >
           <Text style={{ fontFamily: font.semibold, color: color.ink, fontSize: 15 }}>{it.top}</Text>
           <Text style={{ fontFamily: font.medium, color: color.ink2, fontSize: 12 }}>{it.bottom}</Text>

@@ -3,6 +3,7 @@ import Svg, { Circle, G, Line, Rect, Text as SvgText } from 'react-native-svg'
 import { playNote } from '@/lib/audio'
 import { midi } from '@/lib/music/notes'
 import { color, font } from '@/theme'
+import { noteHaptic } from '@/lib/haptics'
 
 export interface FretMark {
   string: number
@@ -60,7 +61,7 @@ export function Fretboard({ tuning, marks, frets = 12, names }: { tuning: string
           </G>
         ))}
         {marks.map((m) => (
-          <G key={`${m.string}-${m.fret}`} onPress={() => void playNote(midi(tuning[m.string]!) + m.fret, m.string)}>
+          <G key={`${m.string}-${m.fret}`} onPressIn={noteHaptic} onPress={() => void playNote(midi(tuning[m.string]!) + m.fret, m.string)}>
             <Circle cx={x(m.fret)} cy={y(m.string)} r={10.5} fill={m.root ? color.spot : color.amber} stroke={color.pipInk} strokeWidth={1} />
             {m.label ? (
               <SvgText fontFamily={font.semibold} x={x(m.fret)} y={y(m.string) + 3.6} textAnchor="middle" fontSize={m.label.length > 2 ? 8 : 10} fontWeight="700" fill={color.stage}>
