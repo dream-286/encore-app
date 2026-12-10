@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { curricula, getInstrument } from '@/data'
 import { setVoice } from '@/lib/audio'
+import { updateWidget } from '@/widget'
 import { clearActivity } from './activity'
 import { withEarnedBadges } from './badges'
 import { dayKey } from './days'
@@ -43,7 +44,10 @@ export function ProgressProvider({ children, store }: { children: ReactNode; sto
   }, [])
 
   useEffect(() => {
-    if (state) void storeRef.current.save(state)
+    if (!state) return
+    void storeRef.current.save(state)
+    // Android home screen widget: streak and today's status (no-op elsewhere).
+    updateWidget(state)
   }, [state])
 
   // Single notes sound like the learner's instrument: plucked strings, or piano keys.

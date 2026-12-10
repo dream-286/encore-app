@@ -43,6 +43,16 @@ npx expo start --dev-client
 
 Without the keys in `.env`, the app runs with progress saved on the phone only, like the web app does.
 
+## Home screen widget (Android)
+
+Encore has an Android home screen widget, **Encore streak**: the streak count with Pip under a spotlight. Pip cheers once today's practice is done ("Encore tomorrow!"), looks worried while the streak is waiting on today, and gets more insistent after 8 PM. If yesterday was missed but a rest day can bridge it, the widget says so. Tapping it opens the app.
+
+- Code is in `src/widget/`. `state.ts` decides what the widget says (unit tested), `scene.ts` draws the stage and Pip as SVG, `StreakWidget.tsx` lays it out with [react-native-android-widget](https://github.com/sAleksovski/react-native-android-widget).
+- The app saves a small snapshot of the streak whenever progress changes (a lesson, a drill, a sync from the web) and redraws the widget. Android also wakes the widget every 30 minutes so it flips to the next day's mood after midnight.
+- The widget needs a **development or store build**. Expo Go can't add widgets; the app runs there as before, with the widget code switched off.
+
+To try it: `eas build --profile development --platform android`, install the APK, open Encore once, then long-press the home screen, choose *Widgets*, find *Encore* and drag *Encore streak* out. It starts at 2×2 and can be stretched to 4×2 for the wide layout. Finish a lesson and the widget turns happy straight away.
+
 ## Turning on sign-in and sync
 
 Use the same Clerk and Supabase projects as the website.
