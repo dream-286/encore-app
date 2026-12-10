@@ -5,7 +5,6 @@ import { Header } from '@/components/Header'
 import { Icon } from '@/components/Icon'
 import { CountUp } from '@/components/Motion'
 import { ChordDiagram } from '@/components/music/ChordDiagram'
-import { SignInNudge } from '@/components/SignInNudge'
 import { Button, Card, CheckBox, Chip, Divider, Row, Screen, T } from '@/components/ui'
 import { curricula, getChord, getInstrument, lessons, songs, type Curriculum, type InstrumentId, type Lesson } from '@/data'
 import { chordsLearned, dailyQuests, dayKey, entriesOn, nextLesson, useActivity, useProgress, weekStrip, type ActivityKind } from '@/lib/progress'
@@ -121,7 +120,6 @@ export default function Today() {
         </Stat>
       </Row>
 
-      <SignInNudge />
 
       <Animated.View entering={FadeInDown.delay(100).duration(400)} style={{ marginTop: 22 }}>
         {lesson && pos ? (
