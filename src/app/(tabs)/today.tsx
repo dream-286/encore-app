@@ -5,7 +5,7 @@ import { Header } from '@/components/Header'
 import { Icon } from '@/components/Icon'
 import { CountUp } from '@/components/Motion'
 import { ChordDiagram } from '@/components/music/ChordDiagram'
-import { SignInNudge } from '@/components/SignInNudge'
+import { SignInBanner } from '@/components/SignInNudge'
 import { Button, Card, CheckBox, Chip, Divider, Row, Screen, T } from '@/components/ui'
 import { curricula, getChord, getInstrument, lessons, songs, type Curriculum, type InstrumentId, type Lesson } from '@/data'
 import { chordsLearned, dailyQuests, dayKey, entriesOn, nextLesson, useActivity, useProgress, weekStrip, type ActivityKind } from '@/lib/progress'
@@ -101,6 +101,8 @@ export default function Today() {
     <Screen>
       <Header title={`${greeting()}${profile.name ? `, ${profile.name}` : ''}`} sub={new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })} />
 
+      <SignInBanner />
+
       <Row gap={16} style={{ alignItems: 'flex-start', paddingBottom: 18, borderBottomWidth: 1, borderBottomColor: color.line }}>
         <Pressable style={{ flex: 1 }} onPress={() => router.push('/profile')} accessibilityLabel={`Streak: ${streak} days. Open your profile`}>
           <Stat label="Streak">
@@ -121,7 +123,6 @@ export default function Today() {
         </Stat>
       </Row>
 
-      <SignInNudge />
 
       <Animated.View entering={FadeInDown.delay(100).duration(400)} style={{ marginTop: 22 }}>
         {lesson && pos ? (

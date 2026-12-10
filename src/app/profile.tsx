@@ -5,6 +5,7 @@ import Animated, { ZoomIn } from 'react-native-reanimated'
 import { BackHeader } from '@/components/Header'
 import { Icon, type IconName } from '@/components/Icon'
 import { InstrumentArt } from '@/components/InstrumentArt'
+import { SignInCard } from '@/components/SignInNudge'
 import { Card, Row, Screen, T } from '@/components/ui'
 import { badges, curricula, getInstrument, lessons, type Badge } from '@/data'
 import { useAccount } from '@/lib/account/AccountProvider'
@@ -71,6 +72,8 @@ export default function Profile() {
           </T>
         </View>
       </Row>
+
+      <SignInCard />
 
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 20, borderTopWidth: 1, borderTopColor: color.line }}>
         {stats.map((s) => (
