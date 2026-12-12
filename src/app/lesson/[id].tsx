@@ -11,6 +11,7 @@ import { ChoiceStep, DrillStep, EarStep, IntroStep, LearnStep, PracticeStep, Rea
 import { Button, Row, T } from '@/components/ui'
 import { badges, curricula, lessons, type Lesson as LessonData } from '@/data'
 import { stopAllPulses } from '@/lib/audio'
+import { holdCelebrations } from '@/lib/celebrations'
 import { dailyQuests, dayKey, entriesOn, lessonAfter, locateLesson, recordActivity, useActivity, useProgress } from '@/lib/progress'
 import { color, space } from '@/theme'
 
@@ -233,6 +234,8 @@ function Complete({ lesson, score, message }: { lesson: LessonData; score: { rig
   const questsDone = quests.filter((q) => q.done >= q.target).length
   const pct = score.total ? Math.round((score.right / score.total) * 100) : null
   const newLevel = nextWhere && where && nextWhere.levelIndex !== where.levelIndex
+  // This screen is its own big moment: the streak pops once the learner moves on.
+  useEffect(() => holdCelebrations(), [])
 
   const Stat = ({ label, children, first }: { label: string; children: React.ReactNode; first?: boolean }) => (
     <View style={{ flex: 1, alignItems: 'center', paddingVertical: 14, borderLeftWidth: first ? 0 : 1, borderLeftColor: color.line }}>

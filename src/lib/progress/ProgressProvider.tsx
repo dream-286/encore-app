@@ -1,9 +1,11 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { curricula, getInstrument } from '@/data'
 import { setVoice } from '@/lib/audio'
+import { celebrate } from '@/lib/celebrations'
 import { updateWidget } from '@/widget'
 import { clearActivity } from './activity'
 import { withEarnedBadges } from './badges'
+import { celebrationFor } from './celebrate'
 import { dayKey } from './days'
 import { defaultProgress, emptyInstrumentProgress } from './defaults'
 import { LocalProgressStore, type ProgressStore } from './store'
@@ -30,18 +32,37 @@ const ProgressContext = createContext<ProgressContextValue | null>(null)
 export function ProgressProvider({ children, store }: { children: ReactNode; store?: ProgressStore }) {
   const storeRef = useRef<ProgressStore>(store ?? new LocalProgressStore())
   const [state, setState] = useState<ProgressState | null>(null)
+  // Practice logged here (not synced in from another device) can earn a
+  // celebration: the streak moving on, or today's goal being reached.
+  const localChange = useRef(false)
+  const previous = useRef<ProgressState | null>(null)
 
   useEffect(() => {
     let alive = true
     const store = storeRef.current
     store.load().then((loaded) => alive && setState(loaded ?? defaultProgress()))
     // A syncing store may bring in newer progress from another device.
-    const unsubscribe = store.subscribe?.((next) => alive && setState(next))
+    const unsubscribe = store.subscribe?.((next) => {
+      if (!alive) return
+      localChange.current = false
+      setState(next)
+    })
     return () => {
       alive = false
       unsubscribe?.()
     }
   }, [])
+
+  useEffect(() => {
+    const before = previous.current
+    previous.current = state
+    if (!state || !before || !localChange.current) return
+    localChange.current = false
+    const id = state.profile.instrument
+    if (before.profile.instrument !== id) return
+    const c = celebrationFor(before.byInstrument[id] ?? emptyInstrumentProgress(), state.byInstrument[id] ?? emptyInstrumentProgress(), dayKey(new Date()), state.profile.dailyMinutes)
+    if (c) celebrate(c)
+  }, [state])
 
   useEffect(() => {
     if (!state) return
@@ -57,6 +78,7 @@ export function ProgressProvider({ children, store }: { children: ReactNode; sto
   }, [instrumentId])
 
   const withInstrument = useCallback((fn: (p: InstrumentProgress) => InstrumentProgress) => {
+    localChange.current = true
     setState((s) => {
       if (!s) return s
       const id = s.profile.instrument
