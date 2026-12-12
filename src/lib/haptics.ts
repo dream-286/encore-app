@@ -48,3 +48,18 @@ export function noteHaptic() {
   if (!hapticsEnabled()) return
   void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {})
 }
+
+/**
+ * The beats of a celebration: a soft tap as it opens, a firm thump as the
+ * streak number rolls over, and a success buzz to finish. Off with the setting.
+ */
+export function cheerHaptic(beat: 'open' | 'roll' | 'done') {
+  if (!hapticsEnabled()) return
+  const run =
+    beat === 'open'
+      ? Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light)
+      : beat === 'roll'
+        ? Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy)
+        : Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
+  void run.catch(() => {})
+}

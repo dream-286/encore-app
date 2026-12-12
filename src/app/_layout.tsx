@@ -11,6 +11,7 @@ import { StatusBar } from 'expo-status-bar'
 import { useEffect, useState, type ReactNode } from 'react'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
+import { CelebrationHost } from '@/components/celebration/CelebrationHost'
 import { LaunchIntro } from '@/components/LaunchIntro'
 import { AccountProvider } from '@/lib/account/AccountProvider'
 import { accountsEnabled, clerkPublishableKey } from '@/lib/account/config'
@@ -65,6 +66,7 @@ export default function RootLayout() {
               <Stack.Screen name="lesson/[id]" options={{ animation: 'slide_from_bottom', gestureEnabled: false }} />
             </Stack>
             <AppReady />
+            <CelebrationHost />
           </Accounts>
           {intro && <LaunchIntro onDone={() => setIntro(false)} />}
         </ThemeProvider>

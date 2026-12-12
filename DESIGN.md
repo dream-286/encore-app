@@ -215,6 +215,7 @@ Short, springy, and always heading somewhere. The app uses Reanimated; the web u
 | Press | Scale 0.95 to 0.98 | Scale 0.97 or opacity 0.7 to 0.8 |
 | Lesson complete | Confetti burst 1.3s | Pip zooms in with a spring (damping 9), 46 confetti pieces in spot, amber, gel, green and violet over 1.6 to 2.5s, stats fade in at 350ms, buttons at 600ms |
 | Sign-in toast | | `FadeInDown` / `FadeOutDown`, 300ms |
+| Streak and goal celebration | | Full-screen pop-up (`components/celebration`) on the first practice of the day and when today's goal is reached. A pink spotlight flickers on, Pip springs in (damping 9) over turning amber rays, and at 1.05s the streak number rolls digit by digit from yesterday's count to today's with a heavy haptic, a punch to 114%, two rings of light and a burst of sparks. Today's dot then pops on the week strip with a success haptic, and the copy and buttons rise in. Goal only: an amber ring fills around Pip while the minutes count up. Held while Lesson complete is on screen, shown when the learner moves on |
 
 ### Launch intro (app)
 
@@ -229,6 +230,7 @@ Both platforms honour the system setting. The web switches off every animation a
 Anything that plays a note (chord cards, fretboard and keyboard keys, note strips, the tuner's reference notes, buttons marked `note`) gives feedback the moment a finger lands, so the press is felt before the sound starts.
 
 - **App:** `noteHaptic()` on `onPressIn`, never `onPress`. One light impact (`ImpactFeedbackStyle.Light`). Filled buttons that don't play a note give a light impact on press.
+- **Celebrations (app):** `cheerHaptic()`: a light tap as the pop-up opens, a heavy impact as the streak rolls over, and a success notification as today lights up. Follows the haptics setting.
 - **Lesson answers (app):** a success notification for right, a warning notification for wrong, and a success notification when the lesson completes.
 - **Web:** mark the element `data-note`. One document listener vibrates for 10ms where the browser can (Android Chrome, Firefox) and sets `data-pressed`, which scales it to 95% and lights it amber (border and tint on elements, a brighter amber glow on SVG groups). On iOS Safari and desktop, the pressed look is the feedback.
 - **Setting:** on by default. Learners can switch it off in Profile, Settings, "Vibrate on note taps". The choice is stored per device under `encore.haptics`.
@@ -255,7 +257,7 @@ Pip is Encore's mascot: a half note with a quiet face. The note head is a tilted
 
 ### Rules
 
-Pip appears only at key moments: onboarding, a lesson intro, milestones, empty states and celebrations. Keep it small (56 to 80 in the app, 110 for the lesson-complete moment) and never more than one Pip on a screen. Pip doesn't talk in speech bubbles; the copy around it does the talking.
+Pip appears only at key moments: onboarding, a lesson intro, milestones, empty states and celebrations. Keep it small (56 to 80 in the app, 110 for the lesson-complete moment, 124 for the streak celebration) and never more than one Pip on a screen. Pip doesn't talk in speech bubbles; the copy around it does the talking.
 
 ## Dark theme
 
