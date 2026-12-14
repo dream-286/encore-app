@@ -22,6 +22,8 @@ export type ProfileRow = {
   daily_minutes: 5 | 10 | 15 | 20
   onboarded: boolean
   started_on: string
+  /** The avatar the learner picked (see src/lib/avatar), or null for their random one. */
+  avatar: unknown | null
   created_at: string
   updated_at: string
 }

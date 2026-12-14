@@ -15,6 +15,8 @@ export type AccountStatus = 'off' | 'loading' | 'signed-out' | 'signed-in'
 interface AccountContextValue {
   /** 'off' when this build has no Clerk and Supabase settings: everything stays on the device. */
   status: AccountStatus
+  /** The signed-in learner's id, or null. Seeds their random avatar. */
+  userId: string | null
   /** Shown only on the Account screen. Everywhere else shows the learner's name. */
   email: string | null
   /** First name from the sign-in (e.g. their Google account), used to suggest a name. */
@@ -145,6 +147,7 @@ function AccountCore({ identity, children }: { identity: Identity; children: Rea
   const value = useMemo<AccountContextValue>(
     () => ({
       status,
+      userId,
       email,
       firstName,
       sync,

@@ -30,6 +30,13 @@ select pg_temp.expect((select count(*) from public.profiles) = 2, 'first sign-in
 select pg_temp.as_user('user_a');
 update public.profiles set display_name = 'Mia', onboarded = true;
 select pg_temp.expect((select display_name from public.profiles) = 'Mia', 'learner can edit their own profile');
+update public.profiles set avatar = '{"style": "critters", "seed": "k3j9x", "parts": {"eyes": "happy"}}';
+select pg_temp.expect((select avatar ->> 'style' from public.profiles) = 'critters', 'learner can save their avatar');
+do $$ begin
+  update public.profiles set avatar = '"not an object"';
+  raise exception 'an avatar that is not an object was saved';
+exception when check_violation then raise notice 'ok - an avatar must be a JSON object';
+end $$;
 do $$ begin
   insert into public.profiles (id) values ('user_someone_else');
   raise exception 'FAILED: learner created a profile for someone else';
