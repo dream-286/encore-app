@@ -192,7 +192,7 @@ export default function Today() {
               {reviews.length > 3 && <T v="small">and {reviews.length - 3} more</T>}
             </View>
             <Row style={{ marginTop: 16 }}>
-              <Button label="Start review" onPress={() => router.push('/review')} />
+              <Button kind="outline" label="Start review" onPress={() => router.push('/review')} />
             </Row>
           </Card>
         </Animated.View>

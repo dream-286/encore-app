@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Type check
+        run: npm run typecheck
+      - name: Unit tests
+        run: npm test
+      # Bundles the app's JavaScript the way a build would, so a broken import
+      # or a bad asset path fails here instead of in an EAS build.
+      - name: Bundle for Android
+        run: npx expo export --platform android --output-dir /tmp/export
+        env:
+          EXPO_OFFLINE: '1'
