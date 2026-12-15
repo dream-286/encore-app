@@ -163,7 +163,7 @@ function Player({ lesson }: { lesson: LessonData }) {
       )
       break
     case 'drill':
-      body = <DrillStep step={step} instrument={instrument} onFinish={(minutes) => recordActivity({ instrument, kind: 'drill', title: `${step.chords.join(' – ')} at ${step.bpm} BPM`, ref: lesson.id, minutes })} />
+      body = <DrillStep step={step} instrument={instrument} onFinish={(minutes, heard) => recordActivity({ instrument, kind: 'drill', title: `${step.chords.join(' – ')} at ${step.bpm} BPM`, ref: lesson.id, minutes, ...(heard ? { score: { right: heard.heard, total: heard.total } } : {}) })} />
       break
     case 'practice':
       body = <PracticeStep step={step} instrument={instrument} />

@@ -13,7 +13,8 @@ It uses the **same Clerk sign-in and the same Supabase database** as the website
 | Sign-in | `@clerk/expo`: Google, or email with a password or one-time code |
 | Progress | `@supabase/supabase-js` against the web app's database, offline first |
 | On-device storage | `expo-sqlite`'s `localStorage`, so the web app's progress code runs unchanged |
-| Sound | `expo-audio`: pre-rendered pluck, piano and click samples; live microphone stream for the tuner |
+| Sound | `expo-audio`: pre-rendered pluck, piano and click samples; live microphone stream for the tuner and listening checks |
+| Reminders | `expo-notifications`: local notifications only, no push server |
 | Drawing | `react-native-svg` (chord diagrams, piano keys, fretboard, Pip) |
 | Motion | Reanimated (Pip, confetti, step transitions), haptics on answers |
 | Builds | EAS Build and EAS Submit |
@@ -69,7 +70,7 @@ Use the same Clerk and Supabase projects as the website.
 3. Create the app in the Play Console (package `app.encore.learn`) and upload the first `.aab` by hand once.
 4. After that, `eas submit --platform android --latest` sends new builds to the internal testing track. You'll need a Google service account key for this; the [EAS Submit docs](https://docs.expo.dev/submit/android/) walk through it.
 5. New personal developer accounts must run a **closed test with at least 12 testers for 14 days** before they can publish to everyone, so start that early.
-6. The store listing needs a privacy policy URL and the data safety form. Encore stores the learner's name, email (via Clerk) and practice progress (via Supabase). The microphone is used only while the tuner is open, and audio never leaves the phone.
+6. The store listing needs a privacy policy URL and the data safety form. Encore stores the learner's name, email (via Clerk) and practice progress (via Supabase). The microphone is used only while the tuner or a listening check is on, and audio never leaves the phone.
 
 ## Commands
 

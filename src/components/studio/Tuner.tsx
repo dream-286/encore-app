@@ -1,12 +1,12 @@
-import { requestRecordingPermissionsAsync, setAudioModeAsync, useAudioStream } from 'expo-audio'
 import { useKeepAwake } from 'expo-keep-awake'
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import { Linking, Pressable, Text, View } from 'react-native'
 import Animated, { useAnimatedStyle, withSpring } from 'react-native-reanimated'
 import { Icon } from '@/components/Icon'
 import { Button, Card, Row, T } from '@/components/ui'
 import { getInstrument, stringNames, type InstrumentId } from '@/data'
 import { centsOff, detectPitch, playNote } from '@/lib/audio'
+import { useMicrophone } from '@/lib/audio/useMicrophone'
 import { midi, midiToFrequency, pitchClassName } from '@/lib/music/notes'
 import { recordActivity } from '@/lib/progress'
 import { color, font } from '@/theme'
@@ -26,27 +26,14 @@ function KeepAwake() {
 export function Tuner({ instrument }: { instrument: InstrumentId }) {
   const strings = getInstrument(instrument).tuning?.strings ?? []
   const names = stringNames(instrument)
-  const [listening, setListening] = useState(false)
-  const [denied, setDenied] = useState(false)
-  const [failed, setFailed] = useState(false)
   const [reading, setReading] = useState<Reading | null>(null)
   const [tuned, setTuned] = useState<Set<number>>(new Set())
   const history = useRef<number[]>([])
   const inTuneSince = useRef<{ string: number; at: number } | null>(null)
   const startedAt = useRef(0)
-  // Collect about 4096 samples before each pitch check.
-  const buffer = useRef<Float32Array>(new Float32Array(0))
-
-  const onSamples = (samples: Float32Array, sampleRate: number) => {
-    const joined = new Float32Array(buffer.current.length + samples.length)
-    joined.set(buffer.current)
-    joined.set(samples, buffer.current.length)
-    if (joined.length < 4096) {
-      buffer.current = joined
-      return
-    }
-    buffer.current = new Float32Array(0)
-    const hz = detectPitch(joined.subarray(joined.length - 4096), sampleRate)
+  // About 4096 samples (a tenth of a second) per pitch check.
+  const mic = useMicrophone((samples, sampleRate) => {
+    const hz = detectPitch(samples, sampleRate)
     if (hz === null) return
     history.current = [...history.current.slice(-4), hz]
     const sorted = [...history.current].sort((a, b) => a - b)
@@ -66,56 +53,20 @@ export function Tuner({ instrument }: { instrument: InstrumentId }) {
       if (inTuneSince.current?.string !== best) inTuneSince.current = { string: best, at: now }
       else if (now - inTuneSince.current.at > 700) setTuned((t) => (t.has(best) ? t : new Set(t).add(best)))
     } else inTuneSince.current = null
-  }
-  const onSamplesRef = useRef(onSamples)
-  onSamplesRef.current = onSamples
-
-  const { stream } = useAudioStream({
-    sampleRate: 44100,
-    channels: 1,
-    encoding: 'float32',
-    onBuffer: (b) => onSamplesRef.current(new Float32Array(b.data), b.sampleRate),
   })
+  const { listening } = mic
+  const denied = mic.problem === 'denied'
+  const failed = mic.problem === 'failed'
 
   const stop = () => {
-    try {
-      stream.stop()
-    } catch {
-      /* already stopped */
-    }
-    setListening(false)
+    mic.stop()
     setReading(null)
     if (startedAt.current && Date.now() - startedAt.current > 5000) recordActivity({ instrument, kind: 'tuner', title: 'Tuned up' })
     startedAt.current = 0
   }
 
-  useEffect(
-    () => () => {
-      try {
-        stream.stop()
-      } catch {
-        /* ignore */
-      }
-    },
-    [stream],
-  )
-
   const start = async () => {
-    setFailed(false)
-    const perm = await requestRecordingPermissionsAsync()
-    if (!perm.granted) {
-      setDenied(true)
-      return
-    }
-    setDenied(false)
-    try {
-      await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true })
-      await stream.start()
-      startedAt.current = Date.now()
-      setListening(true)
-    } catch {
-      setFailed(true)
-    }
+    if (await mic.start()) startedAt.current = Date.now()
   }
 
   const far = reading && Math.abs(reading.cents) > 50

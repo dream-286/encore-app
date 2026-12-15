@@ -1,4 +1,5 @@
 import { View } from 'react-native'
+import { ChordListen } from '@/components/listen/ChordListen'
 import { ChordDiagram } from '@/components/music/ChordDiagram'
 import { ChordFingers } from '@/components/music/ChordDetails'
 import { Button, Row, T } from '@/components/ui'
@@ -30,8 +31,13 @@ export function ChordReviewCard({ chord, instrument, answered, onResult }: { cho
         </Row>
       )}
       {!answered && (
-        <View style={{ marginTop: 24, gap: 10 }}>
-          <T v="label">How did it sound?</T>
+        <View style={{ marginTop: 20 }}>
+          <ChordListen chord={chord} instrument={instrument} onHeard={() => onResult(true)} />
+        </View>
+      )}
+      {!answered && (
+        <View style={{ marginTop: 20, gap: 10 }}>
+          <T v="label">Or judge it yourself</T>
           <Button label={keyboard ? 'Every key sounded' : 'Every string rang'} onPress={() => onResult(true)} />
           <Button kind="outline" label="Still tricky" onPress={() => onResult(false)} />
         </View>
