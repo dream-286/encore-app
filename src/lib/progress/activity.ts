@@ -10,10 +10,11 @@
 import { useSyncExternalStore } from 'react'
 import type { InstrumentId } from '@/data/types'
 import { dayKey } from './days'
+import { addMiss, answerReview, type ReviewItem, type ReviewTarget } from './review'
 import { safeLocalStorage } from './store'
 import type { DayKey } from './types'
 
-export type ActivityKind = 'lesson' | 'drill' | 'tuner' | 'metronome' | 'ear' | 'song' | 'playground'
+export type ActivityKind = 'lesson' | 'drill' | 'tuner' | 'metronome' | 'ear' | 'song' | 'playground' | 'review'
 
 export interface ActivityEntry {
   id: string
@@ -41,6 +42,8 @@ export interface ActivityState {
   entries: ActivityEntry[]
   notes: JournalNote[]
   songsLearned: Partial<Record<InstrumentId, string[]>>
+  /** Missed questions and chords waiting to come back (see review.ts). */
+  review: ReviewItem[]
 }
 
 let state: ActivityState | null = null
@@ -60,7 +63,7 @@ export function setActivityOwner(userId: string | null) {
 }
 const MAX_ENTRIES = 1500
 
-const empty = (): ActivityState => ({ version: 1, entries: [], notes: [], songsLearned: {} })
+const empty = (): ActivityState => ({ version: 1, entries: [], notes: [], songsLearned: {}, review: [] })
 
 function load(): ActivityState {
   try {
@@ -113,6 +116,18 @@ export function toggleSongLearned(instrument: InstrumentId, songId: string) {
   const list = s.songsLearned[instrument] ?? []
   const next = list.includes(songId) ? list.filter((x) => x !== songId) : [...list, songId]
   commit({ ...s, songsLearned: { ...s.songsLearned, [instrument]: next } })
+}
+
+/** A question was answered wrongly, or a chord didn't come out: bring it back later. */
+export function recordMiss(target: ReviewTarget, now = new Date()) {
+  const s = current()
+  commit({ ...s, review: addMiss(s.review, target, dayKey(now)) })
+}
+
+/** The learner answered a review card. */
+export function recordReviewAnswer(id: string, right: boolean, now = new Date()) {
+  const s = current()
+  commit({ ...s, review: answerReview(s.review, id, right, dayKey(now)) })
 }
 
 /** Forget everything (used when progress is reset or the account is deleted). */

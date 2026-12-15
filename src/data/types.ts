@@ -150,6 +150,17 @@ export interface Lesson {
   steps: LessonStep[]
 }
 
+/**
+ * What lists and cards need about a lesson, without its steps. All of these
+ * load with the app (lessons.index.json); a lesson's steps load when it opens.
+ */
+export interface LessonMeta extends Omit<Lesson, 'steps'> {
+  /** Where the full lesson lives, relative to src/data. */
+  file: string
+  /** The chords it works with, for the Up next card. */
+  chords: string[]
+}
+
 export interface Badge {
   id: string
   name: string

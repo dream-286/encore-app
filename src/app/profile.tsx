@@ -6,6 +6,7 @@ import { BackHeader } from '@/components/Header'
 import { Icon, type IconName } from '@/components/Icon'
 import { InstrumentArt } from '@/components/InstrumentArt'
 import { SignInCard } from '@/components/SignInNudge'
+import { ReminderSetting } from '@/components/settings/ReminderSetting'
 import { Card, Row, Screen, T } from '@/components/ui'
 import { badges, curricula, getInstrument, lessons, type Badge } from '@/data'
 import { useAccount } from '@/lib/account/AccountProvider'
@@ -77,7 +78,7 @@ export default function Profile() {
 
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 20, borderTopWidth: 1, borderTopColor: color.line }}>
         {stats.map((s) => (
-          <View key={s.label} style={{ width: '50%', paddingVertical: 12, borderBottomWidth: 1, borderBottomColor: color.line }}>
+          <View key={s.label} accessible accessibilityLabel={`${s.label}: ${s.value}`} style={{ width: '50%', paddingVertical: 12, borderBottomWidth: 1, borderBottomColor: color.line }}>
             <T v="label">{s.label}</T>
             <T v="num" style={{ fontSize: 26, lineHeight: 32, color: s.hot ? color.spotSoft : color.ink }}>
               {s.value}
@@ -90,7 +91,12 @@ export default function Profile() {
         <T v="h3">Practice streak</T>
         <T v="small">Last {WEEKS} weeks</T>
       </Row>
-      <Row gap={3} style={{ marginTop: 12, alignItems: 'flex-start' }}>
+      <Row
+        gap={3}
+        style={{ marginTop: 12, alignItems: 'flex-start' }}
+        accessible
+        accessibilityLabel={`Last ${WEEKS} weeks: practised on ${days.filter((d) => d.minutes > 0).length} days, reached your goal on ${days.filter((d) => d.minutes >= goal).length}, rest days on ${days.filter((d) => d.rest).length}`}
+      >
         {Array.from({ length: WEEKS }, (_, w) => (
           <View key={w} style={{ flex: 1, gap: 3 }}>
             {days.slice(w * 7, w * 7 + 7).map((d) => (
@@ -144,7 +150,7 @@ export default function Profile() {
         {shown.map((b, i) => {
           const earned = progress.badges.includes(b.id)
           return (
-            <View key={b.id} style={{ width: '48%', alignItems: 'center', gap: 4, padding: 14, borderRadius: 16, borderWidth: 1, borderColor: earned ? 'rgba(255,177,61,0.4)' : color.line, backgroundColor: earned ? color.amberTint : 'transparent', opacity: earned ? 1 : 0.7 }}>
+            <View key={b.id} accessible accessibilityLabel={`${b.name} badge, ${earned ? 'earned' : 'not earned yet'}. ${b.description}`} style={{ width: '48%', alignItems: 'center', gap: 4, padding: 14, borderRadius: 16, borderWidth: 1, borderColor: earned ? 'rgba(255,177,61,0.4)' : color.line, backgroundColor: earned ? color.amberTint : 'transparent', opacity: earned ? 1 : 0.7 }}>
               <Animated.View entering={earned ? ZoomIn.delay(80 * i) : undefined} style={{ width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: earned ? color.amber : 'transparent', borderWidth: earned ? 0 : 1, borderColor: color.line }}>
                 <Icon name={earned ? BADGE_ICON[b.icon] : 'star'} color={earned ? color.stage : color.ink2} />
               </Animated.View>
@@ -162,19 +168,20 @@ export default function Profile() {
       </T>
       <View style={{ marginTop: 8 }}>
         {settings.map(([label, value, to]) => (
-          <Pressable key={label} onPress={() => router.push(to)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', minHeight: 54, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
+          <Pressable key={label} accessibilityRole="button" accessibilityLabel={`${label}: ${value}. Change`} onPress={() => router.push(to)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', minHeight: 54, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
             <T style={{ flex: 1 }}>{label}</T>
             <T v="muted">{value}</T>
             <Icon name="chevron" size={16} color={color.ink2} />
           </Pressable>
         ))}
+        <ReminderSetting />
         <HapticsSetting />
-        <Pressable onPress={() => router.push('/journal')} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 54, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
+        <Pressable accessibilityRole="button" accessibilityLabel="Practice journal" onPress={() => router.push('/journal')} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 54, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
           <Icon name="journal" size={20} color={color.amber} />
           <T style={{ flex: 1 }}>Practice journal</T>
           <Icon name="chevron" size={16} color={color.ink2} />
         </Pressable>
-        <Pressable onPress={() => router.push('/account')} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 60, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
+        <Pressable accessibilityRole="button" accessibilityLabel={`Account. ${syncNote}`} onPress={() => router.push('/account')} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 60, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
           <Icon name="cloud" size={20} color={color.gel} />
           <View style={{ flex: 1 }}>
             <T>Account</T>
@@ -184,6 +191,8 @@ export default function Profile() {
         </Pressable>
         {account.status === 'signed-in' && (
           <Pressable
+            accessibilityRole="button"
+            accessibilityState={{ disabled: signingOut, busy: signingOut }}
             disabled={signingOut}
             onPress={async () => {
               setSigningOut(true)

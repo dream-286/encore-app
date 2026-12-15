@@ -2,6 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { curricula, getInstrument } from '@/data'
 import { setVoice } from '@/lib/audio'
 import { celebrate } from '@/lib/celebrations'
+import { refreshReminders } from '@/lib/reminders'
 import { updateWidget } from '@/widget'
 import { clearActivity } from './activity'
 import { withEarnedBadges } from './badges'
@@ -69,6 +70,8 @@ export function ProgressProvider({ children, store }: { children: ReactNode; sto
     void storeRef.current.save(state)
     // Android home screen widget: streak and today's status (no-op elsewhere).
     updateWidget(state)
+    // Daily reminders: today's is dropped once there's practice logged.
+    void refreshReminders(state)
   }, [state])
 
   // Single notes sound like the learner's instrument: plucked strings, or piano keys.

@@ -33,9 +33,16 @@
       "expo-sqlite",
       "expo-web-browser",
       [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/adaptive-icon-mono.png",
+          "color": "#FF3D7F"
+        }
+      ],
+      [
         "expo-audio",
         {
-          "microphonePermission": "Encore listens through the microphone only while the tuner is open, to hear which note you're playing. Nothing is recorded."
+          "microphonePermission": "Encore listens through the microphone only while the tuner or a listening check is on, to hear which notes and chords you're playing. Nothing is recorded."
         }
       ],
       [

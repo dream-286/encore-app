@@ -33,7 +33,7 @@ export default function Songs() {
       <View style={{ marginTop: 14 }}>
         {list.map((s, i) => (
           <Animated.View key={s.id} entering={FadeInDown.delay(40 * i)}>
-            <Pressable onPress={() => router.push(`/song/${s.id}`)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 16, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
+            <Pressable accessibilityRole="button" accessibilityLabel={`${s.title}. Chords ${songChords(s).join(', ')}. ${s.bpm} BPM, ${LEVEL[s.difficulty]}${ready(s) ? '. You know these chords' : ''}${learned.includes(s.id) ? '. Learned' : ''}`} onPress={() => router.push(`/song/${s.id}`)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 16, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
               <View style={{ flex: 1, gap: 4 }}>
                 <T v="h3">{s.title}</T>
                 <T v="small">

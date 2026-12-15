@@ -15,7 +15,7 @@ const ART: Record<InstrumentId, string> = {
 /** Line drawing of an instrument, for onboarding and the profile. */
 export function InstrumentArt({ id, size = 56, stroke = color.ink }: { id: InstrumentId; size?: number; stroke?: string }) {
   return (
-    <Svg viewBox="0 0 64 64" width={size} height={size} fill="none" stroke={stroke} strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round">
+    <Svg accessibilityElementsHidden importantForAccessibility="no-hide-descendants" viewBox="0 0 64 64" width={size} height={size} fill="none" stroke={stroke} strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round">
       <Path d={ART[id]} />
     </Svg>
   )

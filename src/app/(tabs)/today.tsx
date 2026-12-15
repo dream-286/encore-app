@@ -7,7 +7,8 @@ import { CountUp } from '@/components/Motion'
 import { ChordDiagram } from '@/components/music/ChordDiagram'
 import { Button, Card, CheckBox, Chip, Divider, Row, Screen, T } from '@/components/ui'
 import { curricula, getChord, getInstrument, lessons, songs, type Curriculum, type InstrumentId, type Lesson } from '@/data'
-import { chordsLearned, dailyQuests, dayKey, entriesOn, nextLesson, useActivity, useProgress, weekStrip, type ActivityKind } from '@/lib/progress'
+import { chordsLearned, dailyQuests, dayKey, dueReviews, entriesOn, nextLesson, useActivity, useProgress, weekStrip, type ActivityKind } from '@/lib/progress'
+import { reviewCard, reviewLabel } from '@/lib/reviewCards'
 import { color } from '@/theme'
 
 function greeting(d = new Date()) {
@@ -54,9 +55,9 @@ function goalExtra(goals: string[], known: string[], doneKinds: Set<ActivityKind
     : { label: 'Strumming drill: the folk strum at 70 BPM', minutes: 5, to: '/studio?tool=strum', done: doneKinds.has('playground') }
 }
 
-function Stat({ label, children }: { label: string; children: React.ReactNode }) {
+function Stat({ label, children, a11y }: { label: string; children: React.ReactNode; a11y?: string }) {
   return (
-    <View style={{ flex: 1 }}>
+    <View style={{ flex: 1 }} accessible={Boolean(a11y)} accessibilityLabel={a11y}>
       <T v="label">{label}</T>
       <Row gap={4} style={{ alignItems: 'baseline' }}>
         {children}
@@ -94,6 +95,7 @@ export default function Today() {
     goalExtra(profile.goals, known, doneKinds, profile.instrument, curriculum),
   ]
   const quests = dailyQuests(minutesToday, goal, todays)
+  const reviews = dueReviews(activity.review, profile.instrument, today).flatMap((i) => reviewCard(i) ?? [])
   const week = weekStrip(progress, today)
 
   return (
@@ -101,7 +103,7 @@ export default function Today() {
       <Header title={`${greeting()}${profile.name ? `, ${profile.name}` : ''}`} sub={new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })} />
 
       <Row gap={16} style={{ alignItems: 'flex-start', paddingBottom: 18, borderBottomWidth: 1, borderBottomColor: color.line }}>
-        <Pressable style={{ flex: 1 }} onPress={() => router.push('/profile')} accessibilityLabel={`Streak: ${streak} days. Open your profile`}>
+        <Pressable style={{ flex: 1 }} onPress={() => router.push('/profile')} accessibilityRole="button" accessibilityLabel={`Streak: ${streak} ${streak === 1 ? 'day' : 'days'}. Open your profile`}>
           <Stat label="Streak">
             <CountUp value={streak} style={{ color: color.spotSoft }} />
             <T v="num" style={{ color: color.spotSoft, fontSize: 20 }}>
@@ -109,13 +111,13 @@ export default function Today() {
             </T>
           </Stat>
         </Pressable>
-        <Stat label="Today">
+        <Stat label="Today" a11y={`Today: ${minutesToday} of ${goal} minutes`}>
           <CountUp value={minutesToday} />
           <T v="num" style={{ fontSize: 20 }}>
             / {goal} min
           </T>
         </Stat>
-        <Stat label="Level">
+        <Stat label="Level" a11y={`Level ${levelIndex + 1}`}>
           <CountUp value={levelIndex + 1} />
         </Stat>
       </Row>
@@ -166,6 +168,36 @@ export default function Today() {
         )}
       </Animated.View>
 
+      {reviews.length > 0 && (
+        <Animated.View entering={FadeInDown.delay(150).duration(400)} style={{ marginTop: 16 }}>
+          <Card tint="gel" style={{ padding: 20 }}>
+            <Row style={{ justifyContent: 'space-between' }}>
+              <T v="label" style={{ color: color.gelSoft }}>
+                Quick review · {reviews.length} {reviews.length === 1 ? 'card' : 'cards'} · about {Math.max(1, Math.round(reviews.length * 0.5))} min
+              </T>
+              <Icon name="star" size={18} color={color.gel} />
+            </Row>
+            <T v="h3" style={{ marginTop: 8 }}>
+              Bring back what was tricky
+            </T>
+            <View style={{ marginTop: 10, gap: 6 }}>
+              {reviews.slice(0, 3).map((r) => (
+                <Row key={r.item.id} gap={8}>
+                  <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: color.gel }} />
+                  <T v="muted" style={{ flex: 1 }} numberOfLines={1}>
+                    {reviewLabel(r)}
+                  </T>
+                </Row>
+              ))}
+              {reviews.length > 3 && <T v="small">and {reviews.length - 3} more</T>}
+            </View>
+            <Row style={{ marginTop: 16 }}>
+              <Button kind="outline" label="Start review" onPress={() => router.push('/review')} />
+            </Row>
+          </Card>
+        </Animated.View>
+      )}
+
       <Animated.View entering={FadeInDown.delay(200).duration(400)} style={{ marginTop: 30 }}>
         <T v="h3">Today's plan</T>
         <T v="small" style={{ marginTop: 2 }}>
@@ -173,7 +205,7 @@ export default function Today() {
         </T>
         <View style={{ marginTop: 10 }}>
           {plan.map((item) => (
-            <Pressable key={item.label} onPress={() => router.push(item.to)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 56, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
+            <Pressable key={item.label} accessibilityRole="button" accessibilityLabel={`${item.label}, ${item.minutes} minutes${item.done ? ', done' : ''}`} onPress={() => router.push(item.to)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 56, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
               <CheckBox checked={item.done} />
               <T style={[{ flex: 1 }, item.done && { color: color.ink2, textDecorationLine: 'line-through' }]}>{item.label}</T>
               <T v="small">{item.minutes} min</T>
@@ -199,7 +231,8 @@ export default function Today() {
               return (
                 <Row key={l.id} gap={0} style={i < level.lessons.length - 1 ? { flex: 1 } : undefined}>
                   <Pressable
-                    accessibilityLabel={`${l.title}${done ? ', done' : now ? ', up next' : ''}`}
+                    accessibilityRole="button"
+                    accessibilityLabel={`Lesson ${i + 1}, ${l.title}${done ? ', done' : now ? ', up next' : ''}`}
                     onPress={() => router.push(`/lesson/${l.id}`)}
                     style={{ width: now ? 34 : 28, height: now ? 34 : 28, borderRadius: 17, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? color.amber : 'transparent', borderWidth: done ? 0 : now ? 2 : 1.5, borderColor: now ? color.spot : color.line }}
                   >
@@ -216,7 +249,7 @@ export default function Today() {
       <View style={{ marginTop: 30 }}>
         <T v="h3">Today's volume</T>
         <Row gap={16} style={{ marginTop: 12, alignItems: 'flex-end' }}>
-          <Row gap={3} style={{ flex: 1, height: 80, alignItems: 'flex-end' }}>
+          <Row gap={3} style={{ flex: 1, height: 80, alignItems: 'flex-end' }} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
             {Array.from({ length: goal }, (_, i) => (
               <View
                 key={i}
@@ -237,7 +270,7 @@ export default function Today() {
         <T v="small" style={{ marginTop: 8 }}>
           {left === 0 ? 'Goal reached for today. Anything more is a bonus.' : minutesToday === 0 ? `${goal} minutes today keeps your streak going.` : `${left} more ${left === 1 ? 'minute' : 'minutes'} ${left <= 6 ? 'is one round of a drill' : 'is about one lesson'}.`}
         </T>
-        <Row gap={6} style={{ marginTop: 16 }}>
+        <Row gap={6} style={{ marginTop: 16 }} accessible accessibilityLabel={`This week: ${week.filter((d) => !d.future && d.minutes > 0).length} ${week.filter((d) => !d.future && d.minutes > 0).length === 1 ? 'day' : 'days'} practised${week.some((d) => d.rest) ? ', with a rest day' : ''}`}>
           {week.map((d) => (
             <View key={d.day} style={{ flex: 1, alignItems: 'center' }}>
               <T v="small" style={d.isToday ? { color: color.ink, fontWeight: '600' } : undefined}>
@@ -256,7 +289,7 @@ export default function Today() {
         </Row>
         <View style={{ marginTop: 6 }}>
           {quests.map((q) => (
-            <View key={q.id} style={{ borderTopWidth: 1, borderTopColor: color.line, paddingVertical: 12, gap: 8 }}>
+            <View key={q.id} accessible accessibilityRole="progressbar" accessibilityLabel={`${q.title}${q.done >= q.target ? ', done' : ''}`} accessibilityValue={{ min: 0, max: q.target, now: q.done, text: `${q.done} of ${q.target}` }} style={{ borderTopWidth: 1, borderTopColor: color.line, paddingVertical: 12, gap: 8 }}>
               <Row style={{ justifyContent: 'space-between' }}>
                 <Row gap={6} style={{ flex: 1 }}>
                   {q.done >= q.target && <Icon name="check" size={16} color={color.amber} />}
@@ -277,7 +310,7 @@ export default function Today() {
       <View style={{ marginTop: 26 }}>
         <Row style={{ justifyContent: 'space-between' }}>
           <T v="h3">Recently learned</T>
-          <Pressable onPress={() => router.push('/chords')}>
+          <Pressable accessibilityRole="link" accessibilityLabel="All chords" hitSlop={10} onPress={() => router.push('/chords')}>
             <T v="small">All chords</T>
           </Pressable>
         </Row>
@@ -286,7 +319,7 @@ export default function Today() {
             {recent.map((n) => {
               const c = getChord(profile.instrument, n)
               return c ? (
-                <Pressable key={n} onPress={() => router.push({ pathname: '/chords', params: { chord: n } })} style={{ alignItems: 'center', padding: 8, borderRadius: 12, borderWidth: 1, borderColor: color.line }}>
+                <Pressable key={n} accessibilityRole="button" accessibilityLabel={`${n} chord`} onPress={() => router.push({ pathname: '/chords', params: { chord: n } })} style={{ alignItems: 'center', padding: 8, borderRadius: 12, borderWidth: 1, borderColor: color.line }}>
                   <ChordDiagram chord={c} instrument={profile.instrument} size="xs" />
                   <T v="display" style={{ fontSize: 16, lineHeight: 20 }}>
                     {n}

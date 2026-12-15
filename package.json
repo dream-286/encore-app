@@ -11,7 +11,8 @@
     "gen:sounds": "node scripts/gen-sounds.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "doctor": "npx expo-doctor@latest"
+    "doctor": "npx expo-doctor@latest",
+    "check:shared": "node scripts/check-shared.mjs"
   },
   "dependencies": {
     "@clerk/expo": "^4.18.0",
@@ -27,6 +28,7 @@
     "expo-haptics": "~58.0.8",
     "expo-keep-awake": "~58.0.4",
     "expo-linking": "~58.0.17",
+    "expo-notifications": "~58.1.11",
     "expo-router": "~58.0.34",
     "expo-secure-store": "~58.0.3",
     "expo-splash-screen": "~58.0.15",
