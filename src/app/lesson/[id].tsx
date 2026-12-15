@@ -12,7 +12,7 @@ import { Button, Row, T } from '@/components/ui'
 import { badges, curricula, lessons, type Lesson as LessonData } from '@/data'
 import { stopAllPulses } from '@/lib/audio'
 import { holdCelebrations } from '@/lib/celebrations'
-import { dailyQuests, dayKey, entriesOn, lessonAfter, locateLesson, recordActivity, useActivity, useProgress } from '@/lib/progress'
+import { dailyQuests, dayKey, entriesOn, lessonAfter, locateLesson, recordActivity, recordMiss, useActivity, useProgress } from '@/lib/progress'
 import { color, space } from '@/theme'
 
 interface Feedback {
@@ -103,6 +103,8 @@ function Player({ lesson }: { lesson: LessonData }) {
       setFeedback({ ok, title: ok ? 'Nice ear' : 'Close', detail: `That was ${step.options[mystery]!.label.replace(/^./, (c) => c.toLowerCase())}.` })
     }
     if (ok) score.current.right++
+    // Missed questions come back in Today's review.
+    else recordMiss({ kind: 'question', instrument, lessonId: lesson.id, step: index })
     void Haptics.notificationAsync(ok ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Warning).catch(() => {})
   }
 

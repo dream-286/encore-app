@@ -8,7 +8,7 @@ import { lessons } from '@/data'
 import { addNote, chordsLearned, deleteNote, parseDay, useActivity, useProgress, type ActivityEntry } from '@/lib/progress'
 import { color, font } from '@/theme'
 
-const KIND: Record<ActivityEntry['kind'], string> = { lesson: 'Lesson', drill: 'Drill', tuner: 'Tuner', metronome: 'Metronome', ear: 'Ear training', song: 'Song', playground: 'Studio' }
+const KIND: Record<ActivityEntry['kind'], string> = { lesson: 'Lesson', drill: 'Drill', tuner: 'Tuner', metronome: 'Metronome', ear: 'Ear training', song: 'Song', playground: 'Studio', review: 'Review' }
 
 export default function Journal() {
   const { profile, progress } = useProgress()

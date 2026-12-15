@@ -7,7 +7,8 @@ import { CountUp } from '@/components/Motion'
 import { ChordDiagram } from '@/components/music/ChordDiagram'
 import { Button, Card, CheckBox, Chip, Divider, Row, Screen, T } from '@/components/ui'
 import { curricula, getChord, getInstrument, lessons, songs, type Curriculum, type InstrumentId, type Lesson } from '@/data'
-import { chordsLearned, dailyQuests, dayKey, entriesOn, nextLesson, useActivity, useProgress, weekStrip, type ActivityKind } from '@/lib/progress'
+import { chordsLearned, dailyQuests, dayKey, dueReviews, entriesOn, nextLesson, useActivity, useProgress, weekStrip, type ActivityKind } from '@/lib/progress'
+import { reviewCard, reviewLabel } from '@/lib/reviewCards'
 import { color } from '@/theme'
 
 function greeting(d = new Date()) {
@@ -94,6 +95,7 @@ export default function Today() {
     goalExtra(profile.goals, known, doneKinds, profile.instrument, curriculum),
   ]
   const quests = dailyQuests(minutesToday, goal, todays)
+  const reviews = dueReviews(activity.review, profile.instrument, today).flatMap((i) => reviewCard(i) ?? [])
   const week = weekStrip(progress, today)
 
   return (
@@ -165,6 +167,36 @@ export default function Today() {
           </Card>
         )}
       </Animated.View>
+
+      {reviews.length > 0 && (
+        <Animated.View entering={FadeInDown.delay(150).duration(400)} style={{ marginTop: 16 }}>
+          <Card tint="gel" style={{ padding: 20 }}>
+            <Row style={{ justifyContent: 'space-between' }}>
+              <T v="label" style={{ color: color.gelSoft }}>
+                Quick review · {reviews.length} {reviews.length === 1 ? 'card' : 'cards'} · about {Math.max(1, Math.round(reviews.length * 0.5))} min
+              </T>
+              <Icon name="star" size={18} color={color.gel} />
+            </Row>
+            <T v="h3" style={{ marginTop: 8 }}>
+              Bring back what was tricky
+            </T>
+            <View style={{ marginTop: 10, gap: 6 }}>
+              {reviews.slice(0, 3).map((r) => (
+                <Row key={r.item.id} gap={8}>
+                  <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: color.gel }} />
+                  <T v="muted" style={{ flex: 1 }} numberOfLines={1}>
+                    {reviewLabel(r)}
+                  </T>
+                </Row>
+              ))}
+              {reviews.length > 3 && <T v="small">and {reviews.length - 3} more</T>}
+            </View>
+            <Row style={{ marginTop: 16 }}>
+              <Button label="Start review" onPress={() => router.push('/review')} />
+            </Row>
+          </Card>
+        </Animated.View>
+      )}
 
       <Animated.View entering={FadeInDown.delay(200).duration(400)} style={{ marginTop: 30 }}>
         <T v="h3">Today's plan</T>

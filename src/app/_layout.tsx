@@ -67,6 +67,7 @@ export default function RootLayout() {
               <Stack.Screen name="(tabs)" />
               <Stack.Screen name="welcome" options={{ animation: 'fade' }} />
               <Stack.Screen name="lesson/[id]" options={{ animation: 'slide_from_bottom', gestureEnabled: false }} />
+              <Stack.Screen name="review" options={{ animation: 'slide_from_bottom' }} />
             </Stack>
             <AppReady />
             <CelebrationHost />
