@@ -4,7 +4,7 @@ import { SpaceGrotesk_400Regular, SpaceGrotesk_500Medium, SpaceGrotesk_600SemiBo
 import { ClerkProvider } from '@clerk/expo'
 import { tokenCache } from '@clerk/expo/token-cache'
 import { useFonts } from 'expo-font'
-import { DarkTheme, ThemeProvider } from 'expo-router'
+import { DarkTheme, router, ThemeProvider, type Href } from 'expo-router'
 import { Stack } from 'expo-router/stack'
 import * as SplashScreen from 'expo-splash-screen'
 import { StatusBar } from 'expo-status-bar'
@@ -16,6 +16,7 @@ import { LaunchIntro } from '@/components/LaunchIntro'
 import { AccountProvider } from '@/lib/account/AccountProvider'
 import { accountsEnabled, clerkPublishableKey } from '@/lib/account/config'
 import { markAppReady } from '@/lib/launch'
+import { onReminderTap } from '@/lib/reminders'
 import { color } from '@/theme'
 
 void SplashScreen.preventAutoHideAsync()
@@ -30,6 +31,8 @@ const theme = {
 /** Renders only once accounts and progress have loaded, and tells the launch intro. */
 function AppReady() {
   useEffect(markAppReady, [])
+  // Tapping a practice reminder opens Today.
+  useEffect(() => onReminderTap((url) => router.navigate(url as Href)), [])
   return null
 }
 

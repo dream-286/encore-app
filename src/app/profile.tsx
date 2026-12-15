@@ -6,6 +6,7 @@ import { BackHeader } from '@/components/Header'
 import { Icon, type IconName } from '@/components/Icon'
 import { InstrumentArt } from '@/components/InstrumentArt'
 import { SignInCard } from '@/components/SignInNudge'
+import { ReminderSetting } from '@/components/settings/ReminderSetting'
 import { Card, Row, Screen, T } from '@/components/ui'
 import { badges, curricula, getInstrument, lessons, type Badge } from '@/data'
 import { useAccount } from '@/lib/account/AccountProvider'
@@ -168,6 +169,7 @@ export default function Profile() {
             <Icon name="chevron" size={16} color={color.ink2} />
           </Pressable>
         ))}
+        <ReminderSetting />
         <HapticsSetting />
         <Pressable onPress={() => router.push('/journal')} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 54, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
           <Icon name="journal" size={20} color={color.amber} />
