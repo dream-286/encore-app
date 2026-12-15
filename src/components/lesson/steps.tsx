@@ -180,6 +180,7 @@ export function Option({ label, state, disabled, onPress, index }: { label: stri
     <Animated.View entering={FadeInDown.delay(80 * index)} style={anim}>
       <Pressable
         accessibilityRole="button"
+        accessibilityLabel={state === 'right' ? `${label}, correct answer` : state === 'wrong' ? `${label}, your answer, not quite` : label}
         accessibilityState={{ selected: state === 'picked', disabled }}
         disabled={disabled}
         onPress={onPress}

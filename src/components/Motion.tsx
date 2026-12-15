@@ -52,7 +52,7 @@ export function Confetti({ count = 46 }: { count?: number }) {
   const reduce = useReducedMotion()
   if (reduce) return null
   return (
-    <View pointerEvents="none" style={StyleSheet.absoluteFill}>
+    <View pointerEvents="none" style={StyleSheet.absoluteFill} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
       {Array.from({ length: count }, (_, i) => (
         <Piece key={i} i={i} />
       ))}

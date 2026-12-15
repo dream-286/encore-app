@@ -132,6 +132,7 @@ export default function Welcome() {
             What should Pip call you?
           </T>
           <TextInput
+            accessibilityLabel="Your first name"
             value={name}
             onChangeText={setName}
             autoComplete="given-name"
@@ -296,11 +297,12 @@ export default function Welcome() {
             ENCORE
           </T>
           {editing ? (
-            <Pressable onPress={() => router.back()} hitSlop={12}>
+            <Pressable accessibilityRole="button" onPress={() => router.back()} hitSlop={12}>
               <T v="muted">Cancel</T>
             </Pressable>
           ) : (
             <Pressable
+              accessibilityRole="button"
               hitSlop={12}
               onPress={() => {
                 updateProfile({ name: name.trim(), onboarded: true })

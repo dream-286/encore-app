@@ -48,7 +48,7 @@ export default function LessonScreen() {
 function ProgressBar({ value }: { value: number }) {
   const style = useAnimatedStyle(() => ({ width: withSpring(`${value * 100}%`, { damping: 16, stiffness: 120 }) }))
   return (
-    <View style={{ flex: 1, height: 5, borderRadius: 3, backgroundColor: color.line, overflow: 'hidden' }}>
+    <View accessible accessibilityRole="progressbar" accessibilityLabel="Lesson progress" accessibilityValue={{ min: 0, max: 100, now: Math.round(value * 100) }} style={{ flex: 1, height: 5, borderRadius: 3, backgroundColor: color.line, overflow: 'hidden' }}>
       <Animated.View style={[{ height: 5, borderRadius: 3, backgroundColor: color.spot }, style]} />
     </View>
   )

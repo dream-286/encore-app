@@ -30,6 +30,7 @@ export default function Journal() {
       <Card style={{ marginTop: 18 }}>
         <T v="label">Note to self</T>
         <TextInput
+          accessibilityLabel="Journal note"
           value={text}
           onChangeText={setText}
           multiline
@@ -93,7 +94,7 @@ export default function Journal() {
               {ns.map((n) => (
                 <Row key={n.id} gap={8} style={{ alignItems: 'flex-start', backgroundColor: color.amberTint, borderRadius: 12, padding: 12 }}>
                   <T style={{ flex: 1, fontSize: 15 }}>{n.text}</T>
-                  <Pressable accessibilityLabel="Delete note" hitSlop={10} onPress={() => deleteNote(n.id)}>
+                  <Pressable accessibilityRole="button" accessibilityLabel="Delete note" hitSlop={10} onPress={() => deleteNote(n.id)}>
                     <Icon name="trash" size={18} color={color.ink2} />
                   </Pressable>
                 </Row>

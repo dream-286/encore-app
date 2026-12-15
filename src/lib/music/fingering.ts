@@ -161,3 +161,13 @@ export function compareChords(a: Chord, b: Chord, names: string[]): FingerMove[]
 export function sharedThrough(a: Chord, b: Chord, names: string[]): string[] {
   return a.keys && b.keys ? sharedKeys(a, b) : sharedOpenStrings(a, b, names)
 }
+
+/** What a screen reader says for a chord diagram: "C chord. Ring finger: A string, 3rd fret. Open: G, C, E." */
+export function chordDescription(chord: Chord, names: string[]): string {
+  const keyboard = Boolean(chord.keys)
+  const shape = describeChord(chord, names)
+  const parts = shape.fingers.map((f) => `${fingerName(f.finger, keyboard)}${keyboard ? '' : ' finger'}: ${f.text}`)
+  if (shape.open.length) parts.push(`Open: ${shape.open.join(', ')}`)
+  if (shape.muted.length) parts.push(`Not played: ${shape.muted.join(', ')}`)
+  return [`${chord.name} chord`, ...parts].join('. ')
+}

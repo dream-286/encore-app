@@ -63,7 +63,7 @@ export default function Path() {
               entering={FadeInDown.delay(60 * i).duration(350)}
               style={[{ borderTopWidth: 1, borderTopColor: color.line, paddingVertical: 18 }, isCur && { borderLeftWidth: 3, borderLeftColor: color.spot, paddingLeft: 12, backgroundColor: 'rgba(255,61,127,0.06)' }]}
             >
-              <Pressable accessibilityRole="button" accessibilityState={{ expanded }} onPress={() => toggle(i)} style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+              <Pressable accessibilityRole="button" accessibilityLabel={`Level ${i + 1}, ${level.name}. ${done} of ${level.lessons.length} lessons${complete ? ', complete' : isCur ? ', current level' : ''}${forGoal ? ', for your goal' : ''}`} accessibilityState={{ expanded }} onPress={() => toggle(i)} style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
                 <T v="display" style={{ fontSize: 42, lineHeight: 46, width: 40, color: isCur ? color.spot : complete ? color.amber : 'rgba(255,255,255,0.25)' }}>
                   {i + 1}
                 </T>
@@ -86,7 +86,7 @@ export default function Path() {
                     const isNext = pos?.lesson.id === l.id
                     const data = lessons[l.id]
                     return (
-                      <Pressable key={l.id} onPress={() => router.push(`/lesson/${l.id}`)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 48, opacity: pressed ? 0.7 : 1 })}>
+                      <Pressable key={l.id} accessibilityRole="button" accessibilityLabel={`${l.title}${data ? `, ${data.minutes} minutes` : ''}${isDone ? ', done' : isNext ? ', up next' : ''}`} onPress={() => router.push(`/lesson/${l.id}`)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 48, opacity: pressed ? 0.7 : 1 })}>
                         <View
                           style={{
                             position: 'absolute',
