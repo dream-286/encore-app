@@ -1,19 +1,20 @@
 import { describe, expect, it } from 'vitest'
-import { AVATAR_STYLES, avatarSvg } from './avatar'
+import { AVATAR_IDS, avatarSvg } from './avatar'
 import { forNative } from './native'
 
 describe('forNative', () => {
-  it('drops metadata and whitens alpha masks', () => {
-    for (const s of AVATAR_STYLES) {
-      const svg = forNative(avatarSvg({ style: s.id, seed: 'pip' }))
-      expect(svg).not.toContain('<metadata')
-      expect(svg).not.toContain('mask-type')
-      expect(svg.startsWith('<svg')).toBe(true)
+  it('leaves no filters for react-native-svg to trip on', () => {
+    for (const id of AVATAR_IDS) {
+      const svg = forNative(avatarSvg({ id }))
+      expect(svg, id).not.toMatch(/<filter|filter="/)
+      expect(svg.startsWith('<svg') && svg.endsWith('</svg>'), id).toBe(true)
     }
   })
 
-  it('leaves luminance masks alone', () => {
-    expect(forNative('<svg><mask id="a"><path fill="#123456"/></mask></svg>')).toBe('<svg><mask id="a"><path fill="#123456"/></mask></svg>')
-    expect(forNative('<svg><mask id="a" style="mask-type:alpha"><path fill="#123456"/></mask></svg>')).toBe('<svg><mask id="a"><path fill="#ffffff"/></mask></svg>')
+  it('keeps the rest of a Bloom face', () => {
+    const before = avatarSvg({ id: 'bloom/giddy' })
+    const after = forNative(before)
+    expect(after.length).toBeGreaterThan(before.length * 0.6)
+    expect(after).toContain('radialGradient')
   })
 })

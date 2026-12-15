@@ -1,61 +1,44 @@
 import { describe, expect, it } from 'vitest'
-import { AVATAR_STYLES, NONE, avatarFor, avatarSvg, colorChoices, partChoices, randomAvatar, resolveAvatar, sanitizeAvatar } from './avatar'
+import { AVATAR_IDS, AVATAR_PACKS, avatarFor, avatarSvg, packOf, randomAvatar, sanitizeAvatar, winkfoldOptions } from './avatar'
 
 describe('avatars', () => {
-  it('draws every style as an SVG', () => {
-    for (const s of AVATAR_STYLES) {
-      const svg = avatarSvg({ style: s.id, seed: 'pip' })
-      expect(svg.startsWith('<svg')).toBe(true)
-      expect(svg).toContain('</svg>')
+  it('draws every character as an SVG', () => {
+    for (const id of AVATAR_IDS) {
+      const svg = avatarSvg({ id })
+      expect(svg.startsWith('<svg'), id).toBe(true)
+      expect(svg, id).toContain(`data-wf-id="${id}"`)
     }
+    expect(AVATAR_IDS.length).toBeGreaterThan(80)
   })
 
-  it('gives the same random avatar for the same seed', () => {
+  it('gives the same random character for the same seed, and a spread across seeds', () => {
     expect(randomAvatar('abc')).toEqual(randomAvatar('abc'))
-    expect(avatarSvg(randomAvatar('abc'))).toBe(avatarSvg(randomAvatar('abc')))
-    const styles = new Set(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l'].map((s) => randomAvatar(s).style))
-    expect(styles.size).toBeGreaterThan(2)
+    const packs = new Set(Array.from({ length: 40 }, (_, i) => packOf(randomAvatar(`seed${i}`).id).id))
+    expect(packs.size).toBeGreaterThan(3)
   })
 
-  it('every editable part and colour exists in its style', () => {
-    for (const s of AVATAR_STYLES) {
-      for (const p of s.parts) expect(partChoices(s.id, p.key).length, `${s.id} ${p.key}`).toBeGreaterThan(1)
-      for (const c of s.colors) expect(colorChoices(s.id, c.key).length, `${s.id} ${c.key}`).toBeGreaterThan(0)
-    }
-  })
-
-  it('keeps frowns out of the choices', () => {
-    expect(partChoices('critters', 'mouth')).not.toContain('frown')
-    expect(partChoices('critters', 'top')[0]).toBe(NONE)
-    expect(partChoices('critters', 'eyes')).not.toContain(NONE)
-  })
-
-  it('draws the picked parts, colours and background', () => {
-    const eyes = partChoices('critters', 'eyes')[2]!
-    const config = { style: 'critters' as const, seed: 'x', parts: { eyes, top: NONE }, colors: { body: colorChoices('critters', 'body')[0]! }, background: '#4cc9f0' }
-    const r = resolveAvatar(config)
-    expect(r.parts.eyes).toBe(eyes)
-    expect(r.parts.top).toBe(NONE)
-    expect(r.colors.body).toBe(config.colors.body)
-    expect(r.background).toBe('#4cc9f0')
-    expect(avatarSvg(config)).toContain('#4cc9f0')
-    const toy = partChoices('cats', 'toy')[1]!
-    expect(resolveAvatar({ style: 'cats', seed: 'x', parts: { toy } }).parts.toy).toBe(toy)
+  it('recolours a character', () => {
+    expect(avatarSvg({ id: 'blocks/sunny-grin', color: '#4cc9f0' }).toLowerCase()).toContain('#4cc9f0')
+    expect(winkfoldOptions({ id: 'blocks/sunny-grin', color: '#4cc9f0' })).toEqual({ avatar: 'blocks/sunny-grin', shape: 'circle', colors: ['#4cc9f0'] })
   })
 
   it('throws away anything it cannot draw safely', () => {
     expect(sanitizeAvatar(null)).toBeUndefined()
-    expect(sanitizeAvatar({ style: 'dragons', seed: 'a' })).toBeUndefined()
-    expect(sanitizeAvatar({ style: 'moods', seed: '"><script>' })).toBeUndefined()
-    expect(
-      sanitizeAvatar({ style: 'moods', seed: 'a', parts: { eyes: 'nope', mouth: partChoices('moods', 'mouth')[0] }, colors: { face: 'red"/><x' }, background: 'url(x)' }),
-    ).toEqual({ style: 'moods', seed: 'a', parts: { mouth: partChoices('moods', 'mouth')[0] } })
-    // Scenes are the background for cats, so a background colour is dropped.
-    expect(sanitizeAvatar({ style: 'cats', seed: 'a', background: '#ffffff' })).toEqual({ style: 'cats', seed: 'a' })
+    expect(sanitizeAvatar({ id: 'dragons/fire' })).toBeUndefined()
+    expect(sanitizeAvatar({ id: 'doodles/outraged' })).toBeUndefined()
+    // The DiceBear shape from the first version of this feature.
+    expect(sanitizeAvatar({ style: 'critters', seed: 'x' })).toBeUndefined()
+    expect(sanitizeAvatar({ id: 'blocks/sunny-grin', color: 'red"/><x' })).toEqual({ id: 'blocks/sunny-grin' })
+    // People keep their own colours.
+    expect(sanitizeAvatar({ id: 'profiles/tabby-cat', color: '#ff3d7f' })).toEqual({ id: 'profiles/tabby-cat' })
   })
 
-  it('falls back to a random avatar from the seed', () => {
+  it('falls back to a random character from the seed', () => {
     expect(avatarFor(undefined, 'user_2abc')).toEqual(randomAvatar('user_2abc'))
-    expect(avatarFor({ style: 'bots', seed: 'zz' }, 'user_2abc')).toEqual({ style: 'bots', seed: 'zz' })
+    expect(avatarFor({ id: 'pixels/crown' }, 'user_2abc')).toEqual({ id: 'pixels/crown' })
+  })
+
+  it('every pack has characters', () => {
+    for (const p of AVATAR_PACKS) expect(p.characters.length, p.id).toBeGreaterThan(5)
   })
 })

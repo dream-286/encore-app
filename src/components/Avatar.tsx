@@ -1,4 +1,3 @@
-import '@/lib/avatar/native'
 import { memo, useMemo } from 'react'
 import { View, type StyleProp, type ViewStyle } from 'react-native'
 import { SvgXml } from 'react-native-svg'
@@ -7,7 +6,7 @@ import { forNative } from '@/lib/avatar/native'
 import { useAvatar } from '@/lib/avatar/useAvatar'
 import { color } from '@/theme'
 
-/** An avatar drawn from its config, in a circle. */
+/** A Winkfold avatar drawn from its config, in a circle. Still on phones: the animations are CSS, which react-native-svg doesn't run. */
 export const AvatarImage = memo(function AvatarImage({ config, size, style }: { config: AvatarConfig; size: number; style?: StyleProp<ViewStyle> }) {
   const key = JSON.stringify(config)
   const xml = useMemo(() => forNative(avatarSvg(config)), [key])
