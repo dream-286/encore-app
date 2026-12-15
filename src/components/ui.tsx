@@ -1,6 +1,6 @@
 import * as Haptics from 'expo-haptics'
 import { Fragment, type ReactNode } from 'react'
-import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native'
+import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewProps, type ViewStyle } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { color, font, radius, space } from '@/theme'
 import { Icon, type IconName } from './Icon'
@@ -21,8 +21,11 @@ const text = StyleSheet.create({
   num: { fontFamily: font.display, fontSize: 32, lineHeight: 38, color: color.ink },
 })
 
+const HEADINGS = new Set<Variant>(['h1', 'h2', 'h3'])
+
 export function T({ v = 'body', style, ...props }: TextProps & { v?: Variant; style?: StyleProp<TextStyle> }) {
-  return <Text {...props} style={[text[v], style]} />
+  // Headings are announced as headings, so screen reader users can jump between sections.
+  return <Text accessibilityRole={HEADINGS.has(v) ? 'header' : undefined} {...props} style={[text[v], style]} />
 }
 
 /** Lesson text with **bold** for the words that matter. Nothing else is parsed. */
@@ -84,6 +87,7 @@ export function Button({
   return (
     <Pressable
       accessibilityRole="button"
+      accessibilityLabel={label}
       accessibilityState={{ disabled }}
       disabled={disabled}
       onPressIn={note ? noteHaptic : undefined}
@@ -155,15 +159,19 @@ export function Divider({ style }: { style?: StyleProp<ViewStyle> }) {
   return <View style={[{ height: StyleSheet.hairlineWidth, backgroundColor: color.lineStrong }, style]} />
 }
 
-/** A checkbox row used by plans and practice lists. */
+/** A checkbox row used by plans and practice lists. The row around it carries the label and state. */
 export function CheckBox({ checked }: { checked: boolean }) {
   return (
-    <View style={{ width: 24, height: 24, borderRadius: 6, borderWidth: 1.5, borderColor: checked ? color.amber : color.lineStrong, backgroundColor: checked ? color.amber : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
+    <View importantForAccessibility="no-hide-descendants" accessibilityElementsHidden style={{ width: 24, height: 24, borderRadius: 6, borderWidth: 1.5, borderColor: checked ? color.amber : color.lineStrong, backgroundColor: checked ? color.amber : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
       {checked && <Icon name="check" size={15} color={color.stage} strokeWidth={2.2} />}
     </View>
   )
 }
 
-export function Row({ children, style, gap = 10 }: { children: ReactNode; style?: StyleProp<ViewStyle>; gap?: number }) {
-  return <View style={[{ flexDirection: 'row', alignItems: 'center', gap }, style]}>{children}</View>
+export function Row({ children, style, gap = 10, ...props }: ViewProps & { children: ReactNode; style?: StyleProp<ViewStyle>; gap?: number }) {
+  return (
+    <View {...props} style={[{ flexDirection: 'row', alignItems: 'center', gap }, style]}>
+      {children}
+    </View>
+  )
 }

@@ -4,6 +4,7 @@ import piano from '@/data/chords/piano.json'
 import ukulele from '@/data/chords/ukulele.json'
 import type { ChordSet } from '@/data/types'
 import { chordFingeringMatchesNotes } from './chords'
+import { chordDescription } from './fingering'
 import { midi } from './notes'
 
 const set = ukulele as ChordSet
@@ -48,5 +49,12 @@ describe('piano chord library', () => {
     expect([...chord.fingers].sort()).toEqual(chord.fingers)
     expect(new Set(chord.fingers).size).toBe(chord.fingers.length)
     expect(ms.at(-1)! - ms[0]!).toBeLessThanOrEqual(12)
+  })
+})
+
+describe('chordDescription', () => {
+  it('reads a chord diagram aloud', () => {
+    const c = (ukulele as ChordSet).chords.find((x) => x.name === 'C')!
+    expect(chordDescription(c, ['G', 'C', 'E', 'A'])).toBe('C chord. Ring finger: A string, 3rd fret. Open: G, C, E')
   })
 })

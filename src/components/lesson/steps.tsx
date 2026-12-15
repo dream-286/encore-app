@@ -7,7 +7,8 @@ import { ChordDiagram } from '@/components/music/ChordDiagram'
 import { ChordFingers, ChordMoves, ChordVoices } from '@/components/music/ChordDetails'
 import { FigureView } from '@/components/music/Figure'
 import { NoteStrip } from '@/components/music/NoteStrip'
-import { PlayAlong } from '@/components/music/PlayAlong'
+import { PlayAlong, type ListenResult } from '@/components/music/PlayAlong'
+import { ChordListen } from '@/components/listen/ChordListen'
 import { Button, CheckBox, Rich, Row, T } from '@/components/ui'
 import { chordSets, getChord, type InstrumentId, type LessonStep, type Sound } from '@/data'
 import { playChord, playNotes } from '@/lib/audio'
@@ -104,6 +105,9 @@ export function ShapeStep({ step, instrument }: { step: Step<'shape'>; instrumen
         {keyboard ? 'Check each key sounds evenly' : 'Check each string rings clearly'}
       </T>
       <ChordVoices chord={chord} instrument={instrument} />
+      <View style={{ marginTop: 18 }}>
+        <ChordListen chord={chord} instrument={instrument} />
+      </View>
     </>
   )
 }
@@ -176,6 +180,7 @@ export function Option({ label, state, disabled, onPress, index }: { label: stri
     <Animated.View entering={FadeInDown.delay(80 * index)} style={anim}>
       <Pressable
         accessibilityRole="button"
+        accessibilityLabel={state === 'right' ? `${label}, correct answer` : state === 'wrong' ? `${label}, your answer, not quite` : label}
         accessibilityState={{ selected: state === 'picked', disabled }}
         disabled={disabled}
         onPress={onPress}
@@ -254,7 +259,7 @@ export function EarStep({
   )
 }
 
-export function DrillStep({ step, instrument, onFinish }: { step: Step<'drill'>; instrument: InstrumentId; onFinish: (minutes: number) => void }) {
+export function DrillStep({ step, instrument, onFinish }: { step: Step<'drill'>; instrument: InstrumentId; onFinish: (minutes: number, heard?: ListenResult) => void }) {
   return (
     <>
       <Heading label={step.title} title={step.heading ?? `${step.rounds} rounds of ${step.chords.join(' and ')}`} />

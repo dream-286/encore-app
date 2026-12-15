@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { Icon } from '@/components/Icon'
 import { InstrumentArt } from '@/components/InstrumentArt'
 import { Pip } from '@/components/Pip'
+import { ReminderSetting } from '@/components/settings/ReminderSetting'
 import { StringButtons } from '@/components/music/Figure'
 import { Keyboard } from '@/components/music/Keyboard'
 import { Button, Card, Chip, Row, T, Tag } from '@/components/ui'
@@ -131,6 +132,7 @@ export default function Welcome() {
             What should Pip call you?
           </T>
           <TextInput
+            accessibilityLabel="Your first name"
             value={name}
             onChangeText={setName}
             autoComplete="given-name"
@@ -251,6 +253,9 @@ export default function Welcome() {
             </Pressable>
           ))}
         </Row>
+        <View style={{ marginTop: 18 }}>
+          <ReminderSetting bordered={false} />
+        </View>
         {instrument.tuning && (
           <View style={{ marginTop: 28, paddingTop: 20, borderTopWidth: 1, borderTopColor: color.line }}>
             <T v="h3">Quick tune-up</T>
@@ -292,11 +297,12 @@ export default function Welcome() {
             ENCORE
           </T>
           {editing ? (
-            <Pressable onPress={() => router.back()} hitSlop={12}>
+            <Pressable accessibilityRole="button" onPress={() => router.back()} hitSlop={12}>
               <T v="muted">Cancel</T>
             </Pressable>
           ) : (
             <Pressable
+              accessibilityRole="button"
               hitSlop={12}
               onPress={() => {
                 updateProfile({ name: name.trim(), onboarded: true })

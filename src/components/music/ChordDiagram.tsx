@@ -1,4 +1,6 @@
-import { stringNames, type Chord, type InstrumentId } from '@/data'
+import { View } from 'react-native'
+import { stringLabels, stringNames, type Chord, type InstrumentId } from '@/data'
+import { chordDescription } from '@/lib/music/fingering'
 import { FretDiagram } from './FretDiagram'
 import { Keyboard, chordWindow } from './Keyboard'
 
@@ -14,9 +16,14 @@ export function diagramWidth(size: DiagramSize, keyboard: boolean): number {
 /** A fret diagram for ukulele and guitar, a stretch of piano keys for piano. */
 export function ChordDiagram({ chord, instrument, labels = false, size = 'md' }: { chord: Chord; instrument: InstrumentId; labels?: boolean; size?: DiagramSize }) {
   const width = diagramWidth(size, Boolean(chord.keys))
+  let drawing
   if (chord.keys) {
     const { from, to } = chordWindow(chord.keys)
-    return <Keyboard from={from} to={to} marks={chord.keys.map((key, i) => ({ key, finger: chord.fingers[i] }))} names={labels ? 'marked' : 'none'} dots interactive={false} width={width} />
-  }
-  return <FretDiagram chord={chord} stringNames={stringNames(instrument)} labels={labels} width={width} />
+    drawing = <Keyboard from={from} to={to} marks={chord.keys.map((key, i) => ({ key, finger: chord.fingers[i] }))} names={labels ? 'marked' : 'none'} dots interactive={false} width={width} />
+  } else drawing = <FretDiagram chord={chord} stringNames={stringNames(instrument)} labels={labels} width={width} />
+  return (
+    <View accessible accessibilityRole="image" accessibilityLabel={chordDescription(chord, stringLabels(instrument))}>
+      {drawing}
+    </View>
+  )
 }

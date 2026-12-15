@@ -57,7 +57,7 @@ export function lessonAfter(curriculum: Curriculum, lessonId: string): Curriculu
 }
 
 /** Chords taught by finished lessons, most recent last. */
-export function chordsLearned(progress: InstrumentProgress, lessons: Record<string, Lesson>): string[] {
+export function chordsLearned(progress: InstrumentProgress, lessons: Record<string, Pick<Lesson, 'teaches'>>): string[] {
   const out: string[] = []
   for (const id of progress.completedLessons) for (const c of lessons[id]?.teaches ?? []) if (!out.includes(c)) out.push(c)
   return out

@@ -12,7 +12,7 @@ import { Button, Row, T } from '@/components/ui'
 import { badges, curricula, lessons, type Lesson as LessonData } from '@/data'
 import { stopAllPulses } from '@/lib/audio'
 import { holdCelebrations } from '@/lib/celebrations'
-import { dailyQuests, dayKey, entriesOn, lessonAfter, locateLesson, recordActivity, useActivity, useProgress } from '@/lib/progress'
+import { dailyQuests, dayKey, entriesOn, lessonAfter, locateLesson, recordActivity, recordMiss, useActivity, useProgress } from '@/lib/progress'
 import { color, space } from '@/theme'
 
 interface Feedback {
@@ -48,7 +48,7 @@ export default function LessonScreen() {
 function ProgressBar({ value }: { value: number }) {
   const style = useAnimatedStyle(() => ({ width: withSpring(`${value * 100}%`, { damping: 16, stiffness: 120 }) }))
   return (
-    <View style={{ flex: 1, height: 5, borderRadius: 3, backgroundColor: color.line, overflow: 'hidden' }}>
+    <View accessible accessibilityRole="progressbar" accessibilityLabel="Lesson progress" accessibilityValue={{ min: 0, max: 100, now: Math.round(value * 100) }} style={{ flex: 1, height: 5, borderRadius: 3, backgroundColor: color.line, overflow: 'hidden' }}>
       <Animated.View style={[{ height: 5, borderRadius: 3, backgroundColor: color.spot }, style]} />
     </View>
   )
@@ -103,6 +103,8 @@ function Player({ lesson }: { lesson: LessonData }) {
       setFeedback({ ok, title: ok ? 'Nice ear' : 'Close', detail: `That was ${step.options[mystery]!.label.replace(/^./, (c) => c.toLowerCase())}.` })
     }
     if (ok) score.current.right++
+    // Missed questions come back in Today's review.
+    else recordMiss({ kind: 'question', instrument, lessonId: lesson.id, step: index })
     void Haptics.notificationAsync(ok ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Warning).catch(() => {})
   }
 
@@ -161,7 +163,7 @@ function Player({ lesson }: { lesson: LessonData }) {
       )
       break
     case 'drill':
-      body = <DrillStep step={step} instrument={instrument} onFinish={(minutes) => recordActivity({ instrument, kind: 'drill', title: `${step.chords.join(' – ')} at ${step.bpm} BPM`, ref: lesson.id, minutes })} />
+      body = <DrillStep step={step} instrument={instrument} onFinish={(minutes, heard) => recordActivity({ instrument, kind: 'drill', title: `${step.chords.join(' – ')} at ${step.bpm} BPM`, ref: lesson.id, minutes, ...(heard ? { score: { right: heard.heard, total: heard.total } } : {}) })} />
       break
     case 'practice':
       body = <PracticeStep step={step} instrument={instrument} />
