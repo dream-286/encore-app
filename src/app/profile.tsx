@@ -2,6 +2,7 @@ import { router, type Href } from 'expo-router'
 import { useState } from 'react'
 import { Pressable, Switch, View } from 'react-native'
 import Animated, { ZoomIn } from 'react-native-reanimated'
+import { MyAvatar } from '@/components/Avatar'
 import { BackHeader } from '@/components/Header'
 import { Icon, type IconName } from '@/components/Icon'
 import { InstrumentArt } from '@/components/InstrumentArt'
@@ -64,13 +65,28 @@ export default function Profile() {
   return (
     <Screen>
       <BackHeader />
-      <Row gap={14}>
-        <InstrumentArt id={instrument.id} size={52} />
+      <Row gap={16}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Change your avatar"
+          onPress={() => router.push('/avatar')}
+          style={({ pressed }) => ({ transform: [{ scale: pressed ? 0.95 : 1 }] })}
+        >
+          <View style={{ width: 84, height: 84, borderRadius: 42, borderWidth: 2, borderColor: color.spot, alignItems: 'center', justifyContent: 'center', shadowColor: color.spot, shadowOpacity: 0.6, shadowRadius: 16, shadowOffset: { width: 0, height: 0 }, elevation: 8, backgroundColor: color.stage }}>
+            <MyAvatar size={76} />
+          </View>
+          <View style={{ position: 'absolute', right: -2, bottom: -2, width: 30, height: 30, borderRadius: 15, borderWidth: 2, borderColor: color.stage, backgroundColor: color.amber, alignItems: 'center', justifyContent: 'center' }}>
+            <Icon name="edit" size={15} color={color.stage} />
+          </View>
+        </Pressable>
         <View style={{ flex: 1 }}>
           <T v="h1">{profile.name || 'You'}</T>
-          <T v="small">
-            {instrument.name} · Level {levelIndex + 1}
-          </T>
+          <Row gap={6}>
+            <InstrumentArt id={instrument.id} size={18} />
+            <T v="small">
+              {instrument.name} · Level {levelIndex + 1}
+            </T>
+          </Row>
         </View>
       </Row>
 
@@ -167,6 +183,12 @@ export default function Profile() {
         Settings
       </T>
       <View style={{ marginTop: 8 }}>
+        <Pressable onPress={() => router.push('/avatar')} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 58, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
+          <T style={{ flex: 1 }}>Avatar</T>
+          <MyAvatar size={34} />
+          <T v="muted">Change</T>
+          <Icon name="chevron" size={16} color={color.ink2} />
+        </Pressable>
         {settings.map(([label, value, to]) => (
           <Pressable key={label} accessibilityRole="button" accessibilityLabel={`${label}: ${value}. Change`} onPress={() => router.push(to)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', minHeight: 54, borderTopWidth: 1, borderTopColor: color.line, opacity: pressed ? 0.7 : 1 })}>
             <T style={{ flex: 1 }}>{label}</T>

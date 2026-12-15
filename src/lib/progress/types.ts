@@ -1,4 +1,5 @@
 import type { InstrumentId } from '@/data/types'
+import type { AvatarConfig } from '@/lib/avatar/avatar'
 
 /** A calendar day in the learner's local time, as YYYY-MM-DD. */
 export type DayKey = string
@@ -14,6 +15,8 @@ export interface Profile {
   dailyMinutes: DailyMinutes
   onboarded: boolean
   createdAt: DayKey
+  /** The avatar the learner picked. Missing means their random one (see useAvatar). */
+  avatar?: AvatarConfig
   /** When the profile was last edited (ISO time), so sync can keep the newer copy. */
   updatedAt?: string
 }

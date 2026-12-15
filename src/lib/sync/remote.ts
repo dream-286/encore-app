@@ -1,4 +1,5 @@
 import type { InstrumentId } from '@/data/types'
+import { sanitizeAvatar } from '@/lib/avatar/avatar'
 import { emptyInstrumentProgress } from '@/lib/progress/defaults'
 import { canonical } from '@/lib/progress/merge'
 import type { DailyMinutes, InstrumentProgress, ProgressState, StartingLevel } from '@/lib/progress/types'
@@ -29,6 +30,7 @@ export function rowsToProgress(
     const p = get(row.instrument)
     if (!p.badges.includes(row.badge_id)) p.badges.push(row.badge_id)
   }
+  const avatar = sanitizeAvatar(profile.avatar)
   return {
     version: 1,
     profile: {
@@ -39,6 +41,7 @@ export function rowsToProgress(
       dailyMinutes: profile.daily_minutes as DailyMinutes,
       onboarded: profile.onboarded,
       createdAt: profile.started_on,
+      ...(avatar ? { avatar } : {}),
       updatedAt: profile.updated_at,
     },
     byInstrument,
@@ -55,6 +58,7 @@ export function profileToRow(state: ProgressState) {
     goals: p.goals.slice(0, 10),
     daily_minutes: p.dailyMinutes,
     onboarded: p.onboarded,
+    avatar: sanitizeAvatar(p.avatar) ?? null,
   }
 }
 

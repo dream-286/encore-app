@@ -11,6 +11,7 @@ const profile: ProfileRow = {
   daily_minutes: 10,
   onboarded: true,
   started_on: '2026-11-01',
+  avatar: { id: 'blocks/sunny-grin', color: '#4cc9f0' },
   created_at: '2026-11-01T00:00:00Z',
   updated_at: '2026-11-20T00:00:00Z',
 }
@@ -45,6 +46,12 @@ describe('rowsToProgress', () => {
       goals: ['songs'],
       daily_minutes: 10,
       onboarded: true,
+      avatar: { id: 'blocks/sunny-grin', color: '#4cc9f0' },
     })
+  })
+
+  it('leaves out an avatar it cannot draw', () => {
+    expect(rowsToProgress({ ...profile, avatar: { id: 'dragons/fire' } }, [], [], []).profile.avatar).toBeUndefined()
+    expect(profileToRow(rowsToProgress({ ...profile, avatar: null }, [], [], [])).avatar).toBeNull()
   })
 })

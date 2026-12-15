@@ -1,23 +1,21 @@
 import { router } from 'expo-router'
 import type { ReactNode } from 'react'
-import { Pressable, Text, View } from 'react-native'
-import { useProgress } from '@/lib/progress'
-import { color, font } from '@/theme'
+import { Pressable, View } from 'react-native'
+import { color } from '@/theme'
+import { MyAvatar } from './Avatar'
 import { Icon } from './Icon'
 import { T } from './ui'
 
 /** Avatar in the top corner: opens the profile, like the web app's phone top bar. */
 export function Avatar() {
-  const { profile } = useProgress()
-  const initial = profile.name.trim().charAt(0).toUpperCase()
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel="Your profile"
       onPress={() => router.push('/profile')}
-      style={({ pressed }) => ({ width: 40, height: 40, borderRadius: 20, borderWidth: 1.5, borderColor: color.spot, alignItems: 'center', justifyContent: 'center', backgroundColor: color.spotTint, opacity: pressed ? 0.7 : 1 })}
+      style={({ pressed }) => ({ width: 42, height: 42, borderRadius: 21, borderWidth: 1.5, borderColor: color.spot, alignItems: 'center', justifyContent: 'center', opacity: pressed ? 0.7 : 1, transform: [{ scale: pressed ? 0.94 : 1 }] })}
     >
-      {initial ? <Text style={{ fontFamily: font.display, fontSize: 18, color: color.ink }}>{initial}</Text> : <Icon name="user" size={20} />}
+      <MyAvatar size={37} />
     </Pressable>
   )
 }
