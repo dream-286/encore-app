@@ -1,0 +1,27 @@
+{
+  "about": "Files the web app (dream-286/Encore) and the phone app (dream-286/encore-app) keep identical. scripts/check-shared.mjs compares them, and the web app's CI runs it against the phone app's branch of the same name (or main). Edit a shared file in one repo, copy it to the other.",
+  "shared": [
+    "src/data/**/*.json",
+    "src/data/types.ts",
+    "src/lib/audio/pitch.ts",
+    "src/lib/audio/pitch.test.ts",
+    "src/lib/audio/listen.ts",
+    "src/lib/audio/listen.test.ts",
+    "src/lib/celebrations.ts",
+    "src/lib/music/**",
+    "src/lib/progress/**",
+    "src/lib/sync/SyncedProgressStore.ts",
+    "src/lib/sync/SyncedProgressStore.test.ts",
+    "supabase/migrations/**",
+    "supabase/tests/run.sh",
+    "supabase/tests/supabase_stub.sql"
+  ],
+  "notShared": [
+    "src/data/lessons.index.json",
+    "src/lib/progress/ProgressProvider.tsx"
+  ],
+  "pending": {
+    "src/lib/progress/types.ts": "avatar field: phone app PR 8",
+    "supabase/migrations/20261214000000_profile_avatar.sql": "phone app PR 8"
+  }
+}

@@ -11,7 +11,8 @@
     "gen:sounds": "node scripts/gen-sounds.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "doctor": "npx expo-doctor@latest"
+    "doctor": "npx expo-doctor@latest",
+    "check:shared": "node scripts/check-shared.mjs"
   },
   "dependencies": {
     "@clerk/expo": "^4.18.0",

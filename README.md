@@ -80,6 +80,7 @@ npm test              # unit tests: streaks, badges, sync merging, chord fingeri
 npm run typecheck     # TypeScript
 npm run gen:lessons   # after adding a lesson file
 npm run gen:sounds    # rebuild the instrument samples in assets/sounds
+npm run check:shared -- ../Encore   # shared code still matches the web app
 ```
 
 ## How it relates to the web app
@@ -95,7 +96,7 @@ Rewritten for phones:
 - `src/components`: every diagram is redrawn with `react-native-svg`. Styling uses the Stage lights tokens in `src/theme.ts` (same colours, Anton and Space Grotesk).
 - `src/app`: one file per screen. Tabs are Today, Path, Chords, Songs and Studio. Profile, Journal and Account open from the avatar.
 
-When you add a lesson or chord on the web, copy the JSON into `src/data` here and run `npm run gen:lessons`.
+When you add a lesson or chord on the web, copy the JSON into `src/data` here and run `npm run gen:lessons`. The files that must stay identical are listed in `shared-code.json`; the web app's CI fails when they drift.
 
 Not ported yet: the Theory room (note map, intervals, keys) and the custom chord progression builder in the Studio. The Studio has preset progressions instead.
 
