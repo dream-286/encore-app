@@ -1,9 +1,10 @@
 /**
- * Learner avatars: Encore's own small cast of round animal friends, drawn as
- * plain SVG right here (no library, no images to download).
+ * Learner avatars: a small set of simple music icons (a ukulele, a drum,
+ * headphones...), drawn as plain SVG right here (no library, no images to
+ * download).
  *
- * Every learner gets a random character from a seed until they pick their
- * own. The choice is tiny (a character id and an optional background colour),
+ * Every learner gets a random icon from a seed until they pick their
+ * own. The choice is tiny (an icon id and an optional background colour),
  * is saved with the profile and synced, and the avatar is drawn from it on
  * the device.
  *
@@ -14,9 +15,9 @@
  */
 
 export interface AvatarConfig {
-  /** One of Encore's characters, like 'fox'. */
+  /** One of Encore's music icons, like 'ukulele'. */
   id: string
-  /** The background colour, as #rrggbb. Missing means the character's own. */
+  /** The background colour, as #rrggbb. Missing means the icon's own. */
   color?: string
 }
 
@@ -24,173 +25,154 @@ export interface AvatarConfig {
 export const AVATAR_COLORS = ['#ff3d7f', '#ffb13d', '#ffd166', '#7be0a0', '#4cc9f0', '#3a86ff', '#b79cff', '#8b5cf6', '#f4ddb0', '#2b2440']
 
 const INK = '#2b2440'
-const CREAM = '#fdf3dc'
-const BLUSH = '#ff8fab'
-const BEAK = '#ffb13d'
+const CREAM = '#fff7e6'
 
-interface Face {
-  /** Eye centres: x offset from the middle, and height. */
-  eyeDx?: number
-  eyeY?: number
-  /** Where the little smile sits; null for no mouth (a beak instead). */
-  mouthY?: number | null
-  cheekY?: number
-  /** White eyes with dark pupils, for dark eye patches. */
-  lightEyes?: boolean
-}
+/**
+ * Draws an icon in two colours: `m` for the main shapes and `d` for the
+ * details. On light backgrounds the two swap, so it always stands out.
+ */
+type Draw = (m: string, d: string) => string
 
 interface Character {
   id: string
   name: string
-  /** The character's own background colour. */
+  /** The icon's own background colour. */
   bg: string
-  /** Main fur, feather or skin colour, used for the head and shoulders. */
-  body: string
-  /** Shapes drawn behind the head (ears, tufts, wool). */
-  back?: string
-  /** Shapes drawn on the face, before the eyes. */
-  front?: string
-  face?: Face
-  /** Draws its own eyes (the frog's sit on top of its head). */
-  ownEyes?: boolean
-  /** Shapes drawn last, on top of everything. */
-  top?: string
+  draw: Draw
 }
 
-const mirror = (shape: (x: number, flip: number) => string) => shape(0, 1) + shape(100, -1)
-const tri = (pts: string, fill: string) => `<path d="M${pts}Z" fill="${fill}"/>`
+const rect = (x: number, y: number, w: number, h: number, fill: string, r = 0) => `<rect x="${x}" y="${y}" width="${w}" height="${h}"${r ? ` rx="${r}"` : ''} fill="${fill}"/>`
+const circ = (cx: number, cy: number, r: number, fill: string) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"/>`
 const ell = (cx: number, cy: number, rx: number, ry: number, fill: string, rot = 0) =>
   `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${fill}"${rot ? ` transform="rotate(${rot} ${cx} ${cy})"` : ''}/>`
-const circ = (cx: number, cy: number, r: number, fill: string) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"/>`
-const eye = (x: number, y: number, r = 3.6) => circ(x, y, r, INK) + circ(x + r * 0.35, y - r * 0.35, r * 0.33, '#ffffff')
-const lightEye = (x: number, y: number) => circ(x, y, 3.4, '#ffffff') + circ(x + 0.6, y - 0.2, 1.9, INK)
-/** Mirror a point list across the middle: 'x y x y' -> the same on the other side. */
-const flipPts = (pts: string) =>
-  pts
-    .trim()
-    .split(/\s+/)
-    .map((n, i) => (i % 2 === 0 ? String(100 - Number(n)) : n))
-    .join(' ')
-const pair = (pts: string, fill: string) => tri(pts, fill) + tri(flipPts(pts), fill)
+const path = (d: string, fill: string) => `<path d="${d}" fill="${fill}"/>`
+const line = (d: string, stroke: string, w: number) => `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`
+const turn = (deg: number, body: string, scale = 1) => `<g transform="rotate(${deg} 50 50) translate(50 50) scale(${scale}) translate(-50 -50)">${body}</g>`
 
 /**
- * The cast. Each one is a round head on little shoulders, with one or two
- * shapes that make it who it is. Keep the list short and friendly.
+ * The set: twelve simple, flat music icons. Keep the list short, and keep
+ * each one to a few bold shapes so it reads at 32px.
  */
 export const AVATAR_CHARACTERS: Character[] = [
   {
-    id: 'cat',
-    name: 'Cat',
-    bg: '#4cc9f0',
-    body: '#f6a04d',
-    back: pair('26 48 28 20 48 36', '#f6a04d') + pair('30 42 31 27 42 37', '#ffc9a8'),
-    front: tri('47.5 64 52.5 64 50 67', BLUSH),
-    face: { mouthY: 68 },
-  },
-  {
-    id: 'pup',
-    name: 'Pup',
-    bg: '#ffd166',
-    body: '#d39a68',
-    back: mirror((o, f) => ell(o + f * 25, 58, 9, 17, '#8a5a3a', f * 18)),
-    front: ell(50, 72, 12, 9, '#f6e2c8') + ell(50, 67.5, 4, 2.8, INK),
-    face: { mouthY: 72, cheekY: 66 },
-  },
-  {
-    id: 'bunny',
-    name: 'Bunny',
-    bg: '#8b5cf6',
-    body: '#f6f0fb',
-    back: mirror((o, f) => ell(o + f * 39, 26, 7.5, 19, '#f6f0fb', f * -8) + ell(o + f * 39, 28, 3.6, 13, '#ffb3c7', f * -8)),
-    front: tri('48 65 52 65 50 67.5', BLUSH),
-    face: { mouthY: 68 },
-  },
-  {
-    id: 'bear',
-    name: 'Bear',
-    bg: '#7be0a0',
-    body: '#9c6b4e',
-    back: mirror((o, f) => circ(o + f * 28, 38, 10, '#9c6b4e') + circ(o + f * 28, 38, 5, '#e8c3a0')),
-    front: ell(50, 72, 12, 9, '#e8c3a0') + ell(50, 67.5, 4, 2.8, INK),
-    face: { mouthY: 72, cheekY: 66 },
-  },
-  {
-    id: 'frog',
-    name: 'Frog',
-    bg: '#b79cff',
-    body: '#6fcf7f',
-    back: mirror((o, f) => circ(o + f * 36, 42, 12, '#6fcf7f')),
-    ownEyes: true,
-    top: mirror((o, f) => circ(o + f * 36, 42, 7, '#ffffff') + eye(o + f * 36, 43, 4)) + `<path d="M38 70q12 9 24 0" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`,
-    face: { mouthY: null, cheekY: 68 },
-  },
-  {
-    id: 'bird',
-    name: 'Songbird',
-    bg: '#f4ddb0',
-    body: '#5aa9f0',
-    back: `<path d="M48 36q-5-9 1-15M52 36q4-9 11-11" fill="none" stroke="#5aa9f0" stroke-width="3.2" stroke-linecap="round"/>`,
-    front: ell(50, 84, 19, 13, CREAM) + tri('45 65 55 65 50 72', BEAK),
-    face: { mouthY: null },
-  },
-  {
-    id: 'owl',
-    name: 'Owl',
-    bg: '#ffb13d',
-    body: '#7e6bd6',
-    back: pair('27 46 24 25 43 37', '#7e6bd6'),
-    front: mirror((o, f) => circ(o + f * 39, 59, 9.5, CREAM)) + tri('47 66 53 66 50 71', BEAK),
-    face: { mouthY: null, eyeDx: 11, eyeY: 59, cheekY: 71 },
-  },
-  {
-    id: 'fox',
-    name: 'Fox',
-    bg: '#3a86ff',
-    body: '#ff7a3d',
-    back: pair('25 50 27 19 47 35', '#ff7a3d') + pair('29 43 30 27 41 36', INK),
-    front: `<path d="M24 64Q38 64 50 74Q62 64 76 64Q72 90 50 90Q28 90 24 64Z" fill="${CREAM}"/>` + ell(50, 72, 3.2, 2.4, INK),
-    face: { mouthY: 76, cheekY: 69 },
-  },
-  {
-    id: 'panda',
-    name: 'Panda',
+    id: 'notes',
+    name: 'Notes',
     bg: '#ff3d7f',
-    body: '#f7f5ef',
-    back: mirror((o, f) => circ(o + f * 28, 38, 9, INK)),
-    front: mirror((o, f) => ell(o + f * 39, 61, 7, 8.5, INK, f * -25)) + ell(50, 67, 3.5, 2.5, INK),
-    face: { mouthY: 70, cheekY: 70, lightEyes: true },
+    draw: (m) => ell(37, 70, 10, 7.5, m, -20) + ell(67, 63, 10, 7.5, m, -20) + rect(42, 32, 5.5, 38, m) + rect(72, 25, 5.5, 38, m) + path('M42 30L77.5 22.5V32L42 39.5Z', m),
   },
   {
-    id: 'penguin',
-    name: 'Penguin',
+    id: 'ukulele',
+    name: 'Ukulele',
     bg: '#4cc9f0',
-    body: '#2f3c6b',
-    front:
-      ell(50, 68, 21, 18, CREAM) +
-      tri('45 66 55 66 50 72', BEAK) +
-      `<path d="M41 92L50 96L59 92L59 100L50 96L41 100Z" fill="#ff3d7f"/>` +
-      circ(50, 96, 2.2, '#ff3d7f'),
-    face: { mouthY: null, eyeY: 60, cheekY: 68 },
+    draw: (m, d) =>
+      turn(
+        40,
+        rect(46, 14, 8, 36, m) +
+          rect(43.5, 8, 13, 11, d, 3) +
+          circ(50, 69, 16, m) +
+          circ(50, 51, 12, m) +
+          circ(50, 56, 5, d) +
+          rect(43, 72, 14, 4, d, 1.5) +
+          line('M48 18V74M52 18V74', d, 0.9),
+        1.05,
+      ),
   },
   {
-    id: 'mouse',
-    name: 'Mouse',
+    id: 'piano',
+    name: 'Piano keys',
+    bg: '#8b5cf6',
+    draw: (m, d) =>
+      rect(20, 30, 60, 40, m, 6) +
+      line('M35 31V69M50 31V69M65 31V69', d, 1.6) +
+      rect(31, 30, 8, 23, d, 1.5) +
+      rect(46, 30, 8, 23, d, 1.5) +
+      rect(61, 30, 8, 23, d, 1.5),
+  },
+  {
+    id: 'drum',
+    name: 'Drum',
+    bg: '#ffb13d',
+    draw: (m, d) =>
+      line('M28 18L52 40M72 18L48 40', m, 4) +
+      circ(28, 18, 3.5, m) +
+      circ(72, 18, 3.5, m) +
+      rect(24, 46, 52, 26, m) +
+      ell(50, 72, 26, 8, m) +
+      line('M24 50L32 68L41 50L50 68L59 50L68 68L76 50', d, 2) +
+      ell(50, 46, 26, 8, m) +
+      ell(50, 46, 22, 5.5, d),
+  },
+  {
+    id: 'headphones',
+    name: 'Headphones',
+    bg: '#7be0a0',
+    draw: (m, d) => line('M27 60A23 23 0 0 1 73 60', m, 7) + rect(19, 52, 15, 26, m, 6) + rect(66, 52, 15, 26, m, 6) + rect(29, 57, 5, 16, d, 2) + rect(66, 57, 5, 16, d, 2),
+  },
+  {
+    id: 'mic',
+    name: 'Microphone',
+    bg: '#3a86ff',
+    draw: (m, d) =>
+      path('M42 52H58L54 82H46Z', m) +
+      circ(50, 36, 16, m) +
+      line('M37 31H63M35.5 37H64.5M37 43H63', d, 1.6) +
+      rect(41, 51, 18, 5, d, 2),
+  },
+  {
+    id: 'trumpet',
+    name: 'Trumpet',
     bg: '#b79cff',
-    body: '#c9bcb2',
-    back: mirror((o, f) => circ(o + f * 25, 40, 14, '#c9bcb2') + circ(o + f * 25, 40, 8.5, '#ffb3c7')),
-    front: circ(50, 66, 2.6, BLUSH),
-    face: { mouthY: 69 },
+    draw: (m, d) =>
+      `<g transform="translate(3 0)">` +
+      line('M30 52V60H62V52', m, 4.5) +
+      rect(18, 44, 48, 8, m, 2) +
+      path('M62 42L84 30V66L62 54Z', m) +
+      rect(13, 42, 7, 12, m, 2) +
+      rect(33, 32, 5, 12, m) +
+      rect(41, 32, 5, 12, m) +
+      rect(49, 32, 5, 12, m) +
+      rect(31.5, 29, 8, 4, d, 1.5) +
+      rect(39.5, 29, 8, 4, d, 1.5) +
+      rect(47.5, 29, 8, 4, d, 1.5) +
+      `</g>`,
   },
   {
-    id: 'sheep',
-    name: 'Sheep',
-    bg: '#2b2440',
-    body: '#ffffff',
-    back: [0, 40, 80, 120, 160, 200, 240, 280, 320]
-      .map((a) => circ(50 + 27 * Math.sin((a * Math.PI) / 180), 60 - 27 * Math.cos((a * Math.PI) / 180), 11, '#ffffff'))
-      .join(''),
-    front: circ(50, 64, 19, '#f9c4d2'),
-    face: { eyeDx: 7, eyeY: 62, mouthY: 68, cheekY: 69 },
+    id: 'record',
+    name: 'Record',
+    bg: '#ffd166',
+    draw: (m, d) => circ(50, 50, 29, m) + `<circle cx="50" cy="50" r="21" fill="none" stroke="${d}" stroke-width="1.2" opacity="0.5"/>` + `<circle cx="50" cy="50" r="15" fill="none" stroke="${d}" stroke-width="1.2" opacity="0.5"/>` + circ(50, 50, 9, '#ff3d7f') + circ(50, 50, 2.2, m),
+  },
+  {
+    id: 'metronome',
+    name: 'Metronome',
+    bg: '#4cc9f0',
+    draw: (m, d) => path('M41 20H59L72 80H28Z', m) + rect(37, 58, 26, 16, d, 3) + line('M50 66L60 27', d, 3) + rect(53, 37, 9, 6, d, 1.5) + circ(50, 66, 2.6, m) + rect(24, 78, 52, 6, m, 3),
+  },
+  {
+    id: 'maracas',
+    name: 'Maracas',
+    bg: '#ff3d7f',
+    draw: (m, d) =>
+      line('M44 48L60 80', m, 5) +
+      ell(38, 36, 12, 16, m, -25) +
+      line('M57 52L42 82', m, 5) +
+      ell(63, 39, 12, 16, m, 25) +
+      circ(34, 32, 2, d) +
+      circ(41, 39, 2, d) +
+      circ(60, 35, 2, d) +
+      circ(66, 42, 2, d),
+  },
+  {
+    id: 'pick',
+    name: 'Guitar pick',
+    bg: '#8b5cf6',
+    draw: (m, d) => path('M50 82C30 64 22 46 25 35C28 24 72 24 75 35C78 46 70 64 50 82Z', m) + ell(46, 54, 5.5, 4.2, d, -20) + rect(49.5, 34, 3.5, 20, d) + line('M51 35q7 3 7 10', d, 3.2),
+  },
+  {
+    id: 'cassette',
+    name: 'Cassette',
+    bg: '#7be0a0',
+    draw: (m, d) => rect(18, 30, 64, 42, m, 5) + rect(30, 38, 40, 16, d, 4) + circ(40, 46, 4.5, m) + circ(60, 46, 4.5, m) + path('M32 72L36 62H64L68 72Z', d),
   },
 ]
 
@@ -248,29 +230,16 @@ export function avatarBackground(config: AvatarConfig): string {
   return safe.color ?? characterOf(safe.id).bg
 }
 
+/** Whether a background is light enough to want a dark icon. */
+function isLight(hex: string): boolean {
+  const n = parseInt(hex.slice(1), 16)
+  const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255]
+  return 0.299 * r + 0.587 * g + 0.114 * b > 186
+}
+
 function draw(c: Character, bg: string): string {
-  const f = c.face ?? {}
-  const dx = f.eyeDx ?? 10
-  const ey = f.eyeY ?? 60
-  const cy = f.cheekY ?? 67
-  const mouthY = f.mouthY === undefined ? 67 : f.mouthY
-  const eyes = c.ownEyes ? '' : f.lightEyes ? lightEye(50 - dx, ey) + lightEye(50 + dx, ey) : eye(50 - dx, ey) + eye(50 + dx, ey)
-  const cheeks = ell(50 - dx - 6, cy, 4.5, 2.8, BLUSH) + ell(50 + dx + 6, cy, 4.5, 2.8, BLUSH)
-  const mouth =
-    mouthY === null ? '' : `<path d="M45 ${mouthY}q2.5 3 5 0q2.5 3 5 0" fill="none" stroke="${INK}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`
-  return (
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">` +
-    `<rect width="100" height="100" fill="${bg}"/>` +
-    (c.back ?? '') +
-    ell(50, 108, 32, 20, c.body) +
-    circ(50, 62, 28, c.body) +
-    (c.front ?? '') +
-    `<g opacity="0.55">${cheeks}</g>` +
-    eyes +
-    mouth +
-    (c.top ?? '') +
-    `</svg>`
-  )
+  const [m, d] = isLight(bg) ? [INK, CREAM] : [CREAM, INK]
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><rect width="100" height="100" fill="${bg}"/>${c.draw(m, d)}</svg>`
 }
 
 const svgCache = new Map<string, string>()

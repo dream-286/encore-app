@@ -1,5 +1,5 @@
 /**
- * Pick or edit your avatar: choose one of Encore's characters, roll a random
+ * Pick or edit your avatar: choose one of Encore's music icons, roll a random
  * one, and give it a background colour. Opens as a sheet from the profile.
  */
 import * as Haptics from 'expo-haptics'

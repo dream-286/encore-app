@@ -18,8 +18,8 @@ describe('avatars', () => {
   })
 
   it('uses the picked background colour, or the character’s own', () => {
-    expect(avatarSvg({ id: 'fox', color: '#7be0a0' })).toContain('fill="#7be0a0"')
-    expect(avatarBackground({ id: 'fox' })).toBe(AVATAR_CHARACTERS.find((c) => c.id === 'fox')!.bg)
+    expect(avatarSvg({ id: 'ukulele', color: '#7be0a0' })).toContain('fill="#7be0a0"')
+    expect(avatarBackground({ id: 'ukulele' })).toBe(AVATAR_CHARACTERS.find((c) => c.id === 'ukulele')!.bg)
     for (const c of AVATAR_CHARACTERS) expect(AVATAR_COLORS, c.id).toContain(c.bg)
   })
 
@@ -32,17 +32,17 @@ describe('avatars', () => {
 
   it('throws away anything it cannot draw safely', () => {
     expect(sanitizeAvatar(null)).toBeUndefined()
-    expect(sanitizeAvatar({ id: 'dragon' })).toBeUndefined()
+    expect(sanitizeAvatar({ id: 'fox' })).toBeUndefined()
     // Older choices: Winkfold and DiceBear.
     expect(sanitizeAvatar({ id: 'blocks/sunny-grin', color: '#4cc9f0' })).toBeUndefined()
     expect(sanitizeAvatar({ style: 'critters', seed: 'x' })).toBeUndefined()
-    expect(sanitizeAvatar({ id: 'cat', color: 'red"/><x' })).toEqual({ id: 'cat' })
-    expect(sanitizeAvatar({ id: 'cat', color: '#FF3D7F' })).toEqual({ id: 'cat', color: '#ff3d7f' })
+    expect(sanitizeAvatar({ id: 'drum', color: 'red"/><x' })).toEqual({ id: 'drum' })
+    expect(sanitizeAvatar({ id: 'drum', color: '#FF3D7F' })).toEqual({ id: 'drum', color: '#ff3d7f' })
   })
 
   it('falls back to a random character from the seed', () => {
     expect(avatarFor(undefined, 'user_2abc')).toEqual(randomAvatar('user_2abc'))
     expect(avatarFor({ id: 'blocks/sunny-grin' }, 'user_2abc')).toEqual(randomAvatar('user_2abc'))
-    expect(avatarFor({ id: 'owl' }, 'user_2abc')).toEqual({ id: 'owl' })
+    expect(avatarFor({ id: 'mic' }, 'user_2abc')).toEqual({ id: 'mic' })
   })
 })
