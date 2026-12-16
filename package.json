@@ -19,7 +19,6 @@
     "@expo-google-fonts/anton": "^0.4.2",
     "@expo-google-fonts/space-grotesk": "^0.4.1",
     "@supabase/supabase-js": "^2.120.0",
-    "@winkfold/avatars": "^2.3.0",
     "expo": "~58.1.1",
     "expo-audio": "~58.0.12",
     "expo-auth-session": "~58.0.20",
