@@ -1,6 +1,6 @@
 /**
- * Pick or edit your avatar: choose one of Encore's music icons, roll a random
- * one, and give it a background colour. Opens as a sheet from the profile.
+ * Pick or edit your avatar: choose one of Encore's faces, roll a random one,
+ * and give it a colour. Opens as a sheet from the profile.
  */
 import * as Haptics from 'expo-haptics'
 import { router } from 'expo-router'
@@ -8,10 +8,11 @@ import { memo, useState } from 'react'
 import { Pressable, ScrollView, View, useWindowDimensions } from 'react-native'
 import Animated, { ZoomIn } from 'react-native-reanimated'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
+import { SvgXml } from 'react-native-svg'
 import { AvatarImage } from '@/components/Avatar'
 import { Icon } from '@/components/Icon'
 import { Button, T } from '@/components/ui'
-import { AVATAR_CHARACTERS, AVATAR_COLORS, AVATAR_IDS, avatarBackground, randomAvatar, type AvatarConfig } from '@/lib/avatar/avatar'
+import { AVATAR_CHARACTERS, AVATAR_COLORS, AVATAR_IDS, avatarColor, randomAvatar, swatchSvg, type AvatarConfig } from '@/lib/avatar/avatar'
 import { useAvatar } from '@/lib/avatar/useAvatar'
 import { useProgress } from '@/lib/progress'
 import { color, space } from '@/theme'
@@ -24,7 +25,7 @@ export default function AvatarEditor() {
   const { updateProfile } = useProgress()
   const current = useAvatar()
   const [draft, setDraft] = useState<AvatarConfig>(current)
-  const background = avatarBackground(draft)
+  const picked = avatarColor(draft)
 
   const inner = Math.min(width, 560) - space.gutter * 2
   const thumb = Math.floor((inner - 3 * 10) / 4)
@@ -78,7 +79,7 @@ export default function AvatarEditor() {
         </T>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 10, marginHorizontal: -space.gutter }} contentContainerStyle={{ gap: 8, paddingHorizontal: space.gutter, alignItems: 'center' }}>
             {AVATAR_COLORS.map((v) => {
-              const on = background === v
+              const on = picked === v
               return (
                 <Pressable
                   key={v}
@@ -88,7 +89,9 @@ export default function AvatarEditor() {
                   onPress={() => setColor(v)}
                   style={({ pressed }) => ({ width: 44, height: 44, borderRadius: 22, padding: 3, borderWidth: 2, borderColor: on ? color.spot : 'transparent', transform: [{ scale: pressed ? 0.9 : 1 }] })}
                 >
-                  <View style={{ flex: 1, borderRadius: 20, backgroundColor: v, borderWidth: on ? 2 : 1, borderColor: on ? color.ink : 'rgba(255,255,255,0.15)' }} />
+                  <View style={{ flex: 1, borderRadius: 20, overflow: 'hidden', borderWidth: on ? 2 : 1, borderColor: on ? color.ink : 'rgba(255,255,255,0.15)' }}>
+                    <SvgXml xml={swatchSvg(v)} width="100%" height="100%" />
+                  </View>
                 </Pressable>
               )
             })}

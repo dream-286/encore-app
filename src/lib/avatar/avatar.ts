@@ -1,185 +1,190 @@
 /**
- * Learner avatars: a small set of simple music icons (a ukulele, a drum,
- * headphones...), drawn as plain SVG right here (no library, no images to
- * download).
+ * Learner avatars: a small set of friendly faces drawn in a loose line style
+ * on a soft gradient, each with a music touch (headphones, a note, a mic...).
+ * Drawn as plain SVG right here (no library, no images to download).
  *
- * Every learner gets a random icon from a seed until they pick their
- * own. The choice is tiny (an icon id and an optional background colour),
- * is saved with the profile and synced, and the avatar is drawn from it on
- * the device.
+ * Every learner gets a random face from a seed until they pick their own.
+ * The choice is tiny (a face id and an optional colour), is saved with the
+ * profile and synced, and the avatar is drawn from it on the device.
  *
- * The SVG uses only basic shapes (no filters, gradients, ids or styles), so
- * the browser and react-native-svg draw it the same way.
+ * The SVG uses only shapes, strokes and gradients (no filters or styles), so
+ * the browser and react-native-svg draw it the same way. Each avatar is its
+ * own SVG document, so its gradient ids can't clash with another's.
  *
  * This file is the same in the web app and the phone app.
  */
 
 export interface AvatarConfig {
-  /** One of Encore's music icons, like 'ukulele'. */
+  /** One of Encore's faces, like 'headphones'. */
   id: string
-  /** The background colour, as #rrggbb. Missing means the icon's own. */
+  /** The face's colour, as one of the AVATAR_COLORS keys. Missing means its own. */
   color?: string
 }
 
-/** Background colours from the Stage lights palette. */
-export const AVATAR_COLORS = ['#ff3d7f', '#ffb13d', '#ffd166', '#7be0a0', '#4cc9f0', '#3a86ff', '#b79cff', '#8b5cf6', '#f4ddb0', '#2b2440']
-
-const INK = '#2b2440'
-const CREAM = '#fff7e6'
-
 /**
- * Draws an icon in two colours: `m` for the main shapes and `d` for the
- * details. On light backgrounds the two swap, so it always stands out.
+ * Each colour is a soft three-tone gradient: top, bottom, and a glow that
+ * blooms from one side. The key is the colour the picker shows.
  */
-type Draw = (m: string, d: string) => string
+export const AVATAR_PALETTES: Record<string, [string, string, string]> = {
+  '#ff3d7f': ['#f6a6c6', '#f29a7a', '#ffe28c'],
+  '#ffb13d': ['#f6c770', '#ee9469', '#9fd8c8'],
+  '#ffd166': ['#ece27c', '#a9cf86', '#62d4c8'],
+  '#7be0a0': ['#8bdc86', '#5fcfa8', '#ddd6f7'],
+  '#4cc9f0': ['#6cc6ee', '#e79ae6', '#d9e9a6'],
+  '#3a86ff': ['#94b6ff', '#6b78ee', '#f2a7d8'],
+  '#b79cff': ['#e8bdf1', '#a3a4f6', '#9ac8f7'],
+  '#8b5cf6': ['#bb9bf7', '#78d6cf', '#a8eecb'],
+  '#f4ddb0': ['#f6cfd8', '#f19f8e', '#f2b35b'],
+  '#2b2440': ['#7c70b4', '#3b3467', '#e690ba'],
+}
+
+/** The colours the picker offers, in order. */
+export const AVATAR_COLORS = Object.keys(AVATAR_PALETTES)
+
+const INK = '#211c1c'
+const PAPER = '#f7f4ee'
+const BLUSH = '#ff8fab'
 
 interface Character {
   id: string
   name: string
-  /** The icon's own background colour. */
-  bg: string
-  draw: Draw
+  /** The face's own colour (a key of AVATAR_PALETTES). */
+  color: string
+  /** Line drawing on and around the face. */
+  art: string
 }
 
-const rect = (x: number, y: number, w: number, h: number, fill: string, r = 0) => `<rect x="${x}" y="${y}" width="${w}" height="${h}"${r ? ` rx="${r}"` : ''} fill="${fill}"/>`
-const circ = (cx: number, cy: number, r: number, fill: string) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"/>`
-const ell = (cx: number, cy: number, rx: number, ry: number, fill: string, rot = 0) =>
-  `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${fill}"${rot ? ` transform="rotate(${rot} ${cx} ${cy})"` : ''}/>`
-const path = (d: string, fill: string) => `<path d="${d}" fill="${fill}"/>`
-const line = (d: string, stroke: string, w: number) => `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`
-const turn = (deg: number, body: string, scale = 1) => `<g transform="rotate(${deg} 50 50) translate(50 50) scale(${scale}) translate(-50 -50)">${body}</g>`
+// The face sits in the middle of a 100 x 100 square: a circle of radius 28 at (50, 56).
+const stroke = (d: string, w = 2.4) => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`
+const fill = (d: string, c = INK) => `<path d="${d}" fill="${c}"/>`
+const dot = (x: number, y: number, rx = 2.3, ry = 2.9) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${INK}"/>`
+
+const eyes = {
+  dots: dot(40, 52) + dot(60, 52),
+  happy: stroke('M35 54q4.5-5 9 0M56 54q4.5-5 9 0'),
+  closed: stroke('M35 51q4.5 4.5 9 0M56 51q4.5 4.5 9 0'),
+  wink: stroke('M35 52q4.5-4 9 0') + dot(61, 52),
+  winkLeft: stroke('M56 51q4.5 4 9 0') + dot(40, 52),
+}
+const nose = stroke('M50 54v5.5q0 2-2.4 1.4', 2.2)
+const mouths = {
+  smile: stroke('M43 65q7 6 14 0'),
+  grin: stroke('M41 64q9 9 18 0'),
+  o: `<ellipse cx="50" cy="67" rx="3.2" ry="4.2" fill="${INK}"/>`,
+  w: stroke('M41 65l4.5 3.5 4.5-3.5 4.5 3.5 4.5-3.5'),
+  tongue: stroke('M42 64q8 7 16 0') + fill('M47 67q3 6 6 0Z', BLUSH) + stroke('M47 67q3 6 6 0', 1.8),
+}
+const cheeks = `<g fill="${BLUSH}" opacity="0.55"><ellipse cx="34" cy="62" rx="4" ry="2.4"/><ellipse cx="66" cy="62" rx="4" ry="2.4"/></g>`
+/** A filled eighth note with its head at (x, y). */
+const note = (x: number, y: number, s = 1) =>
+  `<g transform="translate(${x} ${y}) scale(${s})"><ellipse rx="3.4" ry="2.6" transform="rotate(-20)" fill="${INK}"/>${stroke('M3 -1V-13q4 1.5 5 6', 2)}</g>`
+const headphones = (lift = 0) =>
+  stroke(`M20 ${60 - lift}C18 ${26 - lift} 82 ${26 - lift} 80 ${60 - lift}`, 3.2) +
+  `<rect x="13" y="${50 - lift}" width="11" height="19" rx="5" fill="${INK}"/><rect x="76" y="${50 - lift}" width="11" height="19" rx="5" fill="${INK}"/>` +
+  `<rect x="16.5" y="${54 - lift}" width="4" height="11" rx="2" fill="${BLUSH}"/><rect x="79.5" y="${54 - lift}" width="4" height="11" rx="2" fill="${BLUSH}"/>`
 
 /**
- * The set: twelve simple, flat music icons. Keep the list short, and keep
- * each one to a few bold shapes so it reads at 32px.
+ * The faces. Keep the list short, and keep each one to a few strokes so it
+ * reads at 32px.
  */
 export const AVATAR_CHARACTERS: Character[] = [
   {
-    id: 'notes',
-    name: 'Notes',
-    bg: '#ff3d7f',
-    draw: (m) => ell(37, 70, 10, 7.5, m, -20) + ell(67, 63, 10, 7.5, m, -20) + rect(42, 32, 5.5, 38, m) + rect(72, 25, 5.5, 38, m) + path('M42 30L77.5 22.5V32L42 39.5Z', m),
-  },
-  {
-    id: 'ukulele',
-    name: 'Ukulele',
-    bg: '#4cc9f0',
-    draw: (m, d) =>
-      turn(
-        40,
-        rect(46, 14, 8, 36, m) +
-          rect(43.5, 8, 13, 11, d, 3) +
-          circ(50, 69, 16, m) +
-          circ(50, 51, 12, m) +
-          circ(50, 56, 5, d) +
-          rect(43, 72, 14, 4, d, 1.5) +
-          line('M48 18V74M52 18V74', d, 0.9),
-        1.05,
-      ),
-  },
-  {
-    id: 'piano',
-    name: 'Piano keys',
-    bg: '#8b5cf6',
-    draw: (m, d) =>
-      rect(20, 30, 60, 40, m, 6) +
-      line('M35 31V69M50 31V69M65 31V69', d, 1.6) +
-      rect(31, 30, 8, 23, d, 1.5) +
-      rect(46, 30, 8, 23, d, 1.5) +
-      rect(61, 30, 8, 23, d, 1.5),
-  },
-  {
-    id: 'drum',
-    name: 'Drum',
-    bg: '#ffb13d',
-    draw: (m, d) =>
-      line('M28 18L52 40M72 18L48 40', m, 4) +
-      circ(28, 18, 3.5, m) +
-      circ(72, 18, 3.5, m) +
-      rect(24, 46, 52, 26, m) +
-      ell(50, 72, 26, 8, m) +
-      line('M24 50L32 68L41 50L50 68L59 50L68 68L76 50', d, 2) +
-      ell(50, 46, 26, 8, m) +
-      ell(50, 46, 22, 5.5, d),
-  },
-  {
     id: 'headphones',
-    name: 'Headphones',
-    bg: '#7be0a0',
-    draw: (m, d) => line('M27 60A23 23 0 0 1 73 60', m, 7) + rect(19, 52, 15, 26, m, 6) + rect(66, 52, 15, 26, m, 6) + rect(29, 57, 5, 16, d, 2) + rect(66, 57, 5, 16, d, 2),
+    name: 'Spiky hair and headphones',
+    color: '#ffd166',
+    art: stroke('M25 40L28 27L35 34L39 20L46 30L51 17L56 29L62 20L65 33L72 27L75 40') + headphones() + eyes.happy + nose + mouths.w,
   },
   {
-    id: 'mic',
-    name: 'Microphone',
-    bg: '#3a86ff',
-    draw: (m, d) =>
-      path('M42 52H58L54 82H46Z', m) +
-      circ(50, 36, 16, m) +
-      line('M37 31H63M35.5 37H64.5M37 43H63', d, 1.6) +
-      rect(41, 51, 18, 5, d, 2),
+    id: 'curls',
+    name: 'Curly hair, humming',
+    color: '#ff3d7f',
+    art:
+      stroke('M25 54q-7-6-1-13q-2-10 8-12q4-9 13-6q6-7 14-1q9-3 12 6q9 3 6 12q6 6 0 14') +
+      eyes.dots +
+      nose +
+      mouths.tongue +
+      note(82, 30, 0.9),
   },
   {
-    id: 'trumpet',
-    name: 'Trumpet',
-    bg: '#b79cff',
-    draw: (m, d) =>
-      `<g transform="translate(3 0)">` +
-      line('M30 52V60H62V52', m, 4.5) +
-      rect(18, 44, 48, 8, m, 2) +
-      path('M62 42L84 30V66L62 54Z', m) +
-      rect(13, 42, 7, 12, m, 2) +
-      rect(33, 32, 5, 12, m) +
-      rect(41, 32, 5, 12, m) +
-      rect(49, 32, 5, 12, m) +
-      rect(31.5, 29, 8, 4, d, 1.5) +
-      rect(39.5, 29, 8, 4, d, 1.5) +
-      rect(47.5, 29, 8, 4, d, 1.5) +
-      `</g>`,
+    id: 'beanie',
+    name: 'Beanie with a note',
+    color: '#f4ddb0',
+    art: stroke('M23 45Q24 22 50 21Q76 22 77 45') + stroke('M21 45Q50 37 79 45') + `<circle cx="50" cy="18" r="3.2" fill="${INK}"/>` + note(66, 34, 0.65) + eyes.wink + nose + mouths.grin,
   },
   {
-    id: 'record',
-    name: 'Record',
-    bg: '#ffd166',
-    draw: (m, d) => circ(50, 50, 29, m) + `<circle cx="50" cy="50" r="21" fill="none" stroke="${d}" stroke-width="1.2" opacity="0.5"/>` + `<circle cx="50" cy="50" r="15" fill="none" stroke="${d}" stroke-width="1.2" opacity="0.5"/>` + circ(50, 50, 9, '#ff3d7f') + circ(50, 50, 2.2, m),
+    id: 'note',
+    name: 'Note on top',
+    color: '#4cc9f0',
+    art: `<ellipse cx="47" cy="27" rx="5" ry="3.8" transform="rotate(-20 47 27)" fill="${INK}"/>` + stroke('M51.5 26V12q7 2 8 10', 2.6) + eyes.wink + nose + mouths.smile,
   },
   {
-    id: 'metronome',
-    name: 'Metronome',
-    bg: '#4cc9f0',
-    draw: (m, d) => path('M41 20H59L72 80H28Z', m) + rect(37, 58, 26, 16, d, 3) + line('M50 66L60 27', d, 3) + rect(53, 37, 9, 6, d, 1.5) + circ(50, 66, 2.6, m) + rect(24, 78, 52, 6, m, 3),
+    id: 'singer',
+    name: 'Singer with a mic',
+    color: '#ffb13d',
+    art:
+      stroke('M36 31L40 16L46 27L52 14L58 27L64 16L66 31') +
+      dot(40, 51) +
+      dot(60, 51) +
+      nose +
+      mouths.o +
+      stroke('M72 79L65 90', 4) +
+      `<circle cx="75" cy="76" r="6" fill="${INK}"/>` +
+      note(20, 34, 0.8),
   },
   {
-    id: 'maracas',
-    name: 'Maracas',
-    bg: '#ff3d7f',
-    draw: (m, d) =>
-      line('M44 48L60 80', m, 5) +
-      ell(38, 36, 12, 16, m, -25) +
-      line('M57 52L42 82', m, 5) +
-      ell(63, 39, 12, 16, m, 25) +
-      circ(34, 32, 2, d) +
-      circ(41, 39, 2, d) +
-      circ(60, 35, 2, d) +
-      circ(66, 42, 2, d),
+    id: 'loops',
+    name: 'Loopy curls and a bow tie',
+    color: '#b79cff',
+    art:
+      stroke('M30 38q-3-6 2-6q4 1 0 7M38 31q-3-6 2-6q4 1 0 7M46 27q-3-6 2-6q4 1 0 7M54 27q-3-6 2-6q4 1 0 7M62 31q-3-6 2-6q4 1 0 7M70 38q-3-6 2-6q4 1 0 7', 2.2) +
+      eyes.happy +
+      mouths.smile +
+      fill('M41 86L50 90L41 94ZM59 86L50 90L59 94Z') +
+      `<circle cx="50" cy="90" r="2.4" fill="${INK}"/>`,
   },
   {
-    id: 'pick',
-    name: 'Guitar pick',
-    bg: '#8b5cf6',
-    draw: (m, d) => path('M50 82C30 64 22 46 25 35C28 24 72 24 75 35C78 46 70 64 50 82Z', m) + ell(46, 54, 5.5, 4.2, d, -20) + rect(49.5, 34, 3.5, 20, d) + line('M51 35q7 3 7 10', d, 3.2),
+    id: 'fuzzy',
+    name: 'Fuzzy hair and big headphones',
+    color: '#8b5cf6',
+    art: stroke('M22 50L17 46L22 42L18 36L25 35L23 28L30 30L31 23L37 27L40 20L45 25L50 19L55 25L60 20L63 27L69 23L70 30L77 28L75 35L82 36L78 42L83 46L78 50') + headphones(2) + eyes.happy + mouths.grin,
   },
   {
-    id: 'cassette',
-    name: 'Cassette',
-    bg: '#7be0a0',
-    draw: (m, d) => rect(18, 30, 64, 42, m, 5) + rect(30, 38, 40, 16, d, 4) + circ(40, 46, 4.5, m) + circ(60, 46, 4.5, m) + path('M32 72L36 62H64L68 72Z', d),
+    id: 'beret',
+    name: 'Beret and a tune',
+    color: '#ff3d7f',
+    art: stroke('M22 39Q30 22 56 24Q78 26 78 36Q66 34 52 35Q36 36 22 39Z') + stroke('M54 24l2-6', 2.6) + note(76, 22, 0.7) + note(84, 34, 0.55) + eyes.winkLeft + nose + mouths.grin,
+  },
+  {
+    id: 'swoop',
+    name: 'Side swoop and earbuds',
+    color: '#7be0a0',
+    art:
+      stroke('M24 47Q26 26 50 26Q70 26 78 40Q66 32 52 36') +
+      `<circle cx="22" cy="57" r="3.2" fill="${INK}"/><circle cx="78" cy="57" r="3.2" fill="${INK}"/>` +
+      stroke('M22 60Q22 80 42 90M78 60Q78 80 58 90', 1.6) +
+      eyes.closed +
+      nose +
+      mouths.o,
+  },
+  {
+    id: 'cap',
+    name: 'Cap and headphones round the neck',
+    color: '#3a86ff',
+    art:
+      stroke('M25 42Q30 25 50 25Q70 25 75 42') +
+      stroke('M22 43Q50 36 78 43') +
+      stroke('M22 43l-9 3') +
+      `<circle cx="50" cy="23" r="2.4" fill="${INK}"/>` +
+      stroke('M28 84Q50 98 72 84', 3) +
+      `<rect x="20" y="78" width="10" height="13" rx="4.5" fill="${INK}"/><rect x="70" y="78" width="10" height="13" rx="4.5" fill="${INK}"/>` +
+      eyes.dots +
+      nose +
+      mouths.smile,
   },
 ]
 
 /** Every character a learner can have. */
 export const AVATAR_IDS: string[] = AVATAR_CHARACTERS.map((c) => c.id)
-
-const HEX = /^#[0-9a-f]{6}$/
 
 export function characterOf(id: string): Character {
   return AVATAR_CHARACTERS.find((c) => c.id === id) ?? AVATAR_CHARACTERS[0]!
@@ -207,7 +212,7 @@ export function randomAvatar(seed = randomSeed()): AvatarConfig {
 
 /**
  * Keep only what this app can draw: a character it knows and a #rrggbb
- * colour. Anything else (an older app's choice, like a Winkfold or DiceBear
+ * colour from the picker. Anything else (an older app's choice, like a Winkfold or DiceBear
  * one, or a row edited by hand) falls back safely instead of reaching the SVG.
  */
 export function sanitizeAvatar(value: unknown): AvatarConfig | undefined {
@@ -215,7 +220,7 @@ export function sanitizeAvatar(value: unknown): AvatarConfig | undefined {
   const v = value as Record<string, unknown>
   if (typeof v.id !== 'string' || !AVATAR_IDS.includes(v.id)) return undefined
   const out: AvatarConfig = { id: v.id }
-  if (typeof v.color === 'string' && HEX.test(v.color.toLowerCase())) out.color = v.color.toLowerCase()
+  if (typeof v.color === 'string' && v.color.toLowerCase() in AVATAR_PALETTES) out.color = v.color.toLowerCase()
   return out
 }
 
@@ -224,33 +229,61 @@ export function avatarFor(picked: AvatarConfig | undefined, fallbackSeed: string
   return sanitizeAvatar(picked) ?? randomAvatar(fallbackSeed || 'encore')
 }
 
-/** The background an avatar shows: the picked colour, or the character's own. */
-export function avatarBackground(config: AvatarConfig): string {
+/** The colour an avatar shows: the picked one, or the face's own. */
+export function avatarColor(config: AvatarConfig): string {
   const safe = sanitizeAvatar(config) ?? randomAvatar('encore')
-  return safe.color ?? characterOf(safe.id).bg
+  return safe.color ?? characterOf(safe.id).color
 }
 
-/** Whether a background is light enough to want a dark icon. */
-function isLight(hex: string): boolean {
-  const n = parseInt(hex.slice(1), 16)
-  const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255]
-  return 0.299 * r + 0.587 * g + 0.114 * b > 186
+/** A colour's gradient as a small round swatch, for the colour picker. */
+export function swatchSvg(color: string): string {
+  const key = color in AVATAR_PALETTES ? color : AVATAR_COLORS[0]!
+  const [top, bottom, glow] = AVATAR_PALETTES[key]!
+  const [b, g] = [gid('b', key), gid('g', key)]
+  return (
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40"><defs>` +
+    `<linearGradient id="${b}" x1="0.3" y1="0" x2="0.7" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bottom}"/></linearGradient>` +
+    `<radialGradient id="${g}" cx="0.25" cy="0.85" r="0.7"><stop offset="0" stop-color="${glow}" stop-opacity="0.95"/><stop offset="1" stop-color="${glow}" stop-opacity="0"/></radialGradient>` +
+    `</defs><circle cx="20" cy="20" r="20" fill="url(#${b})"/><circle cx="20" cy="20" r="20" fill="url(#${g})"/></svg>`
+  )
 }
 
-function draw(c: Character, bg: string): string {
-  const [m, d] = isLight(bg) ? [INK, CREAM] : [CREAM, INK]
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><rect width="100" height="100" fill="${bg}"/>${c.draw(m, d)}</svg>`
+/**
+ * Gradient ids carry the colour, so wherever two avatars end up sharing one
+ * id space (react-native-svg on the web does), the same id is always the
+ * same gradient.
+ */
+const gid = (kind: string, color: string) => `enc-${kind}-${color.slice(1)}`
+
+function draw(c: Character, color: string): string {
+  const key = color in AVATAR_PALETTES ? color : c.color
+  const [top, bottom, glow] = AVATAR_PALETTES[key]!
+  const [b, g, h] = [gid('b', key), gid('g', key), gid('h', key)]
+  return (
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">` +
+    `<defs>` +
+    `<linearGradient id="${b}" x1="0.3" y1="0" x2="0.7" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bottom}"/></linearGradient>` +
+    `<radialGradient id="${g}" cx="0.25" cy="0.85" r="0.7"><stop offset="0" stop-color="${glow}" stop-opacity="0.95"/><stop offset="1" stop-color="${glow}" stop-opacity="0"/></radialGradient>` +
+    `<radialGradient id="${h}" cx="0.35" cy="0.2" r="0.5"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>` +
+    `</defs>` +
+    `<rect width="100" height="100" fill="${PAPER}"/>` +
+    `<g transform="translate(50 56) scale(1.1) translate(-50 -56)">` +
+    `<circle cx="50" cy="56" r="28" fill="url(#${b})"/><circle cx="50" cy="56" r="28" fill="url(#${g})"/><circle cx="50" cy="56" r="28" fill="url(#${h})"/>` +
+    cheeks +
+    c.art +
+    `</g></svg>`
+  )
 }
 
 const svgCache = new Map<string, string>()
 
-/** An avatar as a square SVG document. Show it in a circle. Cached. */
+/** An avatar as a square SVG document. Show it in a circle or a rounded square. Cached. */
 export function avatarSvg(config: AvatarConfig): string {
   const safe = sanitizeAvatar(config) ?? randomAvatar('encore')
   const key = `${safe.id}:${safe.color ?? ''}`
   let svg = svgCache.get(key)
   if (svg === undefined) {
-    svg = draw(characterOf(safe.id), avatarBackground(safe))
+    svg = draw(characterOf(safe.id), avatarColor(safe))
     svgCache.set(key, svg)
   }
   return svg
